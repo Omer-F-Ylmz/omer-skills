@@ -1,0 +1,45 @@
+kalem	sinif	sonuc	kaynak	puan	yol
+21st MCP	SKILL	DOGRULANDI	gh:jonathanatborrowedbelief/web-design-stack	0.22	
+AI Marketing Claude	SKILL	DOGRULANDI	gh:zubair-trabzada/ai-marketing-claude	0.85	skill klon
+Agent Bridge	CLI	DOGRULANDI	gh:raysonmeng/agent-bridge	1.0	
+AgriciDaniel/claude-ads	SKILL	DOGRULANDI	gh:AgriciDaniel/claude-ads	1	
+AppFlowy	CLI	DOGRULANDI	gh:AppFlowy-IO/AppFlowy	1	-
+Blender MCP	SKILL	DOGRULANDI	gh:ahujasid/blender-mcp	0.85	git klon + addon.py
+Blender MCP add-on	SKILL	DOGRULANDI	gh:ahujasid/blender-mcp	0.85	git klon + addon.py
+CBM Lens	CLI	DOGRULANDI	gh:JACKWang19559/dsh-plugin-cbm	0.46	-
+Christopherkahler/base	CLI	DOGRULANDI	gh:ChristopherKahler/base	1	
+Claude SEO (AgriciDaniel/claude-seo)	SKILL	DOGRULANDI	gh:AgriciDaniel/claude-seo	1	
+Claude SEO (claude-seo)	SKILL	DOGRULANDI	gh:AgriciDaniel/claude-seo	0.95	skill/plugin klon
+ClaudeCodeFree	CLI	DOGRULANDI	gh:we11as22/ClaudeCodeFree	1.0	
+Concord MCP	PAKET	DOGRULANDI	gh:Get-Concord-AI/concord-mcp	0.5	
+Copilot CLI	CLI	DOGRULANDI	gh:github/copilot-cli	1.0	
+Cost Guardian	SKILL	DOGRULANDI	gh:Manavarya09/cost-guardian	1	-
+DeusData/codebase-memory-mcp	SKILL	DOGRULANDI	gh:DeusData/codebase-memory-mcp	1	
+Google AI Overview	SKILL	DOGRULANDI	gh:Auriti-Labs/geo-optimizer-skill	0	-
+Hermes Workspace	CLI	DOGRULANDI	gh:outsourc-e/hermes-workspace	1	-
+Higgsfield MCP & CLI	PAKET	DOGRULANDI	gh:higgsfield.ai/mcp	0.0	-
+Junie	SKILL	DOGRULANDI	gh:JetBrains/junie	1.0	
+Miro MCP	SKILL	DOGRULANDI	gh:olgasafonova/miro-mcp-server	1.0	
+NVIDIA OpenShell	CLI	DOGRULANDI	gh:NVIDIA/OpenShell	1	
+OpenShell skill	SKILL	DOGRULANDI	gh:NVIDIA/OpenShell	1.0	-
+OpenShell skills	SKILL	DOGRULANDI	gh:NVIDIA/OpenShell	1.0	-
+Project Context skill	SKILL	DOGRULANDI	gh:r00tbear/project-context-skill	1	-
+REA (Reverse Engineer Anything)	PAKET	DOGRULANDI	gh:morluto/rea	0.21	-
+REA (morluto/rea, Reverse Engineer Anything)	CLI	DOGRULANDI	gh:morluto/rea	1	
+REA (rea-agents)	PAKET	DOGRULANDI	gh:morluto/rea	0.4	-
+Trail-code	CLI	DOGRULANDI	gh:trailhq/Trail-Code	1	-
+VS Code	CLI	DOGRULANDI	gh:coder/code-server	0.8	-
+Voice Mode	SKILL	DOGRULANDI	gh:mbailey/voicemode	0.8	pip/uvx voice-mode
+WhatsApp Open Source API Gateway	CLI	DOGRULANDI	gh:rmyndharis/OpenWA	0.85	docker / klon
+Write a Skill	SKILL	DOGRULANDI	gh:initializ/forge	0	-
+agy	SKILL	DOGRULANDI	gh:su-kaka/agy2api	0	-
+claude-seo	SKILL	DOGRULANDI	gh:AgriciDaniel/claude-seo	0.95	skill/plugin klon
+codebase-memory-mcp	REPO	DOGRULANDI	gh:DeusData/codehasememory-mcp	0.5	
+get_scene_info	SKILL	DOGRULANDI	gh:ahujasid/blender-mcp	0.6	blender-mcp kur; Blender eklentisi + uvx blender-mcp
+iFlow	CLI	DOGRULANDI	gh:iflow-ai/iflow-cli	1	-
+llmtrim	CLI	DOGRULANDI	gh:fkiene/llmtrim	0.9	pip/npm / release
+mcptoon	PAKET	DOGRULANDI	gh:Louis-CFM/coucou	0.5	
+mortulo/rea	CLI	DOGRULANDI	gh:morluto/rea	0.85	git klon / MCP
+obsidian-second-brain	SKILL	DOGRULANDI	gh:eugeniughelbur/obsidian-second-brain	1	-
+rea (morluto/rea)	CLI	DOGRULANDI	gh:morluto/rea	1	
+read_crm_history	SKILL	DOGRULANDI	gh:vignesh-sabhahit/salescallaudit	0	-
