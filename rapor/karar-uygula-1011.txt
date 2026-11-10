@@ -9,3 +9,22 @@ UYARI: varsayilan --coz (kurulum-coz.tsv) yalniz 25 kalemi icerir (1'i kurulum-c
 KARAR-UYGULA-1b (11 Kas): 1 kaynak cozuldu 44/51 (birebir 39, normalize 3, url 2) -> rapor/karar-a-coz-1011k.tsv; kaynaksiz 7 (Caveman, Claude Ads, FreeToken, Mimic, Reverse Anything Agent, codegraph, context-mode) -> rapor/karar-a-kaynaksiz-1011k.txt
 2 boyut on sorgusu: 2 GB ustu 0 (karar-a-2gb-1011k.txt bos); boyut alinamayan 2 (Higgsfield MCP & CLI, codebase-memory-mcp) listede birakildi
 3 baslatildi: kurulum_d2 --faz kur --coz rapor/karar-a-coz-1011k.tsv --zorla --is 3 (--coz argumani koddan dogrulandi: arg("--coz"), satir 1071) PID 31432; cikti rapor/karar-a-calis-1011k.log/.err
+
+KARAR-UYGULA-2 (11 Kas): yalniz okuma; kurulum baslatilmadi (PID 31432 / disk_arka'ya dokunulmadi); sig klon + sdist tar acma, setup.py YURUTULMEDI; kanit tmp/d-kontrol/out/
+1 D grubu yeniden kontrol (7 kalem; gitleaks --no-git --redact + semgrep p/secrets; deger yazilmadi, yalniz tur):
+1a BillionMail (Billionmail/BillionMail, depth 1): ZARARSIZ - gitleaks 8 bulgu: LAUNCH_PLAN.md:98 (bos 'ANTHROPIC_API_KEY=' sablonu), bm.sh:420 + install.sh:1215 (shell degiskeninden hex kodlama, sabit sir degil), core/internal/service/acme/acme.go:118 (certcrypto.RSA2048 sabiti), ssl-self-signed/key.pem:1 (depoda gelen self-signed varsayilan sertifika anahtari; hizmet kimlik bilgisi degil, uretimde yenilenmeli), core/public/dist/.../index.bc6e5fe9.js:1 (kisaltilmis PEM ornek metni) ve monaco editor.main.js:631 + typescript dil dosyasi:320 (derlenmis editor kodu); AGPL-3.0 kosulu gecerli
+1b diff (gh:huggingface/diffusers, depth 1): ZARARSIZ (eslesme supheli) - gitleaks 23 bulgu: 22'si kod/doc'ta tokenizer/model sinif adlari (ornek: from transformers import Qwen2TokenizerFast, setup.py:153 yorum satiri); 1'i tests/others/test_utils.py:35 'hf_' bicimli HuggingFace test jetonu (test dosyasi sabiti, gercek hesap anahtari degil); ama 'diff' Unix komutu, diffusers farkli arac (guvenlik-inceleme G073 GENEL TERIM)
+1c Chrome DevTools Integration (ChromeDevTools/chrome-devtools-mcp, depth 1): ZARARSIZ - semgrep p/secrets 0 bulgu (onceki bulgu yeniden uretilemedi); gitleaks 2 bulgu: src/tools/performance.ts:312 ve .gitallowed:2 = Google API anahtari (AIza bicimi), CrUX icin herkese acik; kodda 'we're aware this API key is public' yorumu ve .gitallowed'da acik izin
+1d BRAT (PyPI brat 0.0.2 sdist Brat-0.0.2.tar.gz): ZARARSIZ (eslesme YANLIS) - setup.py 41 satir, yalniz setuptools setup(): install_requires requests>=1.2.0, include_package_data; subprocess/ag indirmesi/derleme/cmdclass YOK; ama PyPI 'brat' annotation araci degil (G007 YANLIS ESLESME)
+1e UIAutomator (PyPI uiautomator 1.0.2 sdist): ZARARSIZ - setup.py 61 satir, yalniz setuptools: install_requires urllib3>=1.7.1, package_data; download_url sadece metadata dizgesi, kurulumda ag/subprocess/derleme YOK; xiaocong/uiautomator ile eslesiyor
+1f openGym (PyPI gym 0.26.2 sdist): ZARARSIZ (eslesme supheli) - setup.py 90 satir, yalniz setuptools: install_requires, package_data; subprocess/ag/derleme YOK; ama gym = OpenAI Gym; kurulu-dogrula'daki openGym DuarteSantos8/openGym (spor salonu uygulamasi) farkli arac
+1g text.cortex (PyPI textcortex): ZARARSIZ - sdist 2.0.3 setup.py 41 satir, yalniz setuptools install_requires requests; subprocess/ag/derleme YOK; ayrica py3-none-any wheel var (guvenlik-inceleme G080), wheel ile kurulursa setup.py hic calismaz; sdist yalniz ek kanit
+1 sonuc: 7 ZARARSIZ, 0 RISK -> rapor/karar-d-kalem-1011k.txt (kalem|kaynak|not; eslesme supheli 3: diff, BRAT, openGym)
+2 E grubu bilgi (KURMA; pip download --no-deps --only-binary=:all: ile, setup.py yok):
+2a litellm 1.108.4 wheel (cp310-abi3-win_amd64) = 36.2 MB (--no-deps; bagimliliklar ayri)
+2b supervision 0.31.6 wheel (py3-none-any) = 0.5 MB (--no-deps; numpy/opencv/scipy/matplotlib bagimliliklari ayri, omer-sorulacak'taki 4663 MB repo boyutu)
+2c PHPStan 2.3.5 phpstan.phar = 30523570 B = 29.1 MB (+ .asc 833 B)
+2d harvey-labs (gh:harveyai/harvey-labs, MIT, arsivli degil, repo 2129 MB; kaynak: rapor/kaynak-bul-1011.tsv:342 / omer-sorulacak.tsv:138): Harvey'in hukuki is icin LLM ajanlarini degerlendiren acik kaynak 'Legal Agent Benchmark (LAB)' - 2010 gorev (24 hukuk alani + sozlesme) verisi + yurutme/degerlendirme harness'i
+indirilenler tmp/e-boyut/ altinda birakildi (silme yok)
+3 commit (push yok): rapor/karar-uygula-1011.txt + rapor/karar-d-kalem-1011k.txt
+4 commit 918c335f (push yok)
