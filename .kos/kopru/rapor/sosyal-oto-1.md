@@ -68,3 +68,8 @@ relatedTo: [SOSYAL-OTO-1]
 - Yeni: Dia 5/6 (heyecanli2 her denemede sessiz çöküyor, rc=1), XTTS-v2 6/6 (CPML lisansı ticari kullanıma kapalı → kanal için yalnız değerlendirme), OmniVoice mutlu2 yeniden üretildi (WER 0,00). WER (large-v3, CPU/int8; GPU koşusu sessiz rc=1): Dia 0–0,05, XTTS 0–0,05.
 - NeuTTS: neuphonic/neutts-nano ve -air GATED (403) → Ömer HF hesabından erişim istemeli. Voicebox yapılmadı (çağrı tavanı).
 - en-iyi-3\ klasörüne Dia + XTTS mutlu1 eklendi (kulak seçimi Ömer'de). Venv: C:\AI\venv-dia, venv-xtts, venv-neu.
+
+## TUR 10 (10 Kas) ses — Voicebox DUR
+- Voicebox motoru = Qwen3-TTS-12Hz-1.7B-VoiceDesign (MIT repo klonlandı: C:\AI\indirilen\jamiepine__voicebox\src, venv C:\AI\venv-vb, betik .kos/kopru/sosyal/ses/vb.py).
+- 4 deneme: (1,2) device_map=cuda yüklemede os error 1455 / access violation (safetensors dosyası sağlam, chk.py ok 404 tensör); (3) CPU yükle + .to(cuda) yükleme geçti, generate_voice_design 25 dk'da ilk örneği vermedi (flash-attn yok, manuel attention; kök neden kanıtlanmadı) → 3 başarısız deneme kuralı, DUR.
+- Açık: NeuTTS gated (Ömer HF erişimi), Dia heyecanli2 sessiz çöküş, WER GPU tekrarı, en-iyi-3 güncellemesi yok. ~13 sn örnek için flash-attn'siz Windows'ta Qwen3-TTS pratik değil; WSL/Linux ya da kısa metinle log'lu tek örnek denemesi sonraki tur.
