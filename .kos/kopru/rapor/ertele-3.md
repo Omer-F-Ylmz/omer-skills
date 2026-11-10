@@ -4,6 +4,12 @@ status: active
 tags: [ertele-3, gizli-ajan, ajan-getir, katalog, context-dokum]
 relatedTo: [ertele-2, ertele-1]
 ---
+# ERTELE-2 TUR 7 (10 Kas; kanıt tmp/ertele6/secim3.py, secim3.jsonl, uygula-1110.txt)
+- Durum: tur6'dan beri plugin cache güncellenmiş → 632 ajan dosyası taşımasız; SessionStart --kanca settings.json'da YOK. --kanca ayrık süreçle yeniden uygular hale getirildi (tarama >2 dk, oturumu bekletmesin); settings.json'a ekleme auto-mode sınıflandırıcısınca reddedildi (Self-Modification) → sabah Ömer.
+- secim3 = secim2 + madde 21 düzeltmesi (youtube-transcript beklenene eklendi). B yeniden uygulandı (632) → B5 boş yanıt (tek turu araca harcadı; katalog kancası 'önce Read' diyor), B6 ajan 0/10 skill 11/20, açılış 204,4k.
+- Kök neden ayıklama: B geri alındı (1195 geri, 39 atlandı), A5 ajan 0/10 skill 13/20, açılış 207,7k → ajan 0/10 taşımadan DEĞİL: -p oturumunda plugin ajanları Agent listesinde görünmüyor (yanıtta yalnız general-purpose/security-auditor/bug-auditor), tur6'da 9/10'du. Nedeni ölçülemedi (ortam 31 Eki'den beri değişti; açılış da +25k).
+- KAPI ÖLÇÜLEMEDİ; kalite kanıtı yok → ~/.claude A (özgün) halinde bırakıldı, --geri dosyaları _arsiv'de. Harcama ≈ $0,57.
+- Sonraki: -p'de plugin ajanlarının neden listeye girmediğini /agents ya da debug kaydıyla bul; sonra secim3 A/B ikişer koşu.
 # TUR 7 (eski 3 setin birleşik `ara` ölçümü; parça başı 4 tarif, hepsi <8 sn; kanıt tmp/ertele10/parca.py, parca.jsonl)
 - Sonuç (tüm çıktıda / ilk 8): ertele7/tarif (ajan) 29/30 · 29/30 · ertele7/tarif2 (ajan) 30/30 · 29/30 · ertele9/tarif (tur4 kör skill seti) 3/30 · 0/30. Ajan setleri %98 kapısını geçiyor (59/60); skill setinde kapı TUTMADI (3/30; tur5'te aynı sette yalnız-gömme 19/30 idi, birleşik `ara` çıktısı bunu yansıtmıyor — nedeni bu turda araştırılmadı). Yeni 30 skill (tarif31) 20/30 değişmedi.
 - Kapı (açılış ≤150k + isabet A'dan yüksek): skill isabeti tutmadı, deny Skill önerilmez. Yeni iyileştirme denenmedi.

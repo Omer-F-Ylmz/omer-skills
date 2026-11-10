@@ -110,7 +110,10 @@ if __name__ == "__main__":
     elif "--kanca" in a:
         if os.path.exists(MANIFEST) and os.path.exists(IMZA) and json.load(open(IMZA)) == imza():
             sys.exit(0)
-        if os.path.exists(MANIFEST):
-            uygula()
+        if os.path.exists(MANIFEST):  # tarama dakikalar sürer; oturumu bekletmemek için ayrık süreçte
+            import subprocess
+            subprocess.Popen([sys.executable, os.path.abspath(__file__)], stdin=subprocess.DEVNULL,
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                             creationflags=getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0))
     else:
         uygula("--kuru" in a)
