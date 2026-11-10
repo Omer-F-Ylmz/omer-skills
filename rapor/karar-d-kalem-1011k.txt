@@ -1,0 +1,7 @@
+BillionMail|gh:Billionmail/BillionMail|ZARARSIZ; AGPL-3.0 kosulu
+diff|gh:huggingface/diffusers|ZARARSIZ; ESLESME SUPHELI (diff Unix komutu, diffusers farkli arac)
+Chrome DevTools Integration|gh:ChromeDevTools/chrome-devtools-mcp|ZARARSIZ; Apache-2.0
+BRAT|pip:brat|ZARARSIZ; ESLESME YANLIS (PyPI brat annotation araci degil)
+UIAutomator|pip:uiautomator|ZARARSIZ
+openGym|pip:gym|ZARARSIZ; ESLESME SUPHELI (gym=OpenAI Gym, openGym=DuarteSantos8/openGym)
+text.cortex|pip:textcortex|ZARARSIZ; wheel ile kur (sdist degil)

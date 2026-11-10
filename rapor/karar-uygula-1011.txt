@@ -27,4 +27,4 @@ KARAR-UYGULA-2 (11 Kas): yalniz okuma; kurulum baslatilmadi (PID 31432 / disk_ar
 2d harvey-labs (gh:harveyai/harvey-labs, MIT, arsivli degil, repo 2129 MB; kaynak: rapor/kaynak-bul-1011.tsv:342 / omer-sorulacak.tsv:138): Harvey'in hukuki is icin LLM ajanlarini degerlendiren acik kaynak 'Legal Agent Benchmark (LAB)' - 2010 gorev (24 hukuk alani + sozlesme) verisi + yurutme/degerlendirme harness'i
 indirilenler tmp/e-boyut/ altinda birakildi (silme yok)
 3 commit (push yok): rapor/karar-uygula-1011.txt + rapor/karar-d-kalem-1011k.txt
-4 commit 918c335f (push yok)
+4 commit d29a8913 (karar-uygula-1011.txt); karar-d-kalem-1011k.txt sonraki commit: git log -1 -- rapor/karar-d-kalem-1011k.txt (push yok)
