@@ -128,6 +128,7 @@ def yaz(k, sinif, kaynak, durum, yol="", not_="", kanit=""):
     if k in IPTAL and durum != "SONRA": return  # sure siniri asilan kalemin gec gelen sonucu yazilmaz
     if durum == "KURULDU-DOGRULANMADI": durum = "KURULDU-TEST-KALDI"
     SON[k] = (sinif, kaynak, durum, yol, not_)
+    print(f"[{time.strftime('%H:%M')}] kalem={k} sonuc={durum}", flush=True)  # 1011kb: kalem sonu satiri, stdout log'una flush
     if durum == "HATA": SIG[imza(not_)] += 1
     with KILIT:
         with open(R / "kurulum-ilerleme-1011.log", "ab") as lf:  # D1 1011: kalem basina tek satir, UTF-8
@@ -843,6 +844,7 @@ def _isle0(r):
                 f.write(time.strftime("%H:%M:%S") + f" RAM-BEKLEDI {k} (3 dk, sonuc yazilmadi; sonraki kosuda denenir)\n")
             return None
         sure = AGIR_SURE if agir else HAFIF_SURE  # kalem basi toplam sure siniri (1011c: 300/960)
+        print(f"[{time.strftime('%H:%M')}] kalem={k} sonuc=BASLADI", flush=True)  # 1011kb: kalem basi satiri
 
         def _is():
             DL.k, DL.son = k, time.time() + sure
