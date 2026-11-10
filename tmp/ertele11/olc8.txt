@@ -1,0 +1,4 @@
+tmp/ertele9/tarif.jsonl 494 sn
+tmp/ertele10/tarif31.jsonl 278 sn
+tmp/ertele7/tarif.jsonl 229 sn
+tmp/ertele7/tarif2.jsonl 402 sn

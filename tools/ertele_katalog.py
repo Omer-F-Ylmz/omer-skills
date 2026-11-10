@@ -115,7 +115,19 @@ def _cf(model, govde, zaman=120):
 
 
 def _gom(metinler):
-    return _cf("@cf/baai/bge-m3", {"text": metinler})["data"]
+    """ERTELE-3 tur8: CF 429/ağ hatasında yerel ollama bge-m3 (aynı model, kosinüs 1,0 ölçüldü)."""
+    try:
+        return _cf("@cf/baai/bge-m3", {"text": metinler})["data"]
+    except Exception as e:
+        import time
+        import urllib.request
+        kok = Path(__file__).resolve().parents[1]
+        if (kok / ".kos" / "yerel-model.kapali").exists():
+            with open(kok / ".kos" / "kopru" / "ertelenen-yerel.log", "a", encoding="utf-8") as f:
+                f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + "ERTELENDI bge-m3 yerel gomme (yerel-model.kapali): " + repr(e)[:120] + "\n")
+            raise
+        r = urllib.request.Request("http://localhost:11434/api/embed", data=json.dumps({"model": "bge-m3", "input": metinler}).encode())
+        return json.load(urllib.request.urlopen(r, timeout=120))["embeddings"]
 
 
 def _llm(istem, max_tokens=200):
@@ -155,7 +167,12 @@ def _anlamsal(gorev):
     try:
         import numpy as np
         yollar = json.loads((EV / "ertele-gomme.json").read_text(encoding="utf-8"))
-        q = np.asarray(_gom([gorev])[0], dtype=np.float32)
+        onb_yol = EV / "ertele-sorgu-gomme.json"
+        onb = json.loads(onb_yol.read_text(encoding="utf-8")) if onb_yol.exists() else {}
+        if gorev not in onb:
+            onb[gorev] = _gom([gorev])[0]
+            onb_yol.write_text(json.dumps(onb, ensure_ascii=False), encoding="utf-8")
+        q = np.asarray(onb[gorev], dtype=np.float32)
         return dict(zip(yollar, (np.load(GOMME).astype(np.float32) @ (q / np.linalg.norm(q))).tolist()))
     except Exception:
         return {}
@@ -167,9 +184,9 @@ def _birlesik(gorev, d, n):
     an = _anlamsal(gorev)
     gm = sorted(((an[d[ad]["yol"]], ad) for ad in d if d[ad]["yol"] in an), reverse=True)
     rrf = collections.Counter()
-    for liste, w in ((bm, 1.0), (gm, 1.0 if an else 0)):
+    for liste, w in ((bm, 1.0), (gm, 2.0 if an else 0)):  # tur8: 1:2, k=10 (kör skill ilk-12 15→20/30, ajan 29→29)
         for i, (_, ad) in enumerate(liste[:200]):
-            rrf[ad] += w / (60 + i)
+            rrf[ad] += w / (10 + i)
     cikti, gor = [], set()
     for ad, _ in rrf.most_common():
         if d[ad]["yol"] not in gor:
@@ -177,6 +194,8 @@ def _birlesik(gorev, d, n):
             cikti.append(ad)
         if len(cikti) == n:
             break
+    if not an:
+        cikti.append("!GOMME_YOK")
     return cikti
 
 
@@ -186,7 +205,10 @@ def ara(gorev, n=12):
     mudur = _mudur(gorev, d)
     o = [f"{ad} · müdür skill · {d[ad]['acik'][:110]}\n  → özel skill (işe en yakın): {', '.join(_ozel_sira(gorev, d, ad)) or '-'}"
          for ad in mudur]
-    bir = [ad for ad in _birlesik(gorev, d, n + len(mudur)) if ad not in mudur][:n]
+    bir = _birlesik(gorev, d, n + len(mudur))
+    if "!GOMME_YOK" in bir:  # tur8: sessiz BM25'e düşüş tur7'de skill bulmayı 3/30'a indirdi
+        o.append("UYARI: anlamsal arama yok (CF + ollama bge-m3 erişilemedi); sonuç yalnız anahtar kelime")
+    bir = [ad for ad in bir if ad not in mudur and ad != "!GOMME_YOK"][:n]
     o += [f"{ad} · {d[ad]['tur']} · {d[ad]['acik'][:110]}" for ad in bir]
     gor = set(bir) | set(mudur)
     kartlar = [k for k in aa.ara(gorev)["kartlar"] if k.get("tur") in ("skill", "ajan", None) and k["ad"] not in gor][:4]

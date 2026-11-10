@@ -1,0 +1,17 @@
+tmp/ertele9/tarif.jsonl 406 sn
+Traceback (most recent call last):
+  File "C:\Projeler\omer-skills\tmp\ertele11\olc8.py", line 9, in <module>
+    t = json.loads(x); o = ek.ara(t["tarif"])
+                           ^^^^^^^^^^^^^^^^^^
+  File "C:\Projeler\omer-skills\tools\ertele_katalog.py", line 204, in ara
+    d = _dizin()
+        ^^^^^^^^
+  File "C:\Projeler\omer-skills\tools\ertele_katalog.py", line 72, in _dizin
+    return json.loads(DIZIN.read_text(encoding="utf-8")) if DIZIN.exists() else kur()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+MemoryError
+tmp/ertele7/tarif.jsonl 113 sn
+tmp/ertele7/tarif2.jsonl 83 sn

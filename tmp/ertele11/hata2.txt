@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Projeler\omer-skills\tmp\ertele11\hata2.py", line 8, in <module>
+    q=ek._gom([t]); print("q",len(q[0]))
+      ^^^^^^^^^^^^
+  File "C:\Projeler\omer-skills\tools\ertele_katalog.py", line 120, in _gom
+    return _cf("@cf/baai/bge-m3", {"text": metinler})["data"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projeler\omer-skills\tools\ertele_katalog.py", line 114, in _cf
+    return json.load(urllib.request.urlopen(r, timeout=zaman))["result"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+onbellekte False 23
+yollar 10648
+G (10648, 1024) float16

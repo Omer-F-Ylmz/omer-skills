@@ -1,0 +1,4 @@
+tmp/ertele9/tarif.jsonl gm:19/22/24 yuva2:17/20/24 yuva3:15/19/24 yuva4:14/19/24
+tmp/ertele10/tarif31.jsonl gm:24/26/27 yuva2:23/25/27 yuva3:21/25/27 yuva4:20/24/27
+tmp/ertele7/tarif.jsonl gm:20/21/21 yuva2:26/27/27 yuva3:28/29/29 yuva4:29/29/29
+tmp/ertele7/tarif2.jsonl gm:22/24/24 yuva2:26/28/28 yuva3:26/28/28 yuva4:28/28/28

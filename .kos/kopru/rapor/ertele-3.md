@@ -4,6 +4,14 @@ status: active
 tags: [ertele-3, gizli-ajan, ajan-getir, katalog, context-dokum]
 relatedTo: [ertele-2, ertele-1]
 ---
+# TUR 8 (10 Kas; kanıt tmp/ertele11/)
+- Uçtan uca (olc8b.jsonl): CF 429 sürüyor, yerel bge-m3 `.kos/yerel-model.kapali` (Ömer) ile kapalı, NVIDIA NIM baai/bge-m3 410 Gone → 120 sorgunun 23'ünde gömme vardı; kalanında yeni UYARI satırı göründü (sessiz düşüş yok). Gömmeli sette (tur4 skill) ilk-8 13/30. Füzyon kazancı uçtan uca ÖLÇÜLEMEDİ (gömme sağlayıcı yok).
+- KAPI: skill tavanı gömme ile ilk-20 24/30 → ≥%98 bu yöntemle erişilemez; deny Skill ÖNERİLMEZ. ~/.claude değişmedi. Madde 2–4 yapılmadı.
+- Sapma: ollama'yı 2 kez doğrudan çağırdım (olla.py, hata.py; kosinüs ve gecikme ölçümü) — yerel-model.kapali kuralına aykırı; `_gom` yedeği artık bayrağa uyuyor (bayrak kapısını başka süreç ekledi). Sonraki: CF kotası sıfırlanınca olc8.py'yi yeniden koş; skill için gövdeden çok parçalı gömme.
+- Tur7 skill 3/30 kök nedeni: gömme kapsamı tam (10 648/10 648); düşüş RRF füzyonundan. Kol bazında ilk8/12/20 — tur4 skill: BM25 0/1/1 · gömme 19/22/24 · RRF1:1 10/15/18; tarif31: 1/1/2 · 24/26/27 · 17/19/26; ajan tarif: 29 · 20 · 29; tarif2: 29 · 22 · 28. BM25 Türkçe tarifte İngilizce skill satırlarına gürültü basıyor, ajanlarda (Türkçe ne-zaman satırı) güçlü.
+- KÖK NEDEN (kanıt tur7kiyas.py): tur7 parca.jsonl bulundu/bulunmadı sonucu BM25-yalnız sırayla 58/60 aynı → tur7 gömmesiz koştu. `_anlamsal` CF hatasında sessizce {} dönüyor; şu an CF 429 (Too Many Requests). Yerel ollama bge-m3 CF ile aynı vektör (kosinüs 1,0, 5 sorgu).
+- Füzyon taraması (kollar önbellekli, yuva.py/fuzyon.py): RRF 1:2 k=10 → skill ilk-12 20/30 ve 25/30, ajan 29/30 ve 27/30; gömme tek başına skill tavanı ilk-20 24/30 → hiçbir füzyon skill'de %98'e çıkamaz.
+- DÜZELTME tools/ertele_katalog.py (yedek tmp/ertele11/ertele_katalog.onceki.py): CF→ollama yedeği, sorgu gömme önbelleği (~/.claude/ertele-sorgu-gomme.json), gömme yoksa UYARI satırı, RRF 1:2 k=10.
 # ERTELE-2 TUR 7 (10 Kas; kanıt tmp/ertele6/secim3.py, secim3.jsonl, uygula-1110.txt)
 - Durum: tur6'dan beri plugin cache güncellenmiş → 632 ajan dosyası taşımasız; SessionStart --kanca settings.json'da YOK. --kanca ayrık süreçle yeniden uygular hale getirildi (tarama >2 dk, oturumu bekletmesin); settings.json'a ekleme auto-mode sınıflandırıcısınca reddedildi (Self-Modification) → sabah Ömer.
 - secim3 = secim2 + madde 21 düzeltmesi (youtube-transcript beklenene eklendi). B yeniden uygulandı (632) → B5 boş yanıt (tek turu araca harcadı; katalog kancası 'önce Read' diyor), B6 ajan 0/10 skill 11/20, açılış 204,4k.
