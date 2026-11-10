@@ -47,8 +47,25 @@ HAFIF_SER = HafifSerit()
 META = {}
 TOPLU = {}  # % — üstünde yeni işçi açılmaz
 MODEL_TAVAN = 15 * 2**30  # bu koşuda HF'ten indirilecek toplam üst sınır
-SUPHE = re.compile(r"curl[^|\n]*\|\s*(ba)?sh|wget[^|\n]*\|\s*(ba)?sh|iex\s*\(|-enc(odedcommand)?\b|FromBase64String|base64\s+(-d|--decode)|atob\(|\.ssh[\\/]|credentials|keychain|process\.env\[?.*(TOKEN|KEY|SECRET)", re.I)
+SUPHE = re.compile(r"iex\s*\(|-enc(odedcommand)?\b|FromBase64String|base64\s+(-d|--decode)|atob\(|\.ssh[\\/]|credentials|keychain|process\.env\[?.*(TOKEN|KEY|SECRET)", re.I)
 SAYAC = {"model_bayt": 0}
+# 1011k: curl|sh deseni tek başına RED değil; betik URL'si resmi alan ya da kalemin kendi reposundan değilse RED
+BORU = re.compile(r"(?:curl|wget)\b[^|\n]*\|\s*(?:ba)?sh\b", re.I)
+RESMI_ALAN = {"bun.sh", "astral.sh", "junie.jetbrains.com", "gh.io", "code-server.dev", "getvoicemode.com", "getconcord.ai", "www.mcp-for-blender.com"}
+
+
+def boru_suphe(metin, repo=None):
+    for m in BORU.finditer(metin):
+        u = re.search(r"https?://([^/\s'\"|]+)(/[^\s'\"|]*)?", m.group(0))
+        if not u:
+            return m.group(0)[:50]
+        host, yol = u.group(1).lower(), (u.group(2) or "").strip("/").split("/")
+        if host in RESMI_ALAN:
+            continue
+        if host == "raw.githubusercontent.com" and repo and len(yol) >= 2 and "/".join(yol[:2]).lower() == repo.lower():
+            continue
+        return m.group(0)[:50]
+    return None
 TUR2 = "--tur2" in sys.argv  # HATA kalemlerini (büyük repo, zaman aşımı, derleme, komut adı) bir kez daha dener
 if TUR2: TKALEM = 600
 KAPI = "--sadece-kapi" in sys.argv  # kapılar (eşleşme+güvenlik) koşar, kurulum yapmaz: KAPI-GECTI
@@ -381,10 +398,13 @@ def klonla(repo, seyrek=False):
     return (d, "") if c == 0 else (None, o[-150:])
 
 
-def betik_tara(metin):
+def betik_tara(metin, repo=None):
     """yaşam-döngüsü betik içeriği: regex + gitleaks (+ semgrep p/secrets); şüphe -> neden döner."""
     if SUPHE.search(metin):
         return "şüpheli desen: " + SUPHE.search(metin).group(0)[:50]
+    bs = boru_suphe(metin, repo)
+    if bs:
+        return "şüpheli desen: " + bs
     with tempfile.TemporaryDirectory() as t:
         (Path(t) / "betik.txt").write_text(metin, encoding="utf-8")
         c, o = run(["gitleaks", "detect", "--no-git", "-s", t, "--redact", "--no-banner", "-l", "error"], 60)
@@ -897,7 +917,7 @@ def _isle_ic(r):
                 return yaz(k, sinif, kay, "AGIR-SONRA", "", f"repo çok büyük ({meta[2] // 1024} MB), klonlanmadı; ağır şerit sonra (hata değil)")
             d, h = klonla(ad, seyrek=TUR2 and sinif == "SKILL")
             if d is None: return yaz(k, sinif, kay, "HATA", "", "klon: " + h)
-            neden = betik_tara(repo_betikleri(d)) if repo_betikleri(d).strip() else ""
+            neden = betik_tara(repo_betikleri(d), ad) if repo_betikleri(d).strip() else ""
             if neden and k not in ONAYLI: return yaz(k, sinif, kay, "GUVENLIK-RED", str(d), neden)
             if KAPI: return yaz(k, sinif, kay, "KAPI-GECTI", str(d), "kurulum onay bekliyor")
             if sinif == "SKILL":

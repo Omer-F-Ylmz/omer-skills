@@ -1,0 +1,6 @@
+KARAR-UYGULA-1 basladi 01:00
+1 yedek tools/kurulum_d2.py.bak-1011k alindi
+2 SUZGEC: kurulum_d2.py boru_suphe() eklendi (curl|wget ... |sh: URL resmi alan listesinde ya da raw.githubusercontent.com/<kalemin repo>'sundaysa gec; URL'siz/yabanci alan RED). tools/suzgec_test_1011k.py: kirmizi gorüldü (7/7 TypeError) -> yesil 7/7.
+3 SAYILAR: omer-sorulacak.tsv sebep 'şüpheli desen' = 51 kalem; karar-a-kalem-1011k.txt = 51 (| ayrik); 2 GB ustu = 0 (karar-a-2gb-1011k.txt bos). Repo boyutu yalniz 26 kalem icin sorgulanabildi (coz dosyalarinda kaynagi var); 25 kalem adi kurulum-coz*.tsv'de birebir yok (ornek: 'Caveman' vs 'Caveman skill'), boyut sorgulanamadi.
+UYARI: varsayilan --coz (kurulum-coz.tsv) yalniz 25 kalemi icerir (1'i kurulum-coz-3.tsv'de); digerleri kurulum_d2'de sessizce atlanir. Emirdeki komut aynen verildi.
+4 BLOKE: schtasks /Create (omer-karar-a-1011k) auto-mode siniflandiricisi tarafindan reddedildi; gorev olusturulmadi, surec baslatilmadi, PID yok. Dolanilmadi. karar_a_baslat.cmd yazildi, calistirilmadi.
