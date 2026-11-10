@@ -1,0 +1,18 @@
+pymatgen	KURULDU	C:\Users\pc\.venvs\ana-liste312\pymatgen-3.12	venv py3.12: import pymatgen ok (C:\Users\pc\.venvs\ana-liste312\pymatgen-3.12)
+claude-trace npm view c=0	'{\n  "name": "@mariozechner/claude-trace",\n  "version": "1.0.9",\n  "license": "MIT",\n  "bin": {\n    "claude-trace": "dist/cli.js"\n  }\n}'
+claude-trace	KURULDU	npm -g c=0	C:\Users\pc\AppData\Roaming\npm\claude-trace.cmd --version: [0;34mClaude Trace[0m
+whisper release c=0	''
+whisper model indir c=0 boyut=147964211	
+whisper assets c=0 []
+whisper-cli YOK (release zip bulunamadi)
+HIA: tsv'de yok
+execute_sql	YANLIS-ESLESME		kalem adi execute_sql ile repo dinedal/textql (Go CLI) eslesmiyor (E3 14)
+sentiment	KAYNAK	C:\Users\pc\Desktop\Claude ile yapılanlar\araclar\ana-liste\vivekn__sentiment	yalniz klon; import sentiment kurulu degil; KURULDU degil (E3 16)
+pymatgen	KURULDU	C:\Users\pc\.venvs\ana-liste312\pymatgen-3.12	venv py3.12: import pymatgen ok; skill de kurulu (E3 17)
+DeepSeek Harness	KAYNAK	C:\Users\pc\Desktop\Claude ile yapılanlar\araclar\ana-liste\deepseek-ai__deepseek-harness	CLI degil, sablon/kutuphane; komut yok (E3 22)
+list_objects	YANLIS-ESLESME		kalem adi list_objects ile repo yasirkula/UnityAssetUsageDetector eslesmiyor (E3 23)
+Firecracker	KAYNAK	C:\Users\pc\Desktop\Claude ile yapılanlar\araclar\ana-liste\firecracker-microvm__firecracker	model degil (microVM); yalniz klon; KURULDU degil (E3 26)
+voicebox: tsv'de yok
+Wav2Lip	AGIR-SONRA	C:\Users\pc\Desktop\Claude ile yapılanlar\araclar\ana-liste\Rudrabha__Wav2Lip	checkpoints yok; agirlik agir serit sonra (E3 30)
+whisper.cpp	KAYNAK	C:\Users\pc\Desktop\Claude ile yapılanlar\araclar\ana-liste\ggml-org__whisper.cpp	whisper-cli dogrulanamadi; KURULDU degil (E3 29)
+claude-trace	KURULDU	npm:@mariozechner/claude-trace

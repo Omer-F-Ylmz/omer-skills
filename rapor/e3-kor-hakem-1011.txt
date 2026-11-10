@@ -1,0 +1,51 @@
+E3 KOR HAKEM 1011 - 30 kalem (seed 1011; secim: tmp\e3_secim.tsv; betik: tmp\e3_sec.py). kurulu_dogrula_1011.py sonucuna bakilmadi. Kurulum/silme/duzeltme yapilmadi.
+Hukum: GECTI / KALDI / YANLIS. Kanit = komut -> cikti.
+
+--- 1-5 ---
+1 SKILL auto-dream: GECTI. ls ~/.claude/skills|rg dream -> dream/ ; grandamenium SKILL.md 14440B, frontmatter name:dream, description Memory consolidation (ilgili)
+2 SKILL QwenPaw: GECTI. ls ~/.claude/skills|rg agentscope -> 19 agentscope-ai-* skill; repo'da 54 SKILL.md (iddia 45; kismen kurulu, biri docx SKILL.md name:docx ok)
+3 SKILL Anthropic skills pack: GECTI. ~/.claude/skills/anthropics-{pdf,docx,skill-creator,algorithmic-art} var; repoda 20 SKILL.md (iddia 19)
+4 SKILL copywritingskills-rmbc: GECTI. ~/.claude/skills/rmbc-context, rmbc-copy-audit var; repoda 42 SKILL.md
+5 SKILL Howie: GECTI (sarmalayici). ~/.claude/skills/linzhp-howie/SKILL.md 1009B, name+description var, icerik Howie AIML ile ilgili; arac kendisi calistirma yolu yok (not: 'calistirma yolu 0')
+
+--- 6-10 ---
+6 SKILL fact-checker: GECTI. ~/.claude/skills/fact-checker/ var; daymade repo 121 SKILL.md
+7 SKILL claude-shorts: GECTI. SKILL.md 13166B, name:shorts, description longform-to-shortform; ~/.claude/skills/shorts var
+8 SKILL fal: GECTI. yol bos/YOK ama .venvs/ana-liste312/fal-3.12/Scripts/python.exe -c "import fal" -> fal ok (fal 1.84.0); ~/.claude/skills/fal-ai-media, fal-audio, fal-generate var. (ana-liste venv'de import FAIL: bu kalem sadece fal-3.12 venv'inde)
+9 SKILL n8n Agent Builder: GECTI. ~/.claude/skills/czlonkowski-n8n-* var; repo 15 SKILL.md
+10 PAKET HIA: KALDI. klon var (rajisharma06__HIA...), kurulum yok; ana-liste venv'de import hia -> ModuleNotFoundError. Not zaten 'kaynak; kurulum betigi yok'
+
+--- 11-15 ---
+11 PAKET Docker Hub MCP: GECTI. iddia edilen yol YOK; ama .venvs/ana-liste312/GeniusTechnoMystic__docker-hub-mcp-3.12 venv'inde import docker_hub_mcp -> dh ok (varsayilan/ana-liste venv'de import FAIL)
+12 PAKET Claude Code Security Review: GECTI. klasor var: action.yml 14K, claudecode/, scripts/ (GitHub Action; paket degil, kaynak yeterli)
+13 PAKET Prettier: GECTI. ana-liste-npm/node_modules/.bin/prettier.cmd --version -> 3.9.10 (PATH'te degil, global degil; kurulum dizininde)
+14 PAKET execute_sql (textql): KALDI. yol YOK; ana-liste altinda *textql* yok; ayrica kalem adi 'execute_sql' ile repo (dinedal/textql, Go CLI) eslesmesi supheli
+15 PAKET JSDoc: GECTI. ana-liste-npm/node_modules/.bin/jsdoc.cmd --version -> JSDoc 4.0.5
+
+--- 16-20 ---
+16 PAKET sentiment (vivekn): KALDI. klon var (info.py, metric.py), kurulum yok; import sentiment -> ModuleNotFoundError (ana-liste, ana-liste312-paddle)
+17 PAKET pymatgen: KALDI. ~/.claude/skills/pymatgen/SKILL.md 18749B ok (skill var) ama import pymatgen -> ModuleNotFoundError (sistem python + ana-liste venv); skill 'lazy uv' diyor, paket kurulu degil
+18 CLI fastfetch: GECTI. where fastfetch -> C:\Users\pc\.local\bin\fastfetch.exe; --version -> fastfetch 2.71.0
+19 CLI FinceptTerminal: GECTI. C:\Program Files\FinceptTerminal\FinceptTerminal.exe 39.5M var (GUI; baslatilmadi)
+20 CLI claude-trace: YANLIS. kurulan = claude-tap (liaohch3/claude-tap): where claude-tap -> .local\bin\claude-tap.exe, --version 'claude-tap 0.1.dev1'. 'claude-trace' adi baska bir projeye ait (claude-trace komutu PATH'te yok: where claude-trace -> bulunamadi beklenir; dogrudan sinanmadi, adi bilgiyle)
+
+--- 21-25 ---
+21 CLI MVT: GECTI. where mvt -> .local\bin\mvt.exe; --help -> 'Usage: mvt [OPTIONS] [COMMAND]'
+22 CLI DeepSeek Harness: KALDI. klasor var (package.json, .claude, .agents) ama komut yok; kendi notu 'CLI degil: KUTUPHANE/SABLON/BELGE'
+23 CLI list_objects: YANLIS. kalem adi list_objects, kaynak yasirkula/UnityAssetUsageDetector (Unity editor kutuphanesi); yol YOK, PATH'te komut yok (tsv notu: global kurulacak komut yok)
+24 CLI claude-squad: GECTI. where -> .local\bin\claude-squad.exe; --help -> 'Claude Squad - Manage multiple AI agents...' (--version desteklenmiyor: unknown flag)
+25 CLI rg: GECTI. rg --version -> ripgrep 15.2.0
+
+--- 26-30 ---
+26 MODEL Firecracker: KALDI. model degil (microVM); sadece klon, where firecracker -> bulunamadi, agirlik yok
+27 MODEL voicebox: KALDI. klon; find *.pth/.bin/.gguf/.onnx/.safetensors >1M -> 0 dosya
+28 MODEL Retro: GECTI (sinif hatali). garrytan__gstack/retro/SKILL.md 51604B; ~/.claude/skills/garrytan-retro var. Model degil skill; skill olarak kullanilabilir
+29 MODEL whisper.cpp: KALDI. models/ icinde yalniz for-tests-ggml-base*.bin (test sozlugu, kucuk), gercek model yok; whisper-cli PATH'te yok (.local\bin\main.exe ilgisi dogrulanmadi)
+30 MODEL Wav2Lip: KALDI. checkpoints/ yalniz README.md (46B); *.pth yok
+
+=== OZET ===
+GECTI 19 / KALDI 9 / YANLIS 2 (SURE asimi 0)
+Tur: SKILL 9: 9 GECTI. PAKET 8: 4 GECTI (11,12,13,15), 4 KALDI (10,14,16,17). CLI 8: 5 GECTI (18,19,21,24,25), 1 KALDI (22), 2 YANLIS (20,23). MODEL 5: 1 GECTI (28, skill), 4 KALDI (26,27,29,30)... Not: 29 da KALDI -> MODEL KALDI 4 = 26,27,29,30; Firecracker/voicebox/whisper.cpp/Wav2Lip.
+Ortak sebep sinifi: KALDI'larin 9'u 'klonlandi (kaynak)' durumunun KURULDU sayilmasi (HIA, sentiment, voicebox, Wav2Lip, whisper.cpp, Firecracker, DeepSeek Harness) + paket/agirlik hic kurulmamis (pymatgen, textql yol yok). YANLIS: kalem adi != kurulan repo (claude-trace->claude-tap, list_objects->UnityAssetUsageDetector).
+Yan bulgu: iddia edilen yol bos/YOK olup baska venv'de kurulu olanlar (fal, docker_hub_mcp) var; 'import ok' tek venv'e bagli (ana-liste312/<repo>-3.12), varsayilan venv'de FAIL.
+bitti

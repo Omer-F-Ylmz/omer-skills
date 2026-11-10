@@ -1,0 +1,7 @@
+KAPANIS-P2 1011 (commit yok)
+1 Kuru deneme (kurulum_d2_kuru_1011c.py): surum=YENI, 20.6 sn, 4 kalem; ASILI-DIS -> SONRA (kok: 12 sn kalem siniri asildi, 1 surec agaci olduruldu, 2. deneme yok). Betik sonrasi cocuk surec sayisi (git/pip/npm/python, MARK'li) = 0, exit 0. kurulum_d2.py degismedi.
+2 jev_kanca olcum (20 olcum, 0.3 sn ara): ONCE (HEAD, esli senkron) n=5 p50=2338 p95=4806 ms; SONRA n=20 p50=165 p95=173 ms (hedef <500 gecti). Calisma-ici ilk tur (duzeltme oncesi) p50=136 p95=144.
+3 Bulgu: calisma-agacindaki hizli yolun arka iscisi HIC calismiyordu (io.StringIO'da reconfigure yok -> AttributeError, BaseException yutuyordu) = kanca islevi kayipti; hook.log'a satir dusmuyordu. Duzeltme: stdin/stdout TextIOWrapper(BytesIO) + isci HOOK_SN=8 (eski 2 sn her seferinde zaman-asimi veriyordu). Dogrulama: isci artik hook.log'a satir yazar (act-yok 2828 ms, zaman-asimi degil); jev pytest 87 gecti.
+4 Not: oneri bir istem gecikmeli basilir (onceki istemin arka plan sonucu); islev ayni, gecikme tasarim geregi. Bu tur ornek istemlerde Act cikmadigi icin bekleyen-*.json uretilmedi, "bas" yolu uygulamada gorulmedi.
+Degisen: tools/jev_kanca.py (HEAD'e gore ayrica onceki turdan gelen hizli yol da commit'lenmemis). Artik ~/.config/jev/girdi-*.json (0B, 4 adet) ve test bekleyen dosyalari silindi.
+Araclar: Bash, Read, Edit, Write; python -m pytest (jev); Get-CimInstance (kuru betik icinde). LLM cagrisi: en fazla 5 + 3 isci = 8 (tavan 10).

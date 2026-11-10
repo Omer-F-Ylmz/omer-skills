@@ -1,0 +1,9 @@
+1 Surec temizligi: kurulum_d2 / kurulu_dogrula calistiran surec = 0 (Get-CimInstance CommandLine taramasi bos); kapatilan 0.
+2 KIRMIZI (duzeltmesiz): walk cagrisi=24 (beklenen 3); uzunluklar=[6,6,6,6,6,6,6,6] -> KIRMIZI
+2 YESIL (duzeltmeli):    walk cagrisi=3 (beklenen 3); uzunluklar=[6,6,6,6,6,6,6,6] -> YESIL
+2 Disk onbellegi: ikinci yuklemede os.walk=0, indeks=6 (mtime ayni -> json'dan yuklendi)
+Degisen: tools/kurulu_dogrula_1011.py (ad_indeksi: Lock + _IX_TAMAM + rapor/ad-indeks-1011.json mtime onbellegi; import json)
+Degisen: tools/kurulum_d2.py (main: kur/ikinci fazinda havuzdan once KD.ad_indeksi() bir kez)
+Yeni: tools/ad_indeksi_test_1011.py (8 thread, os.walk sayaci; sahte kokler tmp/ad-test/)
+Not: yarisin yalniz walk tekrari degil, _IX'in yarim doldurulup erken donmesi de kilit altinda kapandi. Commit yok.
+Araclar: PowerShell (Get-CimInstance), Grep/Read/Edit/Write, Bash+python -I, py_compile. Atlanan: katalog/skill cagrisi (dar, tek dosyalik arac duzeltmesi).

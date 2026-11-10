@@ -1,0 +1,12 @@
+﻿KAPANIS 1011 (ozet, <=25 satir)
+P1 surec temizligi: kurulum_d2/kurulu_dogrula calisan surec 0. ad_indeksi yarisi: KIRMIZI walk=24 -> YESIL walk=3 (Lock + _IX_TAMAM + rapor/ad-indeks-1011.json mtime onbellegi); 2. yuklemede os.walk=0.
+P1 degisen: tools/kurulu_dogrula_1011.py, tools/kurulum_d2.py (main: havuzdan once KD.ad_indeksi() bir kez); yeni tools/ad_indeksi_test_1011.py.
+P2 kuru deneme (kurulum_d2_kuru_1011c.py): surum YENI, 20.6 sn, 4 kalem; ASILI-DIS -> SONRA (12 sn kalem siniri asildi, 1 surec agaci olduruldu, 2. deneme yok).
+P2 jev_kanca: ONCE p50=2338 p95=4806 ms (n=5) -> SONRA p50=165 p95=173 ms (n=20, hedef <500 gecti). Bulgu: hizli yol arka iscisi hic calismiyordu (io.StringIO reconfigure AttributeError, BaseException yutuyordu). Oneri bir istem gecikmeli basilir (tasarim).
+P2 degisen: tools/jev_kanca.py (+ tools/jev_kanca_olcum_1011.py). LLM cagrisi 8 (tavan 10).
+P3 E2 ilk kosu PID 31072 22:23 baslamisti (sonuc.tsv satir_once=9045); P4B adim 3 itibariyle PID yok (olmus).
+P4B ad_indeksi_test_1011: YESIL (T1,T2,T2b,T3 rg==os.walk 6/6). rg sure olcumu ATLANDI (takildi, karar P4C).
+P4C E2 yeniden basladi PID 43100 23:46: python -u tools/kurulum_d2.py --faz kur --kalem @rapor/e2-kalem-1011c.txt --zorla --is 3
+P4C E2 4 dk: biten kalem 0; log 0 satir; PID 43100 canli ama ad_indeksi os.walk icinde (kurulu_dogrula_1011.py:114/137); .err = faulthandler 4dk dokumu. KOK AYRI INCELENMEDI.
+ACIK: E2 sonuc yok; ad_indeksi ilk cagrisi 4 dk+ suruyor (onbellek json yoksa tam walk) -> sonraki turda walk kokleri/sure sinirlanmali. Surec 43100 hala calisiyor, durdurulmadi.
+Araclar: PowerShell (Get-CimInstance, Start-Process), Read, Bash+python -I, pytest (jev). Atlanan: katalog/skill/subagent (dar, tek betik isi).

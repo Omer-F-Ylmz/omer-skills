@@ -1,0 +1,1 @@
+﻿E2 baslatildi PID=31072 saat=22:23:20 sonuc.tsv satir_once=9045 komut: python -u tools/kurulum_d2.py --faz kur --kalem @rapor/e2-kalem-1011c.txt --zorla --is 3 (c koşusu argümanları kalem dosyası + kurulum_d2'den türetildi; c'nin orijinal komut satırı kayıtta yok)

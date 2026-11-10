@@ -1,243 +1,161 @@
-kalem	tur	tahmini_boyut	kaynak	neden
-PostgreSQL	uygulama	~300MB	winget PostgreSQL.PostgreSQL.17	psql kurulu degil; masaustu uygulamasi kurali
-Wifite	diger	~5MB	apt wifite (WSL Ubuntu)	guvenlik-ayri-dalga
-tshark	diger	~30MB	apt tshark (WSL Ubuntu)	guvenlik-ayri-dalga
-binwalk	diger	~10MB	apt binwalk (WSL Ubuntu)	guvenlik-ayri-dalga
-whatweb	diger	~5MB	apt whatweb (WSL Ubuntu)	guvenlik-ayri-dalga
-Eigent	uygulama	~100MB	gh release Eigent.Setup.1.0.7.exe	masaustu uygulamasi
-NaiboWang/EasySpider	uygulama	~200MB	gh release 7z	masaustu uygulamasi
-storytold/artcraft	uygulama	~100MB	gh release exe/msi	masaustu uygulamasi
-nvm-windows	uygulama	~10MB	coreybutler/nvm-windows	installer; node zaten kurulu
-Chocolatey	uygulama	~10MB	chocolatey msi	sistem paket yoneticisi
-Orchestrator.inc (agent-orchestrator)	uygulama	~150MB	gh release exe	Electron uygulamasi
-AnyPs5	diger	?	boykopovar/AnyPS5	guvenlik-ayri-dalga
-Scoop	uygulama	-	scoop.sh	sistem paket yoneticisi
-dist\yukle-1108\ (64 zip, 2384 skill, 39 MB)	yukle	39MB	tmp\sira10-paketler-0811.tsv	claude.ai Customize>Skills: zip tek tek yukle (kayit sayisi +64; Omer UI sayisina gore karar). Liste: ad araligi her zip icin dosyada
-ruvnet__claude-flow	yukle	22MB	~/.claude/skills/ruvnet__claude-flow	tek basina paketlenemedi (67 dosya, 21.9MB; 9MB siniri) - paketlenmedi
--21risk-automation, -2chat-automation	diger	0	~/.claude/skills	tireli adli kopya skill (21risk-automation/2chat-automation ikizi); paketlenmedi, silinmedi
-.ogg	uygulama	?	xiangyuecn/Recorder	9a/UYGULAMA?: uygulama olabilir
-1.400+ SVG logo referans kütüphanesi	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-2.5D page camera	uygulama	?	chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020	9a/UYGULAMA?: uygulama olabilir
-28-Day AI Sprint Roadmap	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-3D Icons	buyuk	?	ryanoasis/nerd-fonts	VARLIK-ARA: alindi araclar/varlik/3dicons (realvjy/3dicons CC0, 20MB)
-3MF	buyuk	?	sceneview/sceneview	Omer: alinmayacak (yanlis eslesme)
-4BLENDERADDONS	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-72pt: Fonts for Designers	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-88Vector	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-8Vector	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Account Menu	uygulama	?	nguyenphutrong/quotio	9a/UYGULAMA?: uygulama olabilir
-acme-dashboard	uygulama	?	cirosantilli/china-dictatorship	9a/UYGULAMA?: uygulama olabilir
-acme-storefront	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-AgentFlow Hero	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-AndroidWorldBenchmark	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-AnimatedSection	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Anthropic design system	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Anthropic HH-RLHF	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-AppearText	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Apple Activity Card	uygulama	?	NhaPhatHanh/github	9a/UYGULAMA?: uygulama olabilir
-Apple Design Resources	uygulama	?	chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020	9a/UYGULAMA?: uygulama olabilir
-Arbitrary Globe	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Aurel One-Headphone Website Template	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Bell Button	uygulama	?	jaityron/new-pac-wiki	9a/UYGULAMA?: uygulama olabilir
-Border Trail	uygulama	?	klonnet23/helloy-word	9a/UYGULAMA?: uygulama olabilir
-BoxerIdle	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-BoxerStepBack	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-BoxerStepForward	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-BoxerStepLeft	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-BoxerStepRight	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-brain.glb	buyuk	?	nirholas/three.ws	VARLIK-ARA: three.ws icinde yok (yalniz brainstem.glb); kaynak dogrulanamadi, indirilmedi
-Breathing Text	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Canvas Reveal Effect	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Carousel (karusel)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Castle II Environment Pack	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Caustics Background	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-CC3+ characters	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-cel-anime-80s	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Chaos High-Performance Physics and Destruction System (GDC 2019 Demo)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-char-curtain	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-character-retargeting.mp4	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Checkout wizard	uygulama	?	klonnet23/helloy-word	9a/UYGULAMA?: uygulama olabilir
-Circling Elements	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-ClashDisplay	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Claude Motion Designer Showreel	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Claude-Video-Stilleri.mp4	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-cN_ApartmentBuilding.blend	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-collee bag mockup	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Cormorant Garamond	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-CoverFlowCarousel	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-CursorBench 4.0	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Curved Input	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-DAIR Emotion	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Dark Souls Holo Card	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-DeepSearchQA	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-designmd.app	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Diesel Locomotive	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Digital Camouflage	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-DTC Brand Financial Model	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Dust kings scene	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-earshot sfx	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-EffectCore VFX Packs	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Elastic Line	uygulama	?	cirosantilli/china-dictatorship	9a/UYGULAMA?: uygulama olabilir
-en-US-AndrewNeural-M	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Encrypt Button	uygulama	?	Sfedfcv/redesigned-pancake	9a/UYGULAMA?: uygulama olabilir
-eroIkOSe SAKIN HA!(MEGA MIX)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-explainer	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Eye code kaynağı (görseller ve kod)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Facebook Like button	uygulama	?	harshalbenake/hbworkspace2-100	9a/UYGULAMA?: uygulama olabilir
-Facet Glass Hero	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-FadingVideo	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Fitness-Tracker-App	uygulama	?	Kennygunderman/state-of-health-tracker	9a/UYGULAMA?: uygulama olabilir
-fonts	buyuk	?	ryanoasis/nerd-fonts	VARLIK-ARA: alindi nerd-fonts-2 (JetBrainsMono+FiraCode zip)
-Fontshare	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-FontsNinja	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-FR_Procedural_Building	uygulama	?	Sfedfcv/redesigned-pancake	9a/UYGULAMA?: uygulama olabilir
-FR_SidewalkFollowBuilding	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-free sample libraries	uygulama	?	zszszszsz/.config	9a/UYGULAMA?: uygulama olabilir
-FreeDesignMD	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-FrenchBuilding.blend	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Full design systems	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Gallery	uygulama	?	dimsemenov/PhotoSwipe	9a/UYGULAMA?: uygulama olabilir
-GhostFont	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Glassy Login Form V3	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Glyphs & Grids	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Google Font	buyuk	?	google/fonts	9a/BUYUK: >=2GB
-Google Gemini Effect	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-gradial	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-GradientsHub	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-grocery-app	uygulama	?	widle-ai/Grocery-App	9a/UYGULAMA?: uygulama olabilir
-HardBench	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-hotelmanagement----full-stack	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-House/Senate Stock Watcher	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Humanity's Last Exam (Full)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Iconly	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-iconly.pro	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-icons	buyuk	?	ryanoasis/nerd-fonts	VARLIK-ARA: alindi material-icons+material-symbols npm
-ImageNet	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-InkReveal	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Inter	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-INTERFONT	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-iPhone 16 Pro Mockups	uygulama	?	sachinmotwani02/app-icon-mockup	9a/UYGULAMA?: uygulama olabilir
-iPhone 17 Pro 3D model	buyuk	?	Dujltqzv/Some-Many-Books	Omer: alinmayacak (yanlis eslesme)
-Iridescent silk	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Kinetic Monolith	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-KineticEditorial	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-kol saati imleci	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-kum saati imleci	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Letter Swap Hover	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Libertas Armory Characters	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Loading effect	uygulama	?	amosgyamfi/open-swiftui-animations	9a/UYGULAMA?: uygulama olabilir
-Loot Chest	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Lorc RPG icons	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Lumen Fonts	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Magnetic Drop Zone	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-markov-ai/cad-1000-hours	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Marquee Along SVG Path	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Material Icons	buyuk	?	ryanoasis/nerd-fonts	VARLIK-ARA: alindi material-icons npm (Apache-2.0)
-MathVision	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Mesh Text Hover	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Meteors	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Metric Card	uygulama	?	Sfedfcv/redesigned-pancake	9a/UYGULAMA?: uygulama olabilir
-Microsoft araştırması (AI uygulanabilirlik skoru tablosu)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Microsoft YaHei Bold	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-MicrosoftYaHeiBold.ttc	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-mlabonne/harmful_behaviors	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-mlabonne/harmless_alpaca	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-MMMUPro	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Modulare mittelalterliche NPC-Version 2	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Morning Inbox Dashboard	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Morph Popover	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Mura Studio Design System	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-My Cowork Skills Dashboard	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Nanum Pen Script	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Neobank blueprint	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Noctilus Submarine	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Noto Animated Emoji	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-NVIDIA voice model	uygulama	?	OpenWhispr/openwhispr	9a/UYGULAMA?: uygulama olabilir
-NYC_CornerBuilding.blend	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-OHLCV	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-OmerBench	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Onboarding Checklist	uygulama	?	usertour/usertour	9a/UYGULAMA?: uygulama olabilir
-One Ink Line	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Orb Bloom	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Orbit Carousel	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-OrbitBloom	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-ParallaxTot...	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-particles casberry	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-ParticleSphere	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-PCG Plants	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-pine_tree.glb	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Piraten-MoCap	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Pixelate SVG Filter	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Plucked Text	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-PricingSection	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Pro video geçiş efekti paketi	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-ProductCard.tsx	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Random Letter Swap	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Random Letter Swap Hover	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Raymarched Reflections	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-React Bits-Evil Eye	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Redemption (Killo-Gram)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Redemption by Killo-Gram	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-reel.tsx	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Ripples illüstrasyonu	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-RPG-Crafting & Environment VFX	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-saaslanding	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-safety-label-user-agg	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-satellite parking counts	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Scroll And Swap	uygulama	?	chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020	9a/UYGULAMA?: uygulama olabilir
-Sharur's Normandy Village	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Sharur's Normandy Village + PCG Plants	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-shimmer-air.wav	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Slide Text Button	uygulama	?	zszszszsz/.config	9a/UYGULAMA?: uygulama olabilir
-snowboarder-walking-with-a-frm-str_90855.png	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Sonniss GDC2018 Pack	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Spirit City: Lofi Sessions	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Split Button	uygulama	?	zszszszsz/.config	9a/UYGULAMA?: uygulama olabilir
-Spotlight Frames	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-spotlight-hero	uygulama	?	Sfedfcv/redesigned-pancake	9a/UYGULAMA?: uygulama olabilir
-Stack Panel	uygulama	?	cirosantilli/china-dictatorship	9a/UYGULAMA?: uygulama olabilir
-StackedDrawerMenu	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Stay Picker	uygulama	?	PBJ-2/clauderipple	9a/UYGULAMA?: uygulama olabilir
-STL	buyuk	?	Dujltqzv/Some-Many-Books	Omer: alinmayacak (yanlis eslesme)
-storefront-web	uygulama	?	aws-samples/aws-bookstore-demo-app	9a/UYGULAMA?: uygulama olabilir
-Suez One	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Superscene Emoji	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-SVGMaskEffect	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Swimming pool scene	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Symbols	buyuk	?	google/material-design-icons	VARLIK-ARA: alindi material-symbols npm (Apache-2.0)
-Sık sorulan sorular	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Table Editor Artifact	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Task Tracker	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Team Selector	uygulama	?	chikitang/A	9a/UYGULAMA?: uygulama olabilir
-TextCursorProximity	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Textmoji Animated	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-TextRotate	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-The Matrix Awakens: An Unreal Engine 5 Experience	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-threejs-sketchbook-gallery	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Tillana	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Tip Selector	uygulama	?	chikitang/A	9a/UYGULAMA?: uygulama olabilir
-toy-flipbook	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Transition Panel	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Twinkle, Twinkle, Little Star	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-uber-clone (alex996)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-uber-clone (CleverProgrammers)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-UGradient	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Underline Animation	uygulama	?	lhai36366/lhai36366	9a/UYGULAMA?: uygulama olabilir
-Underline To Background	uygulama	?	chikitang/A	9a/UYGULAMA?: uygulama olabilir
-Unreal Engine 4 Mannequin	buyuk	?	TCMabe/UE4_Paragon_Anims_on_Mannequin	9a/BUYUK: >=2GB
-VariableFont & Cursor	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-VariableFont Cursor Proximity	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-VariableFont HoverBy Random Letter	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-VariableFontHoverByLetter	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Vercel Tooltip	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Vertical Cut Reveal	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-VoiceGallery	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-waitlistpage	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-WebGLResume	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Whale Activity	uygulama	?	pmaji/crypto-whale-watching-app	9a/UYGULAMA?: uygulama olabilir
-Whenever You Need Somebody	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-WordReveal	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-x-reject.wav	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-XOX (Resmi TypeScript şablonu)	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Çerez banner	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
-Özel 404 sayfası	diger	?		9a/KAYNAK-YOK: kaynak-yok: gh aramasi eslesme yok
+kalem	sebep	onerilen_karar
+21st MCP	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/jonat	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+@supabase/supabase-js	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+ADB	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+AI Marketing Claude	GUVENLIK-RED: şüpheli desen: curl | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Affinity	hesap/ucret/giris gerekiyor: HAYIR: ecceman/affinity, bilgisayar ağ diyagramları için ücretsiz bir 2D sembol setidir; Affinity (D	Hesap/ucret karari: Omer; yoksa atla
+Agent Booster	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Agent Bridge	GUVENLIK-RED: şüpheli desen: curl -fsSL https://bun.sh/install | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+AgriciDaniel/claude-ads	GUVENLIK-RED: şüpheli desen: credentials	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+All-in-One WP Migration	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Analog	hesap/ucret/giris gerekiyor: HAYIR: Analog, ücretsiz kullanılabilecek ve ücretli yazılımların yerini tutan uygulamalar listesinde	Hesap/ucret karari: Omer; yoksa atla
+AppFlowy	GUVENLIK-RED: şüpheli desen: curl|bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Appium Server	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Apple Intelligence	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Arc UI	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+AutoThrottle	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Autodesk Fusion	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+BKLit	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+BRAT	GUVENLIK-RED: yalnız sdist (kurulumda setup.py yürütülür), atlandı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Base MCP	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Base Mode	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+BillionMail	GUVENLIK-RED: gitleaks: sır bulundu	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Blender MCP	GUVENLIK-RED: şüpheli desen: curl -LsSf https://www.mcp-for-blender.com/install	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Blender MCP add-on	GUVENLIK-RED: şüpheli desen: curl -LsSf https://www.mcp-for-blender.com/install	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Bolt	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Buildify	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+CBM Lens	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/DeusD	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Caveman	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/Juliu	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Christopherkahler/base	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/Chris	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Chrome DevTools Integration	GUVENLIK-RED: semgrep p/secrets bulgusu	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Claude Ads	GUVENLIK-RED: şüpheli desen: credentials	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Claude Code desktop app	hesap/ucret/giris gerekiyor: HAYIR: Bu repo, Claude Code desktop app'in kendisi değil. Uygulamanın kaybolan oturumlarını geri yük	Hesap/ucret karari: Omer; yoksa atla
+Claude SEO (AgriciDaniel/claude-seo)	GUVENLIK-RED: şüpheli desen: curl -fsSL ${REPO_URL}/raw/main/uninstall.sh | bas	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Claude SEO (claude-seo)	GUVENLIK-RED: şüpheli desen: curl -fsSL ${REPO_URL}/raw/main/uninstall.sh | bas	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Claude Subscription (DirectSDK)	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+ClaudeCodeFree	GUVENLIK-RED: şüpheli desen: curl -fsSL https://bun.sh/install | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Codeium	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Codex desktop app	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Concord MCP	GUVENLIK-RED: şüpheli desen: curl -fsSL https://getconcord.ai/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Copilot CLI	GUVENLIK-RED: şüpheli desen: curl -fsSL https://gh.io/copilot-install | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Cost Guardian	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/Manav	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Daydream	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Deep Agents	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+DeusData/codebase-memory-mcp	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/DeusD	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Developer Tools	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Dispatch	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Eevee	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Email Voice	hesap/ucret/giris gerekiyor: HAYIR: Repo, kişisel bir Node.js/Express projesi (login controller, service, db, migrations) ve 5 yı	Hesap/ucret karari: Omer; yoksa atla
+Exploit Agent	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Expo	repo 2 GB ustu: repo 2 GB ustu (3803 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+FILM	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+FactSet MCP	hesap/ucret/giris gerekiyor: HAYIR: Repo, FactSet'in resmi MCP sunucusunu Google ADK ile kullanan, kişisel hesaptaki (mgaur10) bi	Hesap/ucret karari: Omer; yoksa atla
+FreeToken	GUVENLIK-RED: şüpheli desen: curl -fsSL https://<host>/install.sh | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+GLTFLoader	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+GSD	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+GSD (Get Shit Done)	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+GSD plugin	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Gcal MCP	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Geist	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Get Shit Done	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+GitHub Copilot	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Google AI Mode	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Google AI Overview	GUVENLIK-RED: şüpheli desen: curl -sSL https://raw.githubusercontent.com/auriti	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Google Maps Lead Scraper	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Grok Code	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Hatched	hesap/ucret/giris gerekiyor: HAYIR: Bu repo, Hatch Rest/Restore ses makineleri için bir Home Assistant entegrasyonudur; itch.io'd	Hesap/ucret karari: Omer; yoksa atla
+Hermes Workspace	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/outso	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Higgsfield MCP & CLI	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/higgs	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Junie	GUVENLIK-RED: şüpheli desen: curl -fsSL https://junie.jetbrains.com/install.sh 	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Kilo Code	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Laravel Echo	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+LiteLLM	repo 2 GB ustu: repo 2 GB ustu (2840 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+Manus AI	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Microsoft Word	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Mimic	GUVENLIK-RED: şüpheli desen: curl -LsSf https://astral.sh/uv/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Miro MCP	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/olgas	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+NVIDIA OpenShell	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/NVIDI	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Next Steps	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Notebook MCP	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+OpenShell skill	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/NVIDI	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+OpenShell skills	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/NVIDI	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Overmind CLI	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+PHPStan	repo 2 GB ustu: repo 2 GB ustu (10628 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+Penpot MCP	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Phantom	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Phosphor	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+PrivateGPT	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Project Context skill	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/r00tb	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+REA (Reverse Engineer Anything)	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+REA (morluto/rea, Reverse Engineer Anything)	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+REA (rea-agents)	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Radix UI	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Railway MCP	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Reducto	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Reverse Anything Agent	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Roblox Studio	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Roo Code	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+RooCodeInc/Roo	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Sandcastles.ai	"hesap/ucret/giris gerekiyor: HAYIR: Repo, Sandcastles.ai'nin kendisi değil; sahibi olmayan üçüncü bir kişinin yaptığı, aracın ""üc"	Hesap/ucret karari: Omer; yoksa atla
+ScrapeGraph	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Scraper	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+TARS (Agent TARS)	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Tabnine	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Trail-code	GUVENLIK-RED: şüpheli desen: process.env.GRAFT_POSTHOG_KEY	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+UIAutomator	GUVENLIK-RED: yalnız sdist (kurulumda setup.py yürütülür), atlandı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+VS Code	GUVENLIK-RED: şüpheli desen: curl -fsSL https://code-server.dev/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+VS Code Copilot	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+VideoPose3D	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Voice Mode	GUVENLIK-RED: şüpheli desen: curl -fsSL https://getvoicemode.com/install.sh | b	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Void	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+WhatsApp Open Source API Gateway	GUVENLIK-RED: şüpheli desen: credentials	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Wi-Fi Pineapple	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Wrap-up skill	hesap/ucret/giris gerekiyor: HAYIR, çünkü bu depo Claude Code oturumlarını kapatmak için genel bir araçtır ve belirttiğiniz Noteb	Hesap/ucret karari: Omer; yoksa atla
+Write a Skill	GUVENLIK-RED: şüpheli desen: curl -sSL https://raw.githubusercontent.com/initia	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+X-Filt	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+Yoast SEO	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+agy	GUVENLIK-RED: şüpheli desen: curl -Ls https://astral.sh/uv/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+apify/facebook-posts-scraper	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+automation-master	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+blaze	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+clang	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+claude agents	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+claude-seo	GUVENLIK-RED: şüpheli desen: curl -fsSL ${REPO_URL}/raw/main/uninstall.sh | bas	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+codebase-memory-mcp	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/DeusD	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+codegraph	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/colby	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+codex-rs	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+conda	GUVENLIK-RED: PyPI yanked	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+context-mode	GUVENLIK-RED: şüpheli desen: curl -fsSL https://bun.sh/install | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+create-next-app	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+daisyUI	repo 2 GB ustu: repo 2 GB ustu (12129 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+decomp.wtf	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+diff	GUVENLIK-RED: gitleaks: sır bulundu	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+feature orchestrator	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+feature orchestrator skill	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+frames to video	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+ftester	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+get_scene_info	GUVENLIK-RED: şüpheli desen: curl -LsSf https://www.mcp-for-blender.com/install	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+harvey-labs	repo 2 GB ustu: repo 2 GB ustu (2129 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+hermes-memory-wiki	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+iFlow	GUVENLIK-RED: şüpheli desen: curl -LsSf https://astral.sh/uv/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+istanbul	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+jev-codex-router	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+llmtrim	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/fkien	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+mcptoon	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/activ	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+mortulo/rea	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+multi_agent_trust_layer	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+obsidian-second-brain	GUVENLIK-RED: şüpheli desen: curl -LsSf https://astral.sh/uv/install.sh | sh	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+openGym	GUVENLIK-RED: yalnız sdist (kurulumda setup.py yürütülür), atlandı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+pdftotext	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+pi+fff extension	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+pipecat-ai[cli]	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+pkg	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+presentation.design	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+rea (morluto/rea)	GUVENLIK-RED: şüpheli desen: curl ... | bash	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+read_crm_history	GUVENLIK-RED: şüpheli desen: curl -fsSL https://raw.githubusercontent.com/vigne	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+set_material	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+sfyr	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+site-cloner-template	hesap/ucret/giris gerekiyor: HAYIR: Repo, aracla ilgisiz bir GitHub docs kopyasının (github/docs commit görünümü) bulunduğu üçünc	Hesap/ucret karari: Omer; yoksa atla
+sql-explain	GUVENLIK-RED: repo arşivlenmiş/devre dışı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
+supervision	repo 2 GB ustu: repo 2 GB ustu (4663 MB), klonlanmadi, omer-sorulacak.tsv	Ayri onay: disk/zaman ayir ya da atla (varsayilan: atla)
+text.cortex	GUVENLIK-RED: yalnız sdist (kurulumda setup.py yürütülür), atlandı	Reddet (varsayilan); yalniz kaynak kodu incelenip onaylanirsa --zorla ile kur
