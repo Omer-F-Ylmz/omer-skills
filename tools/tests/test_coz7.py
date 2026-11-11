@@ -218,6 +218,14 @@ def test_haiku_dusuk_puan_ya_da_repo_degil_sonnet(monkeypatch):
 
 
 def test_is_siniri_ram_esikleri(monkeypatch):
-    for ram, beklenen in ((50, 5), (74, 5), (75, 3), (85, 3), (86, 1), (95, 1)):
+    for ram, beklenen in ((50, 6), (79, 6), (80, 5), (87, 5), (88, 2), (92, 2), (93, 1), (99, 1)):
         monkeypatch.setattr(coz7.K, "ram_yuzde", lambda r=ram: r)
         assert coz7.is_siniri() == beklenen
+
+
+def test_girdi_suzgeci(tmp_path):
+    g = tmp_path / "g.tsv"
+    g.write_text("kalem\tsinif\tdurum\tkaynak\tnot\nFoo\tSKILL\tHATA\tgh:o/r\tn1\nFoo\tSKILL\tHATA\tgh:o/r\tn1\n\tSKILL\t\t\t\nBar\tMODEL\tHATA\t\t\n", encoding="utf-8")
+    h = coz7.girdi_oku(g)
+    assert [x["kalem"] for x in h] == ["Foo", "Bar"]
+    assert h[0]["sinif"] == "SKILL" and h[0]["eski_kaynak"] == "gh:o/r" and h[0]["eski_not"] == "n1"

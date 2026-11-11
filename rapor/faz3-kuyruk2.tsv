@@ -1,0 +1,281 @@
+kalem	sinif	durum	kaynak	not
+AI UI Designer	SKILL	SKILL-DEGIL	gh:arsenal0615/AI_UI_Designer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Chatterbox	SKILL	SKILL-DEGIL	gh:resemble-ai/chatterbox	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Flow	SKILL	SKILL-DEGIL	gh:hgahlot/claude-flow	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Filetree	CLI	KURULUM-YOLU-YOK	gh:nekocode/filetree-skill	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+MySkill	CLI	KURULUM-YOLU-YOK	gh:SpaceZephyr/myskill	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+Pexo Agent	SKILL	SKILL-DEGIL	gh:ParadoxGods/pexo-agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Visual Skill	SKILL	HATA	gh:smixs/visual-skills	repo erişilemedi/silinmiş
+backend-engineer	SKILL	HATA	gh:skills/backend-engineer	repo erişilemedi/silinmiş
+changelog-generator	CLI	KURULUM-YOLU-YOK	gh:ComposioHQ/awesome-claude-skills	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+codex-computer-use	SKILL	SKILL-DEGIL	gh:Ankitrai97/rai-claude-mods	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+friday-brief	SKILL	SKILL-DEGIL	gh:MaxGluckman/friday-brief	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+letta-ai/claude-subconscious	SKILL	SKILL-DEGIL	gh:letta-ai/claude-subconscious	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+product visual skill	SKILL	SKILL-DEGIL	gh:HH683/product-visual-skills	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+soma render	CLI	HATA	gh:vraiwangyibo/SomaRender	repo erişilemedi/silinmiş
+AI Ops + Reporting Agent	SKILL	SKILL-DEGIL	gh:foxDev-code/Marketing-Agency-AI-Ops-Reporting-Agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Advisor (/advisor)	SKILL	SKILL-DEGIL	gh:Shubha1m/Advisor_Skill	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Apps Script	SKILL	SKILL-DEGIL	gh:googleworkspace/apps-script-samples	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Ask Gemini	SKILL	SKILL-DEGIL	gh:ksokolovskyi/ask_gemini_button	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Built-in Assistant	SKILL	SKILL-DEGIL	gh:tytydraco/AnyAssistant	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Chat Mode	SKILL	SKILL-DEGIL	gh:mckinziebrandon/DeepChatModels	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ChatGPT image	SKILL	SKILL-DEGIL	gh:lownamlee/gpt-image-2-mcp	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Code plugin marketplace	SKILL	SKILL-DEGIL	gh:obra/superpowers-marketplace	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Code v2.1.71	SKILL	SKILL-DEGIL	gh:anthropics/claude-code	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Science	SKILL	SKILL-DEGIL	gh:Haleclipse/cscience	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cloud Code Agent	SKILL	SKILL-DEGIL	gh:angristan/netclode	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Comment Replier	SKILL	SKILL-DEGIL	gh:Rizalcahdemak/akun-termux	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cross-Poster	SKILL	SKILL-DEGIL	gh:zczcwh/POSTER	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Current Directive	SKILL	SKILL-DEGIL	gh:Neo-wizard/resume_portfolio	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+CursorAI	SKILL	SKILL-DEGIL	gh:hovanhoa/cursor-free-vip	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Custom Connector	SKILL	SKILL-DEGIL	gh:ranmax123/powerbi-custom-connectors	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Custom GPT	SKILL	SKILL-DEGIL	gh:shamspias/customizable-gpt-chatbot	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Data Analyst	SKILL	SKILL-DEGIL	gh:mtahiraslan/data-analyst-roadmap	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Devin	SKILL	SKILL-DEGIL	gh:stitionai/devika	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Editor agent	SKILL	SKILL-DEGIL	gh:HaShiShark/context-editor-agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Eloquent	CLI	HATA	gh:braziljs/eloquente-javascript	repo erişilemedi/silinmiş
+Evidence dialogue	SKILL	SKILL-DEGIL	gh:yelmovie/world-connection-journey	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Execute Command	SKILL	SKILL-DEGIL	gh:watchexec/watchexec	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Figma Make	SKILL	SKILL-DEGIL	gh:albertsikkema/figma-make-extractor	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Fin	SKILL	SKILL-DEGIL	gh:AI4Finance-Foundation/FinRL	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Firecrawl MCP	SKILL	SKILL-DEGIL	gh:firecrawl/firecrawl-mcp-server	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Firecrawl MCP Server	SKILL	SKILL-DEGIL	gh:firecrawl/firecrawl-mcp-server	ayni-kaynak:Firecrawl MCP | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Forgejo	CLI	HATA	gh:codeberg.org/forgejo/forgejo	repo erişilemedi/silinmiş
+GOATBOTX	SKILL	SKILL-DEGIL	gh:goatbotx/goatbot	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+GPTs	SKILL	SKILL-DEGIL	gh:binary-husky/gpt_academic	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+GitHub Copilot Chat	SKILL	SKILL-DEGIL	gh:ltmoerdani/opencode-copilot-chat	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Google Apps Script	SKILL	SKILL-DEGIL	gh:oshliaer/google-apps-script-awesome-list	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+GrokBot (XAI)	SKILL	SKILL-DEGIL	gh:najmuzzaman-mohammad/gawkbot	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Higgs	SKILL	SKILL-DEGIL	gh:boson-ai/higgs-audio	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+High Quality Shader	SKILL	SKILL-DEGIL	gh:balt-dev/HQShaders	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+IK Retargeter	SKILL	SKILL-DEGIL	gh:ikobeHan/RetargetSkeleton_UE5	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Local MCP Bridge	SKILL	SKILL-DEGIL	gh:Dalomeve/codex-chatgpt-bridge	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+MCP sunucusu	SKILL	SKILL-DEGIL	gh:aydincan/turk-hukuku-ictihat-mcp	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Meta Muse	SKILL	SKILL-DEGIL	gh:duclm1x1/Muse-Chat-MCP	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Microsoft Copilot	SKILL	SKILL-DEGIL	gh:kesslernity/awesome-microsoft-copilot-prompts	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Omni Reference	SKILL	SKILL-DEGIL	gh:wxliii/OmniVBench	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Own_reasoning_model_with_GRPO	SKILL	SKILL-DEGIL	gh:ahmecse/Reinforcement-Fine-Tuning-LLMs-with-GRPO	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+PandaAi	SKILL	SKILL-DEGIL	gh:Co-bit-a/PandaAiTool	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Plugin Marketplace	SKILL	SKILL-DEGIL	gh:obra/superpowers-marketplace	ayni-kaynak:Claude Code plugin marketplace | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Post Strategist	SKILL	SKILL-DEGIL	gh:Aameeq/social-strategist	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Sandcastles MCP	SKILL	SKILL-DEGIL	gh:Gnome101/sandcastle-mcp	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Sequence	SKILL	SKILL-DEGIL	gh:bramp/js-sequence-diagrams	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Test Engineer	SKILL	SKILL-DEGIL	gh:StrawberryFlavor/Software-Test-Engineer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+The Hormozi Brain Toolkit for Claude Code	SKILL	SKILL-DEGIL	gh:antonio-clicktoclose/hormozi-claude-code-brain	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+TopView MCP	SKILL	SKILL-DEGIL	gh:Huyhoangg2111/topview-data-gateway	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Unet Loader (GGUF)	SKILL	SKILL-DEGIL	gh:city96/ComfyUI-GGUF	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Voice AI agent	SKILL	SKILL-DEGIL	gh:bolna-ai/bolna	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Voice Agent	SKILL	SKILL-DEGIL	gh:xzf-thu/VoiceMem	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Voice Assistant	SKILL	SKILL-DEGIL	gh:ahmedeltaher/Agnentic-Voice-AI-SDK	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+add_cube	SKILL	SKILL-DEGIL	gh:arishackstv/cubemod	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+add_cylinder	SKILL	SKILL-DEGIL	gh:vandenbergheluke/cylindrical-slicer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+add_light	SKILL	SKILL-DEGIL	gh:BirjuVachhani/adaptive_theme	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+add_plane	SKILL	SKILL-DEGIL	gh:StyledStrike/gmod-glide	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+add_sphere	SKILL	SKILL-DEGIL	gh:Morphyum/InnerSphereMap	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+agent editor	SKILL	SKILL-DEGIL	gh:Anubhob435/Ai-Agents-EditorHouse	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+audit-writer	SKILL	SKILL-DEGIL	gh:Havivw/swiss-rfid-toolkit	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+automode-on	SKILL	SKILL-DEGIL	gh:tocer/funasr-onnx-automodel	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+bash_tool	SKILL	SKILL-DEGIL	gh:HariSekhon/DevOps-Bash-tools	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+chief-executive	SKILL	SKILL-DEGIL	gh:reiver/technology-executive-reading-list	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+claim-receiver	SKILL	SKILL-DEGIL	gh:Utkarsh-Sinha0/ReproLearn	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+claude agents deploy	SKILL	SKILL-DEGIL	gh:BaselAtiyire/hrms-agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+claude-opus-4-6-search	SKILL	SKILL-DEGIL	gh:jphein/opus	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+color-palette	SKILL	SKILL-DEGIL	gh:lokesh/color-thief	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+describe_node_type	SKILL	SKILL-DEGIL	gh:Mdshobu/Liberty-House-Club-Whitepaper	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ensemble-solving	SKILL	SKILL-DEGIL	gh:sayantann11/all-classification-templetes-for-ML	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+execute()	SKILL	SKILL-DEGIL	gh:anthropics/claude-code	ayni-kaynak:Claude Code v2.1.71 | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+execute_code	SKILL	SKILL-DEGIL	gh:anthropics/claude-code	ayni-kaynak:Claude Code v2.1.71 | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+feature-planning	SKILL	SKILL-DEGIL	gh:tacticlaunch/cursor-bank	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+finance	SKILL	SKILL-DEGIL	gh:TauricResearch/TradingAgents	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+finance:unit-economics	SKILL	SKILL-DEGIL	gh:DeepthiThakkum/strategic_finance_unit_economics_simulator	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+gemini-cli-extension	SKILL	SKILL-DEGIL	gh:DayuanJiang/next-ai-draw-io	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+geo-crawlers	CLI	KURULUM-YOLU-YOK	gh:sickn33/agentic-awesome-skills	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: ); repo 442 MB
+get_advisors	SKILL	SKILL-DEGIL	gh:fazeelkhalid/graph-real-time-problems	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+get_object_info	SKILL	SKILL-DEGIL	gh:ManojKumarPatnaik/Major-project-list	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+get_observations	SKILL	SKILL-DEGIL	gh:MShirazAhmad/MultiLayerFilm	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+icon-design	SKILL	SKILL-DEGIL	gh:iconify/iconify	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+inspect_work	SKILL	SKILL-DEGIL	gh:prawnpdf/pdf-inspector	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+instagram-reels-script	SKILL	SKILL-DEGIL	gh:Ootto-AI/claude-instagram-autopilot	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+interview-preparation	SKILL	SKILL-DEGIL	gh:yangshun/tech-interview-handbook	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+invoice-follow-up	SKILL	SKILL-DEGIL	gh:kenithphilip/Anvil	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+managed-agents-secure	SKILL	SKILL-DEGIL	gh:SmythOS/sre	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+marketing-to-sales	SKILL	SKILL-DEGIL	gh:daddydrac/Machine-Learning-For-Predictive-Lead-Scoring	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+month-heads-up	SKILL	SKILL-DEGIL	gh:ManojKumarPatnaik/Major-project-list	ayni-kaynak:get_object_info | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+move_object	SKILL	SKILL-DEGIL	gh:google-research-datasets/Objectron	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+now-playing	SKILL	SKILL-DEGIL	gh:HarshilShah/DeckTransition	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ocr	SKILL	SKILL-DEGIL	gh:hiroi-sora/Umi-OCR	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+prayer-times	SKILL	SKILL-DEGIL	gh:choubari/Awesome-Muslims	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+promptible-terminal-inserts	SKILL	SKILL-DEGIL	gh:Sakshi-cmd/module-5-Assignment	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+record_fact	SKILL	SKILL-DEGIL	gh:philipchung/verifact	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+research_person	SKILL	SKILL-DEGIL	gh:opensemanticsearch/open-semantic-search	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+review-implementing	SKILL	SKILL-DEGIL	gh:wangyanckxx/Single-Underwater-Image-Enhancement-and-Color-Restoration	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+sales-brief	SKILL	SKILL-DEGIL	gh:hiranvjoseph/SQL-Data-Analysis-Repository	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+search(query)	SKILL	SKILL-DEGIL	gh:jakejarvis/awesome-shodan-queries	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ship-learn-next	CLI	KURULUM-YOLU-YOK	gh:michalparkola/tapestry-skills-for-claude-code	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+smtg-ai/claude-squad	SKILL	SKILL-DEGIL	gh:smtg-ai/claude-squad	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+social-media	SKILL	SKILL-DEGIL	gh:enescingoz/awesome-n8n-templates	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+storytelling-ux	SKILL	SKILL-DEGIL	gh:bassemzouari/serious-games-lecture-summary	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+tools	SKILL	SKILL-DEGIL	gh:ohmyzsh/ohmyzsh	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ui.camera	SKILL	SKILL-DEGIL	gh:cameraui/camera.ui	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+viewport_screenshot	SKILL	SKILL-DEGIL	gh:WebDevStudios/puppeteer-screenshots	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+weather_fetch	SKILL	SKILL-DEGIL	gh:Ram-N/weatherData	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+web_extract	SKILL	SKILL-DEGIL	gh:nickscamara/open-deep-research	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+writing-landing-page-copy	SKILL	SKILL-DEGIL	gh:CopywriterPro-ai/copywriterproai-backend	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+x402 Paying Agent	SKILL	SKILL-DEGIL	gh:victorchimakanu/aomi-x402-guard	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+youtube-teaser	SKILL	SKILL-DEGIL	gh:umer-rs/youtube-comment-hider	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+yt-lp	SKILL	SKILL-DEGIL	gh:TylerPottsDev/yt-react-sign-up-lp	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Apify Tester MCP Client	SKILL	SKILL-DEGIL	gh:apify/tester-mcp-client	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+agentationburepoy	CLI	HATA	gh:bengitaylor/agentationburepoy	repo erişilemedi/silinmiş
+blender-ai-mcp-addon	CLI	HATA	gh:LiCinCan/blender-ai-mcp-addon	repo erişilemedi/silinmiş
+Claude Desktop Extensions	CLI	HATA	gh:anthropics/claude-desktop-extensions	repo erişilemedi/silinmiş
+claude-code-video-tocllcit	CLI	HATA	gh:digltalsamba/claude-code-video-tocllcit	repo erişilemedi/silinmiş
+Ubersuggest	CLI	HATA	gh:npdigital/ubersuggest	repo erişilemedi/silinmiş
+gatsby-simplefolio	CLI	HATA	gh:cobidev/gatsby-simplefolio	repo erişilemedi/silinmiş
+Fitness-Tracker-App	PAKET	HATA	gh:machadop1407/Fitness-Tracker-App	repo erişilemedi/silinmiş
+gmail-clone	CLI	HATA	gh:CleverProgrammers/gmail-clone	repo erişilemedi/silinmiş
+MERN-Stack-Course	CLI	HATA	gh:PacktPublishing/MERN-Stack-Course	repo erişilemedi/silinmiş
+Hospital-Management-System	CLI	HATA	gh:CodAffection/Hospital-Management-System	repo erişilemedi/silinmiş
+mern-todo	CLI	HATA	gh:CleverProgrammers/mern-todo	repo erişilemedi/silinmiş
+pwa-starter-kit	PAKET	HATA	gh:GoogleChromeLabs/pwa-starter-kit	repo erişilemedi/silinmiş
+News-App-Full-Stack	CLI	HATA	gh:machadop1407/News-App-Full-Stack	repo erişilemedi/silinmiş
+next13-discord-clone	CLI	HATA	gh:antonioerdeljac/next13-discord-clone	repo erişilemedi/silinmiş
+next13-lms-platform	CLI	HATA	gh:antonioerdeljac/next13-lms-platform	repo erişilemedi/silinmiş
+note-taking-app	CLI	HATA	gh:FaisalST32/note-taking-app	repo erişilemedi/silinmiş
+online-movie-ticket-booking-system	CLI	HATA	gh:isuruAb/online-movie-ticket-booking-system	repo erişilemedi/silinmiş
+project_travel_companion	CLI	HATA	gh:adrianhajdin/project_travel_companion	repo erişilemedi/silinmiş
+real-estate-app (machadop1407)	CLI	HATA	gh:machadop1407/real-estate-app	repo erişilemedi/silinmiş
+recipe-site	CLI	HATA	gh:machadop1407/recipe-site	repo erişilemedi/silinmiş
+restaurant-reservation	CLI	HATA	gh:mikhae128/restaurant-reservation	repo erişilemedi/silinmiş
+restaurant-webapp	CLI	HATA	gh:ipenywis/restaurant-webapp	repo erişilemedi/silinmiş
+Swimming pool scene	CLI	HATA	gh:sloemoo1/poolscene	repo erişilemedi/silinmiş
+tic-tac-toe-multiplayer	CLI	HATA	gh:coding-garden/tic-tac-toe-multiplayer	repo erişilemedi/silinmiş
+uber-clone (alex996)	CLI	HATA	gh:alex996/uber-clone	repo erişilemedi/silinmiş
+uber-clone (CleverProgrammers)	CLI	HATA	gh:CleverProgrammers/uber-clone	repo erişilemedi/silinmiş
+whatsapp-mern	CLI	HATA	gh:CleverProgrammers/whatsapp-mern	repo erişilemedi/silinmiş
+v25-geckos-team-65	CLI	HATA	gh:chingu-voyages/v25-geckos-team-65	repo erişilemedi/silinmiş
+console-skill	CLI	KURULUM-YOLU-YOK	gh:Jakeschincariol/console-skill	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+day-trader-	CLI	KURULUM-YOLU-YOK	gh:Jakeschincariol/day-trader-skill	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 0: )
+npxskillui	SKILL	SKILL-DEGIL	gh:amaancoderx/npxskillui	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+atom-mascot	SKILL	SKILL-DEGIL	gh:JeffHenriqueSouza/atom-mascot-3d	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Azure Tools	SKILL	SKILL-DEGIL	gh:microsoft/azure-tools-for-java	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Blender Bridge add-on	SKILL	SKILL-DEGIL	gh:ododo1981-crypto/codex-blender-bridge	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+cc-plugin-you-should-know	SKILL	SKILL-DEGIL	gh:wassname/cc-plugin-you-should-know	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Chrome MCP	SKILL	SKILL-DEGIL	gh:hangwin/mcp-chrome	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Code Extension (VSCode)	SKILL	SKILL-DEGIL	gh:justimyhxu/claude-code-local-for-vscode	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Code for VSCode	SKILL	SKILL-DEGIL	gh:justimyhxu/claude-code-local-for-vscode	ayni-kaynak:Claude Code Extension (VSCode) | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cloud Code plugin	SKILL	SKILL-DEGIL	gh:jarrodwatts/claude-hud	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cloud Plugin Marketplace	SKILL	SKILL-DEGIL	gh:xiaolai/claude-plugin-marketplace	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Customer Service Agent	SKILL	SKILL-DEGIL	gh:RTY798/ai-customer-service-agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Data Insight Team	SKILL	SKILL-DEGIL	gh:DisariB/data-insights-team-demo	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Earnings Analyst	SKILL	SKILL-DEGIL	gh:DIAZ25/Earnings-Analyst-Agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+earnings analyst	SKILL	SKILL-DEGIL	gh:DIAZ25/Earnings-Analyst-Agent	ayni-kaynak:Earnings Analyst | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+email Designer	SKILL	SKILL-DEGIL	gh:alexzaganelli/strapi-plugin-email-designer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+email responder	SKILL	SKILL-DEGIL	gh:muhammad-uzair-yasin/Email-responder	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+eyropper	SKILL	SKILL-DEGIL	gh:FineFindus/eyedropper	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+fcc-init	SKILL	SKILL-DEGIL	gh:merkge/fcc-initial	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+FigmatoHTML	SKILL	SKILL-DEGIL	gh:webmobileai/FigmaToHtml	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+house-rules	SKILL	SKILL-DEGIL	gh:trulia/cidr-house-rules	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Inventory Agent	SKILL	SKILL-DEGIL	gh:jackburton79/inventory-agent	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+kaynak-dogrulama	SKILL	SKILL-DEGIL	gh:rumeysaInc/KaynakDogrulamaBackend	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Lease Finder	SKILL	SKILL-DEGIL	gh:ernchi/LeaseFinder	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Linkedin Outreach	SKILL	SKILL-DEGIL	gh:Litun/bloomy-linkedin-outreach	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Aegis	PAKET	HATA	gh:aegis-ai/aegis	repo erişilemedi/silinmiş
+Astra	SKILL	SKILL-DEGIL	gh:flipkart-incubator/Astra	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Avenox codex.md skill	SKILL	HATA	gh:avenox.io/codex.md	repo erişilemedi/silinmiş
+binary-ninja-reverse	SKILL	SKILL-DEGIL	gh:mrphrazer/binary-ninja-headless-mcp	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Built-in mods repo	SKILL	SKILL-DEGIL	gh:anthropics/claude-code	ayni-kaynak:Claude Code v2.1.71 | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cache Keeper	SKILL	SKILL-DEGIL	gh:etding/cache-keeper	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Caption Engine	SKILL	SKILL-DEGIL	gh:lucadigitalsolutions/CaptionEngine	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+chatgpt-youtube-agent-kit	SKILL	HATA	gh:Jakeschincariol/chatgpt-youtube-agent-ki	repo erişilemedi/silinmiş
+Cinema 4D	CLI	HATA	gh:Colossuscliobserve55/cinema-4d	repo erişilemedi/silinmiş
+Claude Desktop	CLI	HATA	gh:claude.com/download	repo erişilemedi/silinmiş
+claude-code-hooks-mastery	SKILL	SKILL-DEGIL	gh:disler/claude-code-hooks-mastery	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+clawd-madenci	SKILL	SKILL-DEGIL	gh:selmakcby/clawd-madenci	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cua Spaces	SKILL	SKILL-DEGIL	gh:trycua/hermes-cua-spaces	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+design-md-chrome	SKILL	SKILL-DEGIL	gh:bergside/design-md-chrome	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+dev-pair	SKILL	HATA	gh:justinjohnson2/dev-pair	repo erişilemedi/silinmiş
+Easing Bridge	SKILL	SKILL-DEGIL	gh:417-Butter/417_easing_bridge	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+graphics-artist	SKILL	HATA	gh:skills/graphics-artist	repo erişilemedi/silinmiş
+instagram-read-carousel	CLI	HATA	gh:Samin12/instagram-read-carousel	repo erişilemedi/silinmiş
+jev-review	SKILL	SKILL-DEGIL	gh:devagrawal09/jev-review	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Kickbacks	SKILL	SKILL-DEGIL	gh:rhnoble/kickbacks.ai	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+linkedin-clone	PAKET	HATA	gh:CleverProgrammers/linkedin-clone	repo erişilemedi/silinmiş
+Live Link	SKILL	SKILL-DEGIL	gh:Autodesk/LiveLink	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Live Server	SKILL	SKILL-DEGIL	gh:tapio/live-server	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Loopmaker	SKILL	SKILL-DEGIL	gh:pdebuque/loopmaker	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+mcp-for-blender-pro	SKILL	HATA	gh:LiCinCan/blender-ai-mcp-addon	repo erişilemedi/silinmiş
+Morningstar MCP	PAKET	HATA	gh:Morningstar/morningstar-mcp-server	repo erişilemedi/silinmiş
+Next steps mod	SKILL	SKILL-DEGIL	gh:taromorimoto/next-steps	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Obsidian Git	SKILL	SKILL-DEGIL	gh:Vinzent03/obsidian-git	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Ootto MCP	PAKET	HATA	gh:mcp.ootto.ai/mcp	repo erişilemedi/silinmiş
+Open-Higgsfield-AI	CLI	HATA	gh:Anil-matcha/Open-Higgsfield-Al	repo erişilemedi/silinmiş
+Opus Sound Layer	SKILL	SKILL-DEGIL	gh:Bodila51/opus-sound-layer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Powermove	CLI	HATA	gh:iterative-computer/powermove	repo erişilemedi/silinmiş
+QuantSkills	SKILL	SKILL-DEGIL	gh:quantskills/quantskills	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Quixel Bridge	CLI	HATA	gh:xezno/sbox-quixel-bridge	repo erişilemedi/silinmiş
+Raya	CLI	HATA	gh:norluto/rea	repo erişilemedi/silinmiş
+REA Growth	SKILL	HATA	gh:treg.to/rea-growth	repo erişilemedi/silinmiş
+safishansi/graphity	SKILL	HATA	gh:safishansi/graphity	repo erişilemedi/silinmiş
+Scanner skill	SKILL	HATA	gh:CS-CamScanner/CamScanner-skills	repo erişilemedi/silinmiş
+self-healing	SKILL	HATA	gh:docker-archive/deploykit	repo erişilemedi/silinmiş
+skillsmith	SKILL	SKILL-DEGIL	gh:ChristopherKahler/skillsmith	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+SuperDesign IDE extension	SKILL	SKILL-DEGIL	gh:superdesigndev/superdesign	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+SVG Export	SKILL	SKILL-DEGIL	gh:iconic/illustrator-svg-exporter	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+taste-skill minimalist-ui	SKILL	HATA	gh:leonxlnx/taste-skill	repo erişilemedi/silinmiş
+Texel Density Checker	SKILL	SKILL-DEGIL	gh:mrven/Blender-Texel-Density-Checker	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+The Delegation	CLI	HATA	gh:arturitu.github.io/the-dolegation	repo erişilemedi/silinmiş
+Time Machine	SKILL	SKILL-DEGIL	gh:YeonwooSung/my-claude-code-mods	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+uber-clone	PAKET	HATA	gh:CleverProgrammers/uber-clone	repo erişilemedi/silinmiş
+Unreal Claude	SKILL	SKILL-DEGIL	gh:Natfii/UnrealClaude	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Unreal Engine Skills for Claude Code	SKILL	HATA	gh:github.com/EpicGames	repo erişilemedi/silinmiş
+Vertical Video Editing	SKILL	HATA	gh:nopefallacy/vertical-video-editing-skills	repo erişilemedi/silinmiş
+UniV	SKILL	SKILL-DEGIL	gh:dream-num/univer	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+NVIDIA sandbox	CLI	HATA	gh:latonaio/nvidia-sandbox	repo erişilemedi/silinmiş
+Motion Skills	SKILL	SKILL-DEGIL	gh:iart-ai/motion-skills	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+pxl	SKILL	SKILL-DEGIL	gh:ichinaski/pxl	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+ad-director-kit	SKILL	HATA	gh:github.com/mrdainamiad-director-kit	repo erişilemedi/silinmiş
+agents-orchestrator	SKILL	SKILL-DEGIL	gh:msitarzewski/agency-agents	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+AI Code Auditor	SKILL	SKILL-DEGIL	gh:tb050304/ai-code-auditor	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+awesome-gamedev-agent-skills	SKILL	HATA	gh:gamedev-skills/awesome-gamedev	repo erişilemedi/silinmiş
+Auto-Rig Pro	SKILL	SKILL-DEGIL	gh:jasongzy/auto_rig_pro	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+awesome-claude-code-subagents	SKILL	SKILL-DEGIL	gh:VoltAgent/awesome-claude-code-subagents	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+bookstore-mern	PAKET	HATA	gh:DarkSoul26/bookstore-mern	repo erişilemedi/silinmiş
+brand-customizer	SKILL	HATA	gh:elax46/custom-brand-icons	repo erişilemedi/silinmiş
+Build Partner	SKILL	HATA	gh:buildpartner.ai/install.sh	repo erişilemedi/silinmiş
+campaign-workflow	SKILL	HATA	gh:cameronehrlich/apple-ads-cli	repo erişilemedi/silinmiş
+Claude Token Efficient	SKILL	HATA	gh:drona23/claude-token-efficient	repo erişilemedi/silinmiş
+claude-desktop-extensions	SKILL	HATA	gh:anthropics/claude-desktop-extensions	repo erişilemedi/silinmiş
+claude-dev-tools	CLI	HATA	gh:zebbern/claude-dev-tools	repo erişilemedi/silinmiş
+claude-swarm	CLI	HATA	gh:parallaxsys/claude-swarm	repo erişilemedi/silinmiş
+DiffSynth-Studio	PAKET	HATA	gh:modelscope/DiffSynth-Studio	repo erişilemedi/silinmiş
+Diffusers	PAKET	HATA	gh:huggingface/diffusers	repo erişilemedi/silinmiş
+DynaFlow	CLI	HATA	gh:aniya-special/Dynaflow	repo erişilemedi/silinmiş
+Expense-Tracker-Fullstack	PAKET	HATA	gh:machadop1407/Expense-Tracker-Fullstack	repo erişilemedi/silinmiş
+headcount	SKILL	HATA	gh:cbrock84/headcount	repo erişilemedi/silinmiş
+infographic-builder	SKILL	SKILL-DEGIL	gh:singh2/infographic-builder	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+mcphub	PAKET	HATA	gh:idosal/mcphub	repo erişilemedi/silinmiş
+Meme_Api	PAKET	HATA	gh:R313nt1sss/Meme_Api	repo erişilemedi/silinmiş
+netflix-clone	PAKET	HATA	gh:karlhadwen/netflix-clone	repo erişilemedi/silinmiş
+OmniGet	CLI	HATA	gh:tonhowtf/omniget	repo erişilemedi/silinmiş
+OmniParser	CLI	HATA	gh:xingyaoww/omni-parser	repo erişilemedi/silinmiş
+rai-claude-mods	SKILL	SKILL-DEGIL	gh:Ankitrai97/rai-claude-mods	ayni-kaynak:codex-computer-use | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+reddit-clone-mern-stack	PAKET	HATA	gh:levblanc/reddit-clone-mern-stack	repo erişilemedi/silinmiş
+receipt-scanner	SKILL	SKILL-DEGIL	gh:danschultzer/receipt-scanner	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+security	SKILL	HATA	gh:cloudflare/security-	repo erişilemedi/silinmiş
+slack-clone-client	PAKET	HATA	gh:pusher/slack-clone-client	repo erişilemedi/silinmiş
+student-management-system	PAKET	HATA	gh:mkkhedawat/student-management-system	repo erişilemedi/silinmiş
+Tabler Icons	PAKET	HATA	gh:tabler.io/icons	repo erişilemedi/silinmiş
+trello-clone	PAKET	HATA	gh:reedbarger/trello-clone	repo erişilemedi/silinmiş
+twitter-clone	PAKET	HATA	gh:ooloth/twitter-clone	repo erişilemedi/silinmiş
+viral-recipe	SKILL	SKILL-DEGIL	gh:duckmartians/viral-recipe-lab	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+youtube-clone	PAKET	HATA	gh:manikandanraji/youtube-clone	repo erişilemedi/silinmiş
+250+ Agent AI Agency	SKILL	SKILL-DEGIL	gh:msitarzewski/agency-agents	ayni-kaynak:agents-orchestrator | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Anthropic resmi eklenti paketi	SKILL	SKILL-DEGIL	gh:anthropics/claude-code	ayni-kaynak:Claude Code v2.1.71 | repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Cache Tax for Claude Code	SKILL	SKILL-DEGIL	gh:karanb192/cache-tax	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Swift for Visual Studio Code	SKILL	SKILL-DEGIL	gh:swiftlang/vscode-swift	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+agency-agents	SKILL	SKILL-DEGIL	gh:msitarzewski/agency-agents	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+Claude Animation Base	SKILL	SKILL-DEGIL	gh:JohnHeibel/ClaudeAnimationBase	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+CrewAI	PAKET	HATA	gh:crewAIInc/crewAI	pip: error: Failed to parse metadata from built wheel | Caused by: Metadata field Name not found
+gorest-2d-animation-spritesheet-generator	SKILL	SKILL-DEGIL	gh:NO6KIKO/gorest-2d-animation-spritesheet-generator	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)
+GBrain	CLI	KURULUM-YOLU-YOK	gh:garrytan/gbrain	pyproject/package.json/Cargo yok; win-x64 release asset yok (asset 4: gbrain-darwin-arm64, gbrain-linux-x64, gbrain-skill-resolver.mjs); repo 445 MB
+apk-reverse	SKILL	SKILL-DEGIL	gh:iBotPeaches/Apktool	repoda SKILL.md yok: skill değil, kaynak klonu duruyor (sınıf yanlış olabilir)

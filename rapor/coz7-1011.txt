@@ -1,0 +1,15 @@
+COZ7-1011 basladi 11:09
+adim1-2a: test_coz7.py yazildi (9 vaka), KIRMIZI (coz7 yok) 11:12
+adim1-2b: coz7.py yazildi, test 9/9 YESIL 11:12
+adim2: 15 kalem ornek kosu rapor/coz7-ornek.tsv; 15 satir kontrol edildi, yanlis eslesme 0/15 (%0): 1 ADAY (ElevenAgents->gh:elevenlabs/unity, makul), 1 dogru ret (Puma), 13 YOK
+adim3: tam kosu basladi PID 28544 cikti docs/video-tarama/kurulum-coz-7.tsv, log rapor/coz7.log, claude cagri tavani 2400, ucretsiz zincir yok 11:14
+adim0: tam kosu durduruldu (PID 28544), eski cikti kurulum-coz-7.v1.tsv 11:16
+adim1: coz7.py guclendirildi: yerel indeks ZATEN, gh code search SKILL.md, bilesen agaclari (react-bits/magicui/anthropics-skills/marketingskills vb.), yeni turler API-MODEL/HESAP/UYGULAMA/BILESEN, haiku'ya ozellik/neden_kanit, sonnet README teyidi 11:19
+adim2a: test_coz7.py 9->16 vaka (3 vaka+API-MODEL+UYGULAMA+ZATEN+kategori ret); ilk kosu 2 kirmizi (YOK/yerel docx-writer) -> duzeltildi, 16/16 YESIL
+ORNEK-KOSU 2026-11-11 11:43 | v2: python -I tools/coz7_ornek.py rapor/coz7-ornek.tsv rapor/coz7-ornek-v2.tsv (PID 32904) | ornek30: python -I tools/coz7_ornek.py seed:30:42 rapor/coz7-ornek30.tsv (PID 25064)
+adim4: coz7.py --web modu eklendi (llm_web: claude -p haiku/sonnet, WebSearch+WebFetch, max-turns 6, json, total_cost_usd kaydi; yerel ZATEN yalniz slug birebir; cikti +maliyet_usd,sure_s) 11:51
+adim5: test_coz7 21/21 YESIL (5 yeni web vakasi, mock; docx-writer docs-writer'a eslesmiyor). Web kosusu 15 kalem basladi: python -I tools/coz7_ornek.py rapor/coz7-ornek.tsv rapor/coz7-ornek-web.tsv --web, PID 33604, cikti rapor/coz7-ornek-web.tsv/.out/.err 12:51
+TAM-WEB basladi 12:01 pid=18448
+coz7-hiz2 adim1: coz7.py dinamik is sayisi (RAM<80:6, 80-87:5, 87-92:2, >92:1; havuz 6), haiku --max-turns 4 + istemde "en fazla 2 WebSearch, 1 WebFetch", sonnet teyit max-turns 4, --girdi tsv secenegi (girdi_oku); test_coz7 27/27 YESIL (yeni: girdi_suzgeci, is_siniri esikleri) 13:46
+coz7-hiz2 adim2: rapor/faz3-kuyruk2.tsv 280 kalem (HATA repo-silinmis 88, SKILL-DEGIL 184, YOL-YOK skill-iceren 8; tools/faz3_kuyruk2.py); tools/coz7_zincir.py yazildi (ana faz -> --web --girdi kuyruk2 -> kurulum-coz-7b.tsv; her fazda coz7.log FAZ BITTI) 13:46
+coz7-hiz2 adim3: eski coz7 (PID 29308) durduruldu; python -I tools/coz7_zincir.py baslatildi, yeni PID 23084 (rapor/coz7.pid), devam modu, err bos, kurulum-coz-7.tsv 780->794 satir 13:46

@@ -297,12 +297,12 @@ WEB_SONUC = ("DOGRULANDI", "BILESEN", "API-MODEL", "HESAP", "UYGULAMA", "ZATEN-A
 
 
 def llm_web(istem, model):
-    """claude -p, yalniz WebSearch/WebFetch, max-turns 6, json cikti. (metin, maliyet_usd) ya da (None|'TAVAN', 0)."""
+    """claude -p, yalniz WebSearch/WebFetch, max-turns 4, json cikti. (metin, maliyet_usd) ya da (None|'TAVAN', 0)."""
     with sayac_kilit:
         if CAGRI["n"] >= CAGRI_TAVAN:
             return "TAVAN", 0.0
         CAGRI["n"] += 1
-    a = [K.CLAUDE_EXE, "-p", "--model", model, "--max-turns", "6", "--output-format", "json", "--disable-slash-commands",
+    a = [K.CLAUDE_EXE, "-p", "--model", model, "--max-turns", "4", "--output-format", "json", "--disable-slash-commands",
          "--allowedTools", "WebSearch,WebFetch", "--strict-mcp-config", "--mcp-config", str(R / "tmp/bos-mcp.json"),
          "--setting-sources=", "--no-session-persistence"]
     if model != "haiku":
@@ -361,7 +361,7 @@ def web_isle(x):
              '{"sonuc": "DOGRULANDI|BILESEN|API-MODEL|HESAP|UYGULAMA|ZATEN-ADAY|YOK", '
              '"kaynak": "gh:o/r[/alt/yol] | npm:ad | pip:ad | hf:o/m | url", "kanit_url": "...", "puan": 0.0-1.0 guven, "gerekce": "tek cumle"}. '
              "DOGRULANDI: aracin kendisi/resmi paketi. BILESEN: bir kutuphane/koleksiyonun alt parcasi. API-MODEL: yalniz bulut API'si. "
-             "HESAP: giris/ucret isteyen SaaS. UYGULAMA: masaustu/eklenti. ZATEN-ADAY: bulundu ama kesin degil. YOK: bulunamadi. Emin degilsen YOK.")
+             "HESAP: giris/ucret isteyen SaaS. UYGULAMA: masaustu/eklenti. ZATEN-ADAY: bulundu ama kesin degil. YOK: bulunamadi. Emin degilsen YOK. En fazla 2 WebSearch ve 1 WebFetch kullan.")
     tut = 0.0
     h, c = llm_web(istem, "haiku")
     tut += c
@@ -455,12 +455,12 @@ def ram_bekle():
 
 
 def is_siniri():
-    """RAM < %75: 5, %75-85: 3, > %85: 1 (her yeni kalemde)."""
+    """RAM < %80: 6, %80-87: 5, %87-92: 2, > %92: 1 (her yeni kalemde)."""
     try:
         r = K.ram_yuzde()
     except Exception:
-        return 3
-    return 5 if r < 75 else 3 if r <= 85 else 1
+        return 2
+    return 6 if r < 80 else 5 if r <= 87 else 2 if r <= 92 else 1
 
 
 def calistir(kalemler, cikti, log=LOG, is_sayisi=5):
@@ -499,11 +499,26 @@ def calistir(kalemler, cikti, log=LOG, is_sayisi=5):
                 with open(log, "a", encoding="utf-8") as g:
                     g.write(f"{time.strftime('%H:%M:%S')} islendi {say['n']}/{len(ek)} claude_cagri {CAGRI['n']}\n")
 
-    with ThreadPoolExecutor(5) as ex:
+    with ThreadPoolExecutor(6) as ex:
         list(ex.map(bir, ek))
     with open(log, "a", encoding="utf-8") as g:
         g.write(f"{time.strftime('%H:%M:%S')} BITTI islendi {say['n']}/{len(ek)} claude_cagri {CAGRI['n']}{' TAVAN-DURDU' if say['dur'] else ''}\n")
     return say
+
+
+def girdi_oku(yol):
+    """--girdi tsv (kalem/sinif sutunlari; varsa kaynak/not eski red olarak) -> hedef sozlukleri."""
+    oz = {x["kalem"]: x.get("ozellik", "") for x in okuT(OZ)} if OZ.exists() else {}
+    nk = {x["kalem"]: x.get("neden_kanit", "") for x in okuT(V2)} if V2.exists() else {}
+    out, gor = [], set()
+    for x in okuT(yol):
+        k = x.get("kalem", "")
+        if not k or k in gor:
+            continue
+        gor.add(k)
+        out.append({"kalem": k, "sinif": x.get("sinif", ""), "eski_kaynak": x.get("kaynak", ""), "eski_not": x.get("not", ""),
+                    "ozellik": oz.get(k, ""), "neden_kanit": nk.get(k, "")})
+    return out
 
 
 def main():
@@ -511,9 +526,10 @@ def main():
     ap.add_argument("--n", type=int, default=0)
     ap.add_argument("--cikti", default=str(CIKTI))
     ap.add_argument("--web", action="store_true")
+    ap.add_argument("--girdi", default="")
     a = ap.parse_args()
     WEB["on"] = a.web
-    h = hedefler()
+    h = girdi_oku(Path(a.girdi)) if a.girdi else hedefler()
     if a.n:
         h = h[:: max(1, len(h) // a.n)][: a.n]  # esit aralikli ornek
     print("hedef", len(h))
