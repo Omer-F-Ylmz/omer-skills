@@ -1,0 +1,13 @@
+OK  Opus | coz8 API-MODEL | denetci API-MODEL
+OK  CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAG | coz8 BILESEN | denetci BILESEN
+XX  Owkin | coz8 HESAP | denetci API-MODEL
+OK  CapCut AI | coz8 UYGULAMA | denetci UYGULAMA
+XX  Gemini Canvas | coz8 HESAP | denetci ADAY
+XX  lint-fix | coz8 ADAY | denetci YOK
+OK  Anton | coz8 BILESEN | denetci BILESEN
+OK  Lead Scraper | coz8 ADAY | denetci ADAY
+OK  simple-mode | coz8 ADAY | denetci ADAY
+XX  bash_tool | coz8 BILESEN | denetci ADAY
+OK  prayer-times | coz8 ADAY | denetci ADAY
+OK  Hospital-Management-System | coz8 ADAY | denetci ADAY
+uyum 8/12 = %67
