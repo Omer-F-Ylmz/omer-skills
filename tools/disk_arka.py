@@ -21,7 +21,7 @@ ATLA_EXT = {".gguf", ".safetensors", ".pt", ".pth", ".zip", ".7z", ".rar", ".gz"
             ".mp4", ".mkv", ".mov", ".webm", ".mp3", ".png", ".jpg", ".jpeg", ".webp", ".gif"}
 SLICE_S = 100          # dilim basi azami sn (<=2 dk)
 UYKU_KAPI = 300        # kapi kapaliysa 5 dk
-RAM_MAX, CPU_MAX = 80.0, 40.0
+RAM_MAX, CPU_MAX = 90.0, 85.0       # 1011e: surec zaten IDLE oncelikte -> CPU esigi 85; RAM kullanici aktifken 90
 GUN = 86400
 BOS_ESIK_DK, RAM_BOS = 20.0, 95.0   # 1011c: bostalik>=20 dk -> oyun kapisi atlanir, RAM esigi 95
 
@@ -95,12 +95,22 @@ def oyun_var():
     if simdi - _oyun[0] < 10:
         return _oyun[1]
     _oyun[0] = simdi
-    try:
-        adlar = {(p.info["name"] or "").lower() for p in psutil.process_iter(["name"])}
-    except Exception:
-        adlar = set()
-    _oyun[1] = bool(adlar & OYUNLAR) or tam_ekran_mi()
+    _oyun[1] = oyun_on_planda() or tam_ekran_mi()  # 1011e: arka planda/pencresiz oyun sureci kapiyi kapatmaz
     return _oyun[1]
+
+
+def oyun_on_planda():
+    try:
+        from ctypes import wintypes
+        u = ctypes.windll.user32
+        hw = u.GetForegroundWindow()
+        if not hw:
+            return False
+        pid = wintypes.DWORD()
+        u.GetWindowThreadProcessId(hw, ctypes.byref(pid))
+        return psutil.Process(pid.value).name().lower() in OYUNLAR
+    except Exception:
+        return False
 
 
 def kapi():
@@ -351,7 +361,12 @@ def main():
             neden = kapi()
             if neden:
                 ram = psutil.virtual_memory().percent
-                sebep = "ram %%%d>esik%s" % (ram, neden[4:]) if neden.startswith("RAM") else neden
+                if neden.startswith("RAM"):
+                    sebep = "ram %%%d>esik%s (%s)" % (ram, neden[4:], "bosta" if bostalik_dk() >= BOS_ESIK_DK else "kullanici aktif")
+                elif neden == "oyun/tam ekran":
+                    sebep = "oyun on planda/tam ekran"
+                else:
+                    sebep = neden
                 if neden != son_bekle[0] or time.time() - son_bekle[1] >= 600:  # ayni sebep 10 dk'da bir
                     son_bekle[0], son_bekle[1] = neden, time.time()
                     log("[%s] BEKLE sebep=<%s | oyun modu=%s | %s | bos=%d>" % (time.strftime("%H:%M"), sebep, "var" if os.path.exists(BAYRAK) else "yok", neden, bostalik_dk()))

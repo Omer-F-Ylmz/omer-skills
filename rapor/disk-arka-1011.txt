@@ -15,3 +15,6 @@ Duzeltme yapilmadi. Olasi neden (dogrulanmadi): script ilk dilimde takiliyor vey
 2026-11-11 04:03:25 [04:03] BEKLE sebep=<ram %92>esik80 | oyun modu=var | RAM>80>
 2026-11-11 04:04:09 BASLADI pid=36384
 C: bos=78.4 GB
+TESHIS: Client-Win64-Shipping.exe su an calismiyor (CIM bos; tipik olarak Kuro/UE oyun istemcisi, yol dogrulanamadi). Bosta CPU: headroom-desktop 165, EpicGamesLauncher 83, python 81, CompatTelRunner 71, msedgewebview2 53 (psutil, Get-Counter bu makinede calismiyor).
+DEGISIKLIK tools/disk_arka.py (yedek .bak-1011e): oyun kapisi yalniz on plan/tam ekran; CPU esigi 85; RAM 90 aktif/95 bosta>=20dk; BEKLE yeni nedenleri yaziyor; py_compile ok.
+YENIDEN BASLATMA: eski pid 36384 oluydu (PID svchost'a gecmisti, Stop reddedildi); yeni pid 38128. Log son: 2026-11-11 09:41:13 BASLADI pid=38128
