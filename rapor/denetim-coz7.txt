@@ -1,0 +1,7 @@
+﻿DENETIM-COZ7 basladi 2026-11-11T14:59:54
+1 Sayim: coz-7 1177 hedef 1177 eksik 0 {'YOK': 417, 'ZATEN-ADAY': 192, 'DOGRULANDI': 163, 'BILESEN': 89, 'UYGULAMA': 78, 'API-MODEL': 75, 'HESAP': 65, 'ZATEN': 61, 'ADAY': 37}
+1 Sayim: coz-7b 280 hedef 280 eksik 0 {'YOK': 128, 'ZATEN-ADAY': 65, 'BILESEN': 21, 'DOGRULANDI': 18, 'UYGULAMA': 17, 'ZATEN': 16, 'ADAY': 8, 'HESAP': 7}
+1 Sayim: toplam 1457 hedef 1457 eksik 0 {'YOK': 545, 'ZATEN-ADAY': 257, 'DOGRULANDI': 181, 'BILESEN': 110, 'UYGULAMA': 95, 'ZATEN': 77, 'API-MODEL': 75, 'HESAP': 72, 'ADAY': 45}
+1 Sayim: ortak kalem 0
+2 denetim_coz7.py yazildi; orneklem 80 (seed 7, min 6/tur) dogrulandi
+3 arka planda basladi PID=39444 2026-11-11T15:01:22; cikti rapor/denetim-coz7.tsv (ozet bitince bu dosyaya eklenir)
