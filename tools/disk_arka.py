@@ -16,13 +16,14 @@ HOME = os.path.expanduser("~")
 DESK = os.path.join(HOME, "Desktop", "Claude ile yapılanlar", "araclar")
 
 OYUNLAR = {"zenlesszonezero.exe", "genshinimpact.exe", "yuanshen.exe", "client-win64-shipping.exe"}
-ATLA_DIR = {".venv", "venv", "node_modules", ".laya-venv"}
+ATLA_DIR = {".laya-venv"}
 ATLA_EXT = {".gguf", ".safetensors", ".pt", ".pth", ".zip", ".7z", ".rar", ".gz", ".xz", ".bz2", ".zst",
             ".mp4", ".mkv", ".mov", ".webm", ".mp3", ".png", ".jpg", ".jpeg", ".webp", ".gif"}
 SLICE_S = 100          # dilim basi azami sn (<=2 dk)
 UYKU_KAPI = 300        # kapi kapaliysa 5 dk
 RAM_MAX, CPU_MAX = 80.0, 40.0
 GUN = 86400
+BOS_ESIK_DK, RAM_BOS = 20.0, 95.0   # 1011c: bostalik>=20 dk -> oyun kapisi atlanir, RAM esigi 95
 
 
 def log(*a):
@@ -45,6 +46,24 @@ def oncelik(p):
 
 
 # ---- kapi ----
+class _LII(ctypes.Structure):
+    _fields_ = [("cbSize", ctypes.c_uint), ("dwTime", ctypes.c_uint)]
+
+
+def bostalik_dk():
+    """Son kullanici girdisinden beri dakika (GetLastInputInfo + GetTickCount64)."""
+    try:
+        k = ctypes.windll.kernel32
+        k.GetTickCount64.restype = ctypes.c_uint64
+        li = _LII()
+        li.cbSize = ctypes.sizeof(_LII)
+        if not ctypes.windll.user32.GetLastInputInfo(ctypes.byref(li)):
+            return 0.0
+        simdi = k.GetTickCount64() & 0xFFFFFFFF  # dwTime 32 bit
+        return ((simdi - li.dwTime) & 0xFFFFFFFF) / 60000.0
+    except Exception:
+        return 0.0
+
 _cpu = collections.deque()
 _son_cpu = [0.0]
 _oyun = [0.0, False]
@@ -93,8 +112,10 @@ def kapi():
         pass
     if os.path.exists(YEREL):
         return "yerel-model"
-    if psutil.virtual_memory().percent > RAM_MAX:
-        return "RAM>%d" % RAM_MAX
+    bos = bostalik_dk() >= BOS_ESIK_DK
+    esik = RAM_BOS if bos else RAM_MAX
+    if psutil.virtual_memory().percent > esik:
+        return "RAM>%d" % esik
     simdi = time.time()
     if simdi - _son_cpu[0] >= 5:
         _son_cpu[0] = simdi
@@ -103,7 +124,7 @@ def kapi():
         _cpu.popleft()
     if len(_cpu) >= 3 and sum(v for _, v in _cpu) / len(_cpu) > CPU_MAX:
         return "CPU>%d" % CPU_MAX
-    if oyun_var():
+    if not bos and oyun_var():
         return "oyun/tam ekran"
     return None
 
@@ -205,6 +226,13 @@ def birimler():
     for ad in sorted(os.listdir(ust)):
         if ad.startswith(".tmp-") and os.path.isdir(os.path.join(ust, ad)):
             b.append((os.path.join(ust, ad), "soguk", 30))
+    for k in (os.path.join(os.environ.get("APPDATA", ""), "npm", "node_modules"),
+              os.path.join(os.environ.get("APPDATA", ""), "uv", "tools"),
+              os.path.join(KOK, ".kos"), os.path.join(KOK, "araclar"),
+              os.path.join(HOME, "Desktop", "Claude ile yapılanlar"),
+              os.path.join(os.environ.get("LOCALAPPDATA", ""), "Programs", "Python", "Python312", "Lib", "site-packages")):
+        if os.path.isdir(k):
+            b.append((k, "soguk", 3))
     cp = os.path.join(HOME, ".claude", "projects")
     if os.path.isdir(cp):
         b.append((cp, "eski", 15))
@@ -241,12 +269,19 @@ def dilim(s, yol, b):
         return True
     simdi = time.time()
     i = 0
+    sk = [0, 0, False]  # once, sonra, sikistirma denendi
+
+    def yaz():
+        if sk[2]:
+            log("SIKISTIRDI %s once=%d sonra=%d" % (yol, sk[0] // 2**20, sk[1] // 2**20))
+
     for d in dizinler(yol):
         if i < b["idx"]:
             i += 1
             continue
         if time.time() > bitis or kapi():
             kaydet(s)
+            yaz()
             return True
         liste = [(p, z, m) for p, z, m in dosyalar(d)]
         if b["faz"] in ("once", "sonra"):
@@ -256,12 +291,20 @@ def dilim(s, yol, b):
                 b["mtime"] = max([b["mtime"]] + [m for p, z, m in liste])
         else:
             hedef = [p for p, z, m in liste if uygun(p, z, m, b, simdi)]
-            if hedef and not compact(hedef, d, bitis):
+            on = sum(disk_boyut(p) for p in hedef) if hedef else 0
+            bitti = compact(hedef, d, bitis) if hedef else True
+            if hedef:
+                sk[0] += on
+                sk[1] += sum(disk_boyut(p) for p in hedef)
+                sk[2] = True
+            if not bitti:
                 kaydet(s)
+                yaz()
                 return True  # dizin yarim kaldi; idx ilerlemez, yeniden denenir (sikisik atlanir)
         i += 1
         b["idx"] = i
     # faz bitti
+    yaz()
     b["idx"] = 0
     if b["faz"] == "once":
         if b["mod"] == "soguk" and simdi - b["mtime"] < b["gun"] * GUN:
@@ -308,10 +351,10 @@ def main():
             neden = kapi()
             if neden:
                 ram = psutil.virtual_memory().percent
-                sebep = "ram %%%d>esik%d" % (ram, RAM_MAX) if neden.startswith("RAM") else neden
+                sebep = "ram %%%d>esik%s" % (ram, neden[4:]) if neden.startswith("RAM") else neden
                 if neden != son_bekle[0] or time.time() - son_bekle[1] >= 600:  # ayni sebep 10 dk'da bir
                     son_bekle[0], son_bekle[1] = neden, time.time()
-                    log("[%s] BEKLE sebep=<%s | oyun modu=%s | %s>" % (time.strftime("%H:%M"), sebep, "var" if os.path.exists(BAYRAK) else "yok", neden))
+                    log("[%s] BEKLE sebep=<%s | oyun modu=%s | %s | bos=%d>" % (time.strftime("%H:%M"), sebep, "var" if os.path.exists(BAYRAK) else "yok", neden, bostalik_dk()))
                 time.sleep(UYKU_KAPI)
                 continue
             senkron(s)

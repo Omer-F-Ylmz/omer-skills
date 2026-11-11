@@ -1,0 +1,17 @@
+23:44 DISK-ARKA-1 basladi; C: 75.4 GB bos; psutil 5.9.8, pythonw var
+23:47 tools/disk_arka.py yazildi; smoke test
+23:47 baslatildi PID=41404
+[00:14] TESHIS (salt okuma, E2/PID 34780 dokunulmadi, silme yok)
+(1) PID 41404: yasiyor; ProcessName=pythonw; PriorityClass=Idle; WorkingSet=21.2 MB; CPU=0.2 sn
+(2) tools/disk_arka.py var, 291 satir; rapor/disk-arka.state.json YOK
+(3) Surec olmedi ama state yazilmadi. python -I tools/disk_arka.py --help: cikti bos (script argparse kullanmiyor; __main__ satir 332). --tek-dilim: exit=0, cikti bos, state olusmadi. rapor/disk-arka.log son satir 23:47 'baslatildi PID=41404'.
+Duzeltme yapilmadi. Olasi neden (dogrulanmadi): script ilk dilimde takiliyor veya kapi (RAM>%75 / oyun modu) nedeniyle uyuyor; kapi durumu kontrol edilmedi.
+04:04 ADIM1 tamam: disk_arka.py bostalik>=20dk (oyun kapisi atlanir, RAM esigi 95), BEKLE satirina bos=, SIKISTIRDI satiri, 6 soguk kok (3 gun), node_modules/.venv/venv ATLA'dan cikti; yedek .bak-1011c; py_compile OK; bostalik simdi 32.8 dk
+04:04 ADIM2 tamam: eski pid=6792 durduruldu, yeni pid=36384
+04:04 ADIM3 log son 5:
+2026-11-11 03:32:50 [03:32] BEKLE sebep=<ram %80>esik80 | oyun modu=var | RAM>80>
+2026-11-11 03:43:17 [03:43] BEKLE sebep=<ram %88>esik80 | oyun modu=var | RAM>80>
+2026-11-11 03:53:20 [03:53] BEKLE sebep=<ram %93>esik80 | oyun modu=var | RAM>80>
+2026-11-11 04:03:25 [04:03] BEKLE sebep=<ram %92>esik80 | oyun modu=var | RAM>80>
+2026-11-11 04:04:09 BASLADI pid=36384
+C: bos=78.4 GB
