@@ -1,0 +1,87 @@
+kalem	sinif
+Base Mode	plugin
+Agent Booster	arac
+AutoThrottle	REPO
+Bolt	servis
+Deep Agents	REPO
+Dispatch	REPO
+GSD	plugin
+Get Shit Done	skill
+Google AI Mode	REPO
+Google Maps Lead Scraper	arac
+Manus AI	servis
+Penpot MCP	mcp
+Phantom	REPO
+Reducto	REPO
+ScrapeGraph	mcp
+Scraper	REPO
+Tabnine	plugin
+Wi-Fi Pineapple	arac
+apify/facebook-posts-scraper	arac
+codex-rs	REPO
+frames to video	REPO
+ftester	REPO
+hermes-memory-wiki	REPO
+istanbul	REPO
+pdftotext	REPO
+pipecat-ai[cli]	REPO
+pkg	REPO
+set_material	REPO
+sfyr	REPO
+sql-explain	REPO
+Apple Intelligence	REPO
+Base MCP	REPO
+Codeium	plugin
+Developer Tools	REPO
+Eevee	arac
+Exploit Agent	REPO
+FILM	model
+GitHub Copilot	arac
+Kilo Code	arac
+Overmind CLI	REPO
+RooCodeInc/Roo	REPO
+TARS (Agent TARS)	REPO
+VS Code Copilot	REPO
+X-Filt	REPO
+automation-master	skill
+clang	REPO
+multi_agent_trust_layer	REPO
+pi+fff extension	REPO
+presentation.design	REPO
+All-in-One WP Migration	REPO
+Appium Server	REPO
+feature orchestrator	REPO
+feature orchestrator skill	REPO
+Gcal MCP	REPO
+Grok Code	REPO
+GSD plugin	REPO
+Autodesk Fusion	arac
+BKLit	kutuphane
+blaze	arac
+claude agents	arac
+Claude Subscription (DirectSDK)	plugin
+Codex desktop app	arac
+create-next-app	arac
+Daydream	skill
+decomp.wtf	arac
+GSD (Get Shit Done)	skill
+jev-codex-router	arac
+Microsoft Word	arac
+Next Steps	plugin
+Notebook MCP	mcp
+Railway MCP	mcp
+Roblox Studio	arac
+Roo Code	arac
+Void	arac
+Yoast SEO	plugin
+PrivateGPT	arac
+@supabase/supabase-js	kutuphane
+ADB	arac
+Arc UI	kutuphane
+Buildify	plugin
+Geist	kutuphane
+GLTFLoader	kutuphane
+Laravel Echo	kutuphane
+Phosphor	kutuphane
+Radix UI	kutuphane
+VideoPose3D	kutuphane

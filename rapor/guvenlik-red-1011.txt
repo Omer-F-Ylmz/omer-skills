@@ -1,0 +1,6 @@
+﻿GUVENLIK-RED-INCELE basladi 2026-11-11T16:28:39
+adim1: tools/gred_incele.py yazildi; kosu basliyor (145 tekil kalem)
+adim1 bitti: BAKIM 86, YANLIS-ALARM 48, BELIRSIZ 7, RISK 4 (toplam 145) -> rapor/guvenlik-red.tsv
+adim2: Sonnet incelemesi (11 kalem: 7 BELIRSIZ + 4 RISK) arka planda basladi
+GRED-2: tools/gred_sonnet.py yazildi, PID 15016 (12 kalem: 7 BELIRSIZ+4 RISK+FreeToken+obsidian-second-brain)
+BAKIM: rapor/bakim86-girdi.tsv (86), tools/coz8_bakim_zincir.py + coz8.py --girdi, PID 23548 (coz8.pid=48668 bitince coz8 baslar)

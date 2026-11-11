@@ -109,6 +109,17 @@ def girdi():
     return out
 
 
+BAKIM_NOT = "repo arsivlenmis/tasinmis olabilir: guncel resmi konum (monorepo, yeni org, fork) ya da halef proje bul; arsiv repo calisiyorsa ADAY olarak ver"
+
+
+def girdi_tsv(yol):
+    oz = {x["kalem"]: x.get("ozellik", "") for x in C.okuT(C.OZ)}
+    nk = {x["kalem"]: x for x in C.okuT(C.V2)}
+    return [{"kalem": x["kalem"], "sinif": x.get("sinif", ""), "ozellik": oz.get(x["kalem"], ""),
+             "neden_kanit": nk.get(x["kalem"], {}).get("neden_kanit", ""), "video": nk.get(x["kalem"], {}).get("kaynak_video_idleri", ""),
+             "onceki": BAKIM_NOT} for x in C.okuT(yol)]
+
+
 def calistir(h, cikti):
     bit = {x["kalem"] for x in C.okuT(cikti)} if cikti.exists() else set()
     if not cikti.exists():
@@ -159,6 +170,7 @@ def calistir(h, cikti):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cikti", default=str(CIKTI))
+    ap.add_argument("--girdi", default="", help="kalem,sinif tsv: coz7 sonuclari yerine dogrudan bu kalemler (arsiv/tasinmis notu eklenir)")
     ap.add_argument("--liste", default="", help="yalniz bu tsv'deki kalemler (kalem sutunu)")
     a = ap.parse_args()
     h = girdi()
