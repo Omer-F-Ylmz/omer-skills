@@ -64,3 +64,8 @@ Kısaltma: CC = Claude Code, AI = Desktop/claude.ai, `*` = son 45 günde kullan�
 - AI'de alt ajan yok: tablodaki `xx-*` ajanları AI'de `departman-*/ajanlar/<ad>.md` talimatı olarak okunur (207 tanesi bu yolla var; 373 tanesi AI'de hiç yok).
 - AI'de plugin yok: plugin skill'i AI'ye yalnız zip ile gider (1125'ten 213'ünün senkron kopyası var).
 - Desktop MCP 18 (15'i CC ile ortak). CC'deki 46 MCP AI'de yok; AI'den CC aracına köprü `cc-kopru` (31 izinli CLI).
+
+## E-KUR-1011 eklenenler (11 Kas)
+- daisyUI 5.7.50 (MIT) -> frontend-ui; araclar/npm-e-grubu
+- Expo 58.0.23 (MIT) -> mobil; araclar/npm-e-grubu
+- harvey-labs (MIT) -> is-finans-hukuk / ML eval; araclar/harvey-labs

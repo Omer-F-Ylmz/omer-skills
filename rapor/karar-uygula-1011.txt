@@ -28,3 +28,4 @@ KARAR-UYGULA-2 (11 Kas): yalniz okuma; kurulum baslatilmadi (PID 31432 / disk_ar
 indirilenler tmp/e-boyut/ altinda birakildi (silme yok)
 3 commit (push yok): rapor/karar-uygula-1011.txt + rapor/karar-d-kalem-1011k.txt
 4 commit d29a8913 (karar-uygula-1011.txt); karar-d-kalem-1011k.txt sonraki commit: git log -1 -- rapor/karar-d-kalem-1011k.txt (push yok)
+E: daisyUI+Expo kuruldu, harvey-labs klon basladi; LiteLLM/supervision/PHPStan atlandi (Omer)

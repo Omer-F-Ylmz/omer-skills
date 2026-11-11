@@ -1,0 +1,4 @@
+﻿E-KUR-1011 basladi 11-11 03:24
+ADIM1: npm kuruldu: daisyui 5.7.50; expo 58.0.23; klasor 290 MB
+ADIM2: harvey-labs klon arka planda basladi (Bash bg id b1yeszfrw; PS Start-Process tarayici kapisina takildi)
+ADIM3: .gitignore + docs/envanter/is-arac.md + rapor/karar-uygula-1011.txt islendi
