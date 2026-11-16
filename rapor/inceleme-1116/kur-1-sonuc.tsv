@@ -1,0 +1,29 @@
+Agent SDK	KURULDU	C:\AI\araclar\agent-sdk, @anthropic-ai/claude-agent-sdk, 105 paket, 0 acik
+Augustus	KURULDU	go install praetorian-inc/augustus -> %GOPATH%\bin\augustus.exe
+Chrome DevTools MCP	ATLA(zaten)	~/.claude.json mcpServers icinde chrome-devtools var
+Competitor Content Skill	KURULDU	~/.claude/skills/competitor-content-skill (SKILL.md var); UYARI: repoda lisans YOK (license-gate hafizasi ile celisir, Omer karar)
+Cortex Suite	ENGEL	klon C:\AI\araclar\cortex_suite (lisans YOK); MCP kurulmadi: global script Windows icin yok, setup.ps1 calisma klasorune .cortex/.vscode yazar + Rust build; Omer onayi gerek
+Craft MCP	KURULDU	claude mcp add http user craft (OAuth girisi ilk kullanimda gerekir)
+Hexfield Deck	KURULDU	GitHub release hexfield-deck-0.8.0.vsix -> code --install-extension; jimblom.hexfield-deck listede
+HumanAtlas	KURULDU	klon C:\AI\araclar\human-atlas (MIT), npm ci tamam; 3 paketin install-script izni onaysiz birakildi (esbuild, sharp, workerd)
+Lemo OpusCar plugin	ATLA(zaten)	lemo-opuscar@lemolab kurulu, marketplace lemolab var
+MetaTrader5	ATLA(zaten)	pip: metatrader5 5.0.6231
+MinGW (WinLibs)	ATLA(zaten)	C:\Strawberry\c\bin\gcc.exe = MinGW-W64 ucrt-posix gcc 13.2.0 (Brecht Sanders build) PATH uzerinde; winget paketi ayrica kurulmadi
+Mintlify CLI	KURULDU	npm -g @mintlify/cli 4.1.36 (--version "unknown" yazar, komut calisir; keytar/sharp/esbuild install-script izni verilmedi)
+OpenCode	ATLA(zaten)	npm -g opencode-ai 1.19.5
+OpenRider	KURULDU	klon C:\AI\araclar\openrider (lisans GPL-3.0: kopyaleft, dagitirsan kaynak acilmali)
+PyTorch	ATLA(zaten)	torch 2.14.1+cpu kurulu (CUDA YOK; GPU RTX 4070 Ti, cuda_available=False). "yoksa" kosulu saglanmadi; CUDA surumune gecis Omer karari
+pnpm	ATLA(zaten)	npm -g pnpm 12.16.1
+PinterestDownloader	KURULDU	klon C:\AI\araclar\PinterestDownloader (MIT)
+gstack	ATLA(zaten)	~/.claude/skills/gstack kurulu
+Spline MCP	KURULDU	claude mcp add http user spline (OAuth girisi ilk kullanimda gerekir)
+allstar	KURULDU	yalniz klon C:/AI/araclar/allstar (Apache-2.0; GitHub App, calistirilmadi)
+Vercel plugin	KURULDU	"claude plugin install vercel-plugin" marketplace bulamadi; duzeltme: npx plugins add vercel/vercel-plugin --target claude-code -> vercel-plugin@vercel; CC yeniden baslatilinca yuklenir
+Supabase MCP	ATLA(zaten)	mcpServers icinde supabase var
+VideoSOS	KURULDU	klon C:/AI/araclar/videosos (LICENSE dosyasi var, GitHub NOASSERTION); kokte package.json yok, frontend/ icinde npm install tamam (Rust/Tauri desktop derlenmedi)
+animated-website skill	ENGEL	repo (lisans YOK) yalniz README+docs, SKILL.md yok; ~/.claude/skills/animated-website klonu yuklenebilir skill degil
+Blender Cell Fracture	KURULDU	Blender 5.2 (C:/Program Files/Blender Foundation): extension install --enable cell_fracture -> Installed
+camel-ai	KURULDU	pip install camel-ai, import camel 0.2.90 tamam
+house-rules plugin	KURULDU	npx claudepluginhub -> house-rules@laicluse-agent-fieldkit (claude plugin list)
+web-security skill	KURULDU	npx skills proje kapsamina (repo/.claude/skills) kurdu; ~/.claude/skills/web-security altina tasindi, SKILL.md var
+zoom-out skill	ENGEL	mattpocock/skills reposunda zoom-out yok (38 skill, agac aramasinda zoom gecmiyor); 1 deneme yapildi, ad degismis olabilir

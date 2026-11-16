@@ -1,0 +1,3 @@
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/AI/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/AI/**) instead (Read rules cover all file-reading tools).
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/Users/pc/Desktop/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/Users/pc/Desktop/**) instead (Read rules cover all file-reading tools).
+Cortex build bitince devam edeceğim; şimdi beklemede.

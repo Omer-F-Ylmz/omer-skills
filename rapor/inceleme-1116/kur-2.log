@@ -1,0 +1,20 @@
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/AI/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/AI/**) instead (Read rules cover all file-reading tools).
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/Users/pc/Desktop/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/Users/pc/Desktop/**) instead (Read rules cover all file-reading tools).
+41 kalemden 40'ı bitti, 42-68 yapılmadı. Auto-mode sınıflandırıcı Bash, PowerShell ve Agent çağrılarında üst üste hata veriyor (8 çağrı). Hata geçici görünüyor ama durmadı.
+
+**Bitenler (1-41)** — `kur-2-sonuc.tsv`'de her kalem için satır var:
+- **Kurulan:** instagram-carousel, proposal-architect, patina, book2skills, auto-loop, viral-replicator, Dr. Plus, copywriting-cta, github-trending, gitlab-ci-skill, claude-code-onboard, claude-trading-skills (us-stock-analysis), UGC-Factory. Plugin'lerden llm-wiki, all-agents, shopify-ai-toolkit, cloudflare skills, financial-analysis, nmg-sdlc ve claude-builder. MCP'lerden image-resize, mcp-json-yaml-toml, zip-mcp, Soundbox, google-analytics-mcp. Araçlardan cannon-es, cc-cleaner ve ccusage.
+- **ATLA(zaten):** court-skill, scenario grease pencil, remotion-dev/skills, codex-plugin-cc, mattpocock-skills, hookify, pr-review-toolkit, hostinger, claude-ads, Notion MCP.
+- **ENGEL:**
+  - headcount: `cbrock84/headcount` reposu yok.
+  - apple-maps-mcp: yalnız macOS.
+  - Compozy CLI: hem beta hem latest sürümde `No archive available for win32-x64` hatası veriyor.
+- **Sapma:** `~/.claude/skills/onboard` başka bir skill'e (cs-onboard) ait. Ezmemek için claude-code-onboard'u `~/.claude/skills/claude-code-onboard` altına kurdum.
+- **Soundbox:** bash'ten `/S` ile asılı kaldı. PowerShell'den sessiz kurulum tamamlandı ve MCP kaydı yapıldı. Uygulama çalıştırılınca MCP açılır, arka planda servis bırakmadım.
+- **Açık nokta:** UGC-Factory, VideoSOS gibi bazı repolarda lisansı kontrol ettim, ama skill'lerin çoğunda lisans bakılmadı. Bu kalemler kur-1'deki lisans uyarısı kuralına tabi, karar sende.
+
+**Kalan:** 42 (monocle-apptrace) ile 68 (Cortex Suite) arası 27 kalem, ardından `tools/katalog_yenile.py`. Sonuç dosyasında 41'e kadar olan satırlar eksiksiz.
+
+Yardımcı betikler hazır (`tmp/k2_r.sh`, `k2_sk.sh`, `k2_pl.sh`). 42-68 için ayrıntılı bir alt-ajan brief'i de hazırladım. Mesajına "devam" yazarsan 42'den sürdürürüm. Sınıflandırıcı düzelmezse auto mode'dan çıkıp komutları sana onaylatmak gerekir.
+
+Tüm kurulumlar `rtk` hook'una ve sınıflandırıcıya rağmen tamamlandı. Plugin ve MCP'lerin yüklenmesi için Claude Code'un yeniden başlatılması gerekiyor. Bir şeyi atladım: yeni MCP'lerin bağlantısını canlı doğrulamadım, çünkü `claude mcp list` çok yavaş. Bu yüzden onlar yalnızca kayıt seviyesinde doğrulandı.

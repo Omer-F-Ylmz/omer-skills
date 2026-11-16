@@ -1,0 +1,68 @@
+instagram-carousel	KURULDU	npx skills add marcolang/marketing-skills --skill instagram-carousel -g; ~/.claude/skills/instagram-carousel/SKILL.md var
+proposal-architect	KURULDU	npx skills add https://github.com/peterbamuhigire/business-plan-skills --skill proposal-architect -g; yeni: proposal-architect (SKILL.md var: proposal-architect)
+patina	KURULDU	npx skills add devswha/patina -g; yeni: patina (SKILL.md var: patina)
+book2skills	KURULDU	npx skills add simbajigege/book2skills -g; yeni: agent-memory-implementation analyzing-financial-reports analyzing-financial-statements business-adventures-analysis-brooks clash-cultures-investment-speculation-bogle common-sense-index-investing-bogle compact-memory-implementation contagious-viral-content-berger contract-drafting-and-review-guidance-china-law creating-superfans-hodak customers-yachts-wall-street-schwed essays-in-persuasion-keynes folded-memory-implementation harness-step1-create-agents-md harness-step2-fill-docs harness-step3-session-management html-line-svg intelligent-investor-graham investing-from-darwin jab-jab-right-hook-vaynerchuk langchain-tool-builder most-important-thing-in-investing-howard-marks munger-mental-models-worldly-wisdom outsiders-ceo-capital-allocation-thorndike perennial-seller-holiday query-loop-implementation seo-metadata-audit session-dream show-your-work-kleon skill-to-workflow steal-like-an-artist-kleon stock-picking-by-common-stocks-uncommon-profits storybrand-messaging-framework this-is-marketing-godin tool-permission-system war-of-art-pressfield (SKILL.md var: agent-memory-implementation analyzing-financial-reports analyzing-financial-statements business-adventures-analysis-brooks clash-cultures-investment-speculation-bogle common-sense-index-investing-bogle compact-memory-implementation contagious-viral-content-berger contract-drafting-and-review-guidance-china-law creating-superfans-hodak customers-yachts-wall-street-schwed essays-in-persuasion-keynes folded-memory-implementation harness-step1-create-agents-md harness-step2-fill-docs harness-step3-session-management html-line-svg intelligent-investor-graham investing-from-darwin jab-jab-right-hook-vaynerchuk langchain-tool-builder most-important-thing-in-investing-howard-marks munger-mental-models-worldly-wisdom outsiders-ceo-capital-allocation-thorndike perennial-seller-holiday query-loop-implementation seo-metadata-audit session-dream show-your-work-kleon skill-to-workflow steal-like-an-artist-kleon stock-picking-by-common-stocks-uncommon-profits storybrand-messaging-framework this-is-marketing-godin tool-permission-system war-of-art-pressfield)
+auto-loop	KURULDU	npx skills add https://github.com/claude-world/director-mode-lite --skill auto-loop -g; yeni: auto-loop (SKILL.md var: auto-loop)
+viral-replicator	KURULDU	npx skills add https://github.com/thecraighewitt/higgsfield-skills --skill viral-replicator -g; yeni: viral-replicator (SKILL.md var: viral-replicator)
+court-skill	ATLA(zaten)	~/.claude/skills/court zaten var (SKILL.md, court.py, jurors.json)
+Dr. Plus	KURULDU	klon C:/AI/araclar/doctor-plus; skill ~/.claude/skills/doctor-plus (SKILL.md var)
+copywriting-cta	KURULDU	npx skills add https://github.com/samber/cc-skills --skill copywriting-cta -g; yeni: copywriting-cta (SKILL.md var: copywriting-cta)
+github-trending	KURULDU	klon C:/AI/araclar/ai-agents-skills; skills/github-trending -> ~/.claude/skills (SKILL.md var)
+gitlab-ci-skill	KURULDU	git clone gitlab -> ~/.claude/skills/gitlab-ci-skill (SKILL.md var)
+scenario grease pencil	ATLA(zaten)	~/.claude/skills/scenario-blender-grease-pencil SKILL.md var
+claude-code-onboard	KURULDU	git clone -> ~/.claude/skills/claude-code-onboard (SKILL.md var); sapma: gorevdeki ~/.claude/skills/onboard dizini baska skill (cs-onboard) tuttugu icin ezilmedi
+remotion-dev/skills	ATLA(zaten)	remotion-best-practices ve remotion-upgrade ~/.claude/skills altinda var
+claude-trading-skills	KURULDU	klon C:/AI/araclar/claude-trading-skills; skills/us-stock-analysis -> ~/.claude/skills (SKILL.md var)
+UGC-Factory	KURULDU	klon C:/AI/araclar/UGC-Factory (MIT); node bin/ugc-factory.js install -> ~/.claude/skills/ugc-factory (SKILL.md var, 15 Seedance stil skill; Higgsfield MCP + ffmpeg gerekir; CC yeniden baslayinca /ugc-factory)
+codex-plugin-cc	ATLA(zaten)	codex@openai-codex kurulu (plugin list)
+mattpocock-skills	ATLA(zaten)	mattpocock-skills@mattpocock kurulu (plugin list)
+hookify	ATLA(zaten)	hookify@claude-plugins-official ve hookify@claude-code-plugins kurulu
+pr-review-toolkit	ATLA(zaten)	pr-review-toolkit@claude-code-plugins kurulu
+hostinger	ATLA(zaten)	hostinger@knowledge-work-plugins kurulu
+claude-ads	ATLA(zaten)	claude-ads@ai-marketing-hub-claude-ads kurulu
+llm-wiki	KURULDU	marketplace nvk/llm-wiki; plugin wiki@llm-wiki (scope user); CC yeniden baslayinca yuklenir
+all-agents	KURULDU	marketplace davepoon/buildwithclaude (✔ Successfully added marketplace: buildwithclaude (declared in user settings)); plugin: all-agents@buildwithclaude; CC yeniden baslayinca yuklenir
+shopify-ai-toolkit	KURULDU	marketplace - (); plugin: shopify-ai-toolkit@claude-plugins-official; CC yeniden baslayinca yuklenir
+cloudflare skills	KURULDU	marketplace cloudflare/skills (✔ Successfully added marketplace: cloudflare (declared in user settings)); plugin: cloudflare@cloudflare; CC yeniden baslayinca yuklenir
+financial-services	KURULDU	marketplace - (); plugin: financial-analysis@claude-for-financial-services; CC yeniden baslayinca yuklenir
+nmg-sdlc	KURULDU	marketplace Nunley-Media-Group/nmg-plugins (✔ Successfully added marketplace: nmg-plugins (declared in user settings)); plugin: nmg-sdlc@nmg-plugins; CC yeniden baslayinca yuklenir
+claude-builder (hook-generator)	KURULDU	marketplace - (); plugin: claude-builder@squirrelsoft-dev-tools; CC yeniden baslayinca yuklenir
+headcount	ENGEL	github.com/cbrock84/headcount bulunamadi (git: repository not found; gh search ile eslesen plugin marketplace yok)
+Notion MCP	ATLA(zaten)	~/.claude.json mcpServers icinde notion var
+image-resize	KURULDU	claude mcp add --scope user image-resize -- cmd /c npx -y @boomlinkai/image-resize-mcp (npm 0.0.1; baglanti dogrulamasi yapilmadi, CC yeniden baslayinca)
+mcp-json-yaml-toml	KURULDU	claude mcp add --scope user -- uvx mcp-json-yaml-toml; uvx --from ... python calisti (104 paket)
+zip-mcp	KURULDU	npm -g zip-mcp 1.0.7; claude mcp add --scope user zip -- cmd /c zip-mcp
+Soundbox MCP	KURULDU	setup.exe v0.4.1 sessiz kuruldu -> C:/Users/pc/AppData/Local/Soundbox (bash'ten /S asili kaldi, powershell ile tamam); claude mcp add --transport http soundbox 127.0.0.1:17494/mcp; uygulama calistirilinca MCP acilir
+apple-maps-mcp	ENGEL	apple-maps-mcp 1.1.7 (MIT) yalniz macOS (Summary: Local Apple Maps MCP server for macOS, Classifier MacOS); Windows'ta calismaz, kurulmadi
+google-analytics-mcp	KURULDU	uv tool install analytics-mcp (analytics-mcp, google-analytics-mcp exe); claude mcp add --scope user google-analytics; Google ADC girisi (gcloud auth application-default login) Omer'de, auth yok
+Compozy CLI	ENGEL	npm -g @compozy/cli beta(0.4.0) ve latest(0.7.2): postinstall 'No archive available for win32-x64' (Windows binary yok); kurulum basarisiz
+cannon-es	KURULDU	C:/AI/araclar/kutuphaneler npm i cannon-es 0.20.0
+cc-cleaner	KURULDU	uv tool install cc-cleaner (cc-cleaner exe)
+ccusage	KURULDU	npx -y ccusage@latest --help calisti (global kurulum gerekmez)
+monocle-apptrace	KURULDU	pip install monocle-apptrace 0.8.16 (Apache-2.0)
+stashai	KURULDU	PyPI stashai 0.1.491 MIT 'CLI for Stash - shared memory for AI coding agents'; pip install ok
+langflow	KURULDU	'uv tool install langflow' executable vermiyor; uv tool install langflow-base ile langflow.exe kuruldu (~/.local/bin); servis calistirilmadi
+clasp	KURULDU	npm.cmd i -g @google/clasp -> clasp 3.4.1
+Google Workspace CLI	ATLA(zaten)	npm -g @googleworkspace/cli 0.22.5 kurulu
+trivy	ATLA(zaten)	Get-Command trivy bulundu
+ngrok	KURULDU	winget Ngrok.Ngrok 3.3.1 (alias ngrok); authtoken Omer'de
+Azure CLI	KURULDU	winget Microsoft.AzureCLI (az yeni oturumda PATH'te)
+PostgreSQL 17	KURULDU	winget PostgreSQL.PostgreSQL.17 17.12: installer exit 1 (yonetici yetkisi yok, initdb/servis adimi yapilamadi) ama binary'ler C:/Program Files/PostgreSQL/17/bin (psql 17) kuruldu; servis ve data dizini yok = RAM yemez; PATH'e eklenmedi
+yt-dlp + ffmpeg	ATLA(zaten)	Get-Command yt-dlp ve ffmpeg bulundu
+optic-fx	KURULDU	pip install optic-fx 0.1.0 (MIT)
+FreeMocap	ATLA(zaten)	uv tool freemocap v2.0.0a25 kurulu (ayri arac ortami; torch'a dokunulmadi)
+Fluid-1 Mini	KURULDU	ollama REST /api/pull hf.co/altic-dev/fluid-1-mini:Q6_K success (ollama CLI bu kabukta asili kaliyor); HF lisans etiketi 'other', metin okunamadi - ticari kullanimdan once lisansi oku
+TradeNote	KURULDU	docker pull eleventrading/tradenote:latest (930MB, yalniz imaj; konteyner baslatilmadi). Docker Desktop kapaliydi, gecici acildi
+OpenSFX	KURULDU	git clone --depth 1 -> C:/AI/araclar/OpenSFX
+RealtimeVoiceChat	KURULDU	git clone --depth 1 -> C:/AI/araclar/RealtimeVoiceChat (bagimlilik kurulmadi)
+Lea	KURULDU	README eslesti (to-do kuyrugu calistiran kodlama ajani, Claude Code/Codex); clone --depth 1 + npm.cmd install --ignore-scripts (install-script izni verilmedi)
+agency-agents	ATLA(zaten)	C:/AI/araclar/agency-agents mevcut
+thunderbolt	KURULDU	git clone --depth 1 -> C:/AI/araclar/thunderbolt (make/docker kurulumu yapilmadi)
+Unreal MCP	KURULDU	git clone --depth 1 ChiR24/Unreal_mcp -> C:/AI/araclar/Unreal_mcp
+Blend_My_NFTs	KURULDU	git clone --depth 1 -> C:/AI/araclar/Blend_My_NFTs (Blender addon zip'i olarak birakildi, etkinlestirilmedi)
+CloudRig	KURULDU	Blender 5.2: blender --command extension install --enable cloudrig -> Installed cloudrig
+minions	KURULDU	git clone --depth 1 -> C:/AI/araclar/minions (npx minionsai calistirilmadi)
+claude-code-proxy	KURULDU	git clone --depth 1 -> C:/AI/araclar/claude-code-proxy
+auto-researchtrading	KURULDU	git clone --depth 1 -> C:/AI/araclar/auto-researchtrading
+VeoStudio	KURULDU	git clone --depth 1 sihuangtech/veo-studio -> C:/AI/araclar/veo-studio; uv sync tamam (.venv olustu)
+Cortex Suite setup.ps1	KURULDU	scripts/setup.ps1 -Workspace C:/AI/araclar/cortex_suite okundu ve calistirildi (rustc 1.100.0; cargo build debug+release); .cortex ve .vscode cortex_suite altina yazildi; Setup complete (log tmp/k2_cortex.log)

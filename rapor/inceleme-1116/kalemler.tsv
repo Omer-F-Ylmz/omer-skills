@@ -1,0 +1,926 @@
+3D Property Configurator	cli	BAGLAMSIZ	-	gh/npm 0 uygun sonuc; video baglami bos; ticari yapilandirici urun adi
+3DNFTGenerator	cli	BAGLAMSIZ	-	gh search 0; qkoci/3D-NFT-Generator 404; npm 3dnftgenerator 404
+Agent 327 Animation Toolset	cli	BAGLAMSIZ	-	Agent 327 Blender Studio filmi; bagimsiz skill/arac yok; npm 404
+AI Copilot	cli	BAGLAMSIZ	-	genel ad; gh adaylari (DojoAgents, PaperPilot vb.) ilgisiz; video baglami yok
+All Agents Pack	cli	BAGLAMSIZ	-	gh/npm 0; islev tanimi yok
+Alloc	cli	BAGLAMSIZ	-	insan+agent Discord benzeri arac icin gh 0 sonuc; gh alloc adaylari bellek ayirici/GPU profilleme, ilgisiz; WebSearch izni verilmedi
+allstar	cli	BAGLAMSIZ	-	ossf/allstar GitHub guvenlik uygulamasi, video baglamiyla (Hermes kursu) bag yok
+Astros	cli	BAGLAMSIZ	-	npm astros ilgisiz Cince IDE; gh astro sablonlari; Astra video modeli ilgisiz
+atom-mascot	cli	BAGLAMSIZ	-	gh 4 aday 0 yildizli ilgisiz kisisel depo
+Basic 1.0	cli	BAGLAMSIZ	faceswap.io	ticari SaaS, resmi MCP/CLI/SDK bulunamadi
+Basic 2.0	cli	BAGLAMSIZ	-	kaynak, paket veya API bulunamadi
+ChatOutput	cli	BAGLAMSIZ	gh:langflow-ai/langflow (bilesen)	Langflow icindeki bilesen dosyasi, bagimsiz arac degil; video baglami yok
+claude-opus-4-6-search	cli	BAGLAMSIZ	mahemas.ai (HESAP-API)	resmi MCP/CLI/SDK paketi dogrulanamadi
+create-control	cli	BAGLAMSIZ	-	Unreal/Character Creator videosunda Create Control Rig menusu; bagimsiz arac degil
+Current Directive	cli	BAGLAMSIZ	-	genel dashboard basligi, arac degil
+mChat	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	adaylar murrayee/Mchat (RN egitim), marceand/MChat (Firebase sohbet) ilgisiz; videoda RAG/Obsidian sohbet araci, ad eslesmedi
+MetaMovieGen	cli	BAGLAMSIZ	gh search; facebookresearch/MovieGenBench	Meta Movie Gen modeli/agirliklari yayinlanmadi; yalniz degerlendirme verisi (MovieGenBench, lisans other) kurulabilir uygulama degil
+minions	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	HazyResearch/minions (MIT, 1390*) var ama kategori kararli baglam (Hermes ajan yonetimi) ile uyusmuyor, hangisi belirsiz
+MovePro	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi); video 7xYyfWeAHiA aciklamasi	ticari mocap urunu (Move AI olasi) icin acik repo/resmi SDK bulunamadi; adaylar ilgisiz kucuk repolar
+MYCLAUDESKILL	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	adaylar 0 yildizli kisisel repolar; video baglami bos
+MySkill	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	SpaceZephyr/myskill vb. ilgisiz; 3 videoda ad gecmiyor (aciklamalarda hit yok)
+Neurat	cli	BAGLAMSIZ	gh search; Neuratel-AI/neuratel-mcp	ad ekran metni bozuk (Neuratetwgrk); Neuratel MCP (MIT, 9*) farkli ad, eslesme kanitlanamadi
+noeticagent	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok, baglam yok
+Nurse's AI Floor	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok; video DfGFeFZku9o baglami yok
+OkcarosInstaller	cli	BAGLAMSIZ	gh search okcaros	yalniz OkCarOS ROM/API depolari (ilgisiz); installer bulunamadi
+OMP	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	ad cok kisa/genel (OMP), aday yok
+Open-source agent tools	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	genel ifade; adaylar awesome liste ve kucuk repolar, videoda hangisi belirsiz
+PAIDADSPY	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	ticari SaaS olasi; resmi MCP/CLI/SDK bulunamadi, baglam yok
+Puppenwerkzeug	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok; ad Almanca (kukla aleti), baglam yok
+RTX Renderer	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	adaylar ilgisiz kucuk RTX renderer depolari, baglam yok
+RunClaudeCode	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok, baglam yok
+Scraper	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	ad genel (Scraper); ScrapeGraphAI vb. hangisi belirsiz
+senior-creative-director-video-ads	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok; video DclpFAJiyuv baglami bos, isimden islev guvenilir cikarilamadi
+Sinyal bozucular	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok, baglam yok
+Smart Motion	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	adaylar smart-motion.nvim (Neovim) ve ilgisiz, baglam yok
+SoraTurbo	cli	BAGLAMSIZ	gh search repos + yt-dlp (reel idleri alinamadi)	aday yok; Sora ile iliskisi kanitlanamadi, baglam yok
+EdlithePDF	cli	BAGLAMSIZ	-	gh search repos 'EdlithePDF'/'edlithe pdf' 0; gh search code yalnız kendi repomuz; npm edlithe 404; pip edlithe yok; winget Edlithe 0; video DNA3Y4vNulo yt-dlp 'unavailable'; WebSearch izni verilmedi; ad ASR/OCR hatası olabilir, işlev çıkarılamadı
+Evidence dialogue	cli	BAGLAMSIZ	-	video DdbhJqIH8BU yt-dlp 'unavailable' (açıklama/transkript alınamadı); gh search repos tek sonuç yelmovie/world-connection-journey (eğitim oyunu, ilgisiz); BAGLAM yalnız tasarım skill listesi, işlev uydurulmadı
+Exploit Agent	cli	BAGLAMSIZ	-	video DeMrKekk7RU yt-dlp 'unavailable'; gh 'exploit agent' sonuçları post-exploitation C2 (Empire, SILENTTRINITY, merlin) = ilgisiz ve saldırı amaçlı, kurulmadı; ad genel, BAGLAM yalnız AI-araç dizin siteleri listesi; en yakın kurulu: C:/AI/araclar/ExaAiAgent (yetkili pentest ajanı), eşleşme kanıtlanamadı
+HookExtractor	cli	ESLESMEDI	-	haiku-derin-on: Ayrı repo yok; instagram-agent alt bileşeni, üst kalemde ele alınır
+MasterClaudeCode	cli	ESLESMEDI	-	haiku-derin-on: Başlık; Claude Code hooks özelliği, ayrı ürün değil
+Topaz	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak terim; bağlam yok
+XULTA MiniDetangler	cli	ESLESMEDI	-	haiku-derin-on: Videocunun kendi animasyon işi; kurulabilir ürün değil
+atari-mascot	plugin	ESLESMEDI	-	haiku-derin-on: YOK-KAPANDI; yazarın kendi aracı, kurulabilir kaynak yok
+cell fracture	plugin	ESLESMEDI	-	haiku-derin-on: Bağlam boş, ortak teknik terim; adaylar ilgisiz
+change-summary	plugin	ESLESMEDI	-	haiku-derin-on: YOK-KAPANDI; yazarın kendi aracı, kaynak yok
+F2	plugin	ESLESMEDI	-	haiku-derin-on: Tek kelime, bağlam yok; adaylar ilgisiz kütüphane
+Jetpack	plugin	ESLESMEDI	-	haiku-derin-on: Tek ortak kelime, bağlam yok; adaylar ilgisiz
+My Ad Finder	plugin	ESLESMEDI	-	haiku-derin-on: Genel tanımlayıcı ad, bağlam yok; adaylar ilgisiz
+$10K Website Skill	skill	ESLESMEDI	-	haiku-derin-on: Bağlam boş, genel slogan; adaylar kişisel repo
+/viral-recipe	skill	ESLESMEDI	-	haiku-derin-on: Bağlam boş, genel ifade; skill yok, adaylar ilgisiz
+automation-master	skill	ESLESMEDI	-	haiku-derin-on: Kaynak bulunamadı; adaylar ilgisiz; ad genel
+brand-customizer	skill	ESLESMEDI	-	haiku-derin-on: Videocunun kendi skill'i; yayımlanmış kaynak yok
+campaign-workflow	skill	ESLESMEDI	-	haiku-derin-on: Videocunun kendi skill'i; kaynak kapandı
+concept-graphics	skill	ESLESMEDI	-	haiku-derin-on: Videocunun kendi paketi; kaynak kapandı, adaylar ilgisiz
+Crash Test Lab	skill	ESLESMEDI	-	haiku-derin-on: Videocunun yayımlamadığı kendi skill'i; aramalar sonuçsuz
+CTA Strategist	skill	ESLESMEDI	-	haiku-derin-on: Lead-magnet dosyası, yorum karşılığı; açık kaynak bulunamadı
+Diagnoser	skill	ESLESMEDI	-	haiku-derin-on: Videocunun kendi skill'i; adaylar ilgisiz
+Eval for LinkedIn	skill	ESLESMEDI	-	haiku-derin-on: Videocunun LinkedIn paketi; bağımsız kaynak yok
+Explainer Editor	skill	ESLESMEDI	-	haiku-derin-on: Videocunun Hermes skill seti; resmi bileşen değil
+GitHub Trending Researcher	skill	ESLESMEDI	-	haiku-derin-on: Videoda örnek olarak yazılmış skill; kaynak yok
+HowTo	skill	ESLESMEDI	-	haiku-derin-on: Tek genel terim; eşleşen kaynak skill değil rehber
+Hue	skill	ESLESMEDI	-	haiku-derin-on: Tek genel ad; adaylar ilgisiz
+onboarding-projects	skill	ESLESMEDI	-	haiku-derin-on: Videocunun kendi skill'i; yayımlanmış kaynak yok
+prd-to-plan	skill	ESLESMEDI	-	haiku-derin-on: Kaldırılmış; to-spec ve to-tickets eşdeğeri kurulu
+UGC skill	skill	ESLESMEDI	-	haiku-derin-on: Kurulu eşdeğerler var; ad genel
+/normalize	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; CSS reset adayı komutla eşleşmiyor
+/obsidian-ingest	cli	ESLESMEDI	-	haiku-derin-on: Eşdeğeri kurulu: claude-obsidian:wiki-ingest
+/obsidian-save	cli	ESLESMEDI	-	haiku-derin-on: Eşdeğeri kurulu: claude-obsidian:save
+/output-style	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code komutu; kurulacak araç değil
+/permissions	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code komutu; BAGLAM boş
+/plugin manager	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik /plugin; vim/nvim ilgisiz
+/reload-plugins	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code komutu
+/standup-notes	cli	ESLESMEDI	-	haiku-derin-on: Eşdeğeri zaten kurulu: team-collaboration-standup-notes
+/tidewell	cli	ESLESMEDI	-	haiku-derin-on: macOS ticari uygulama; Windows'ta kurulmaz
+/usage komutu	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code komutu
+/wiki farm	cli	ESLESMEDI	-	haiku-derin-on: MediaWiki farm yapılandırması; ilgisiz, BAGLAM boş
+18 Pro Simulator	cli	ESLESMEDI	-	haiku-derin-on: Xcode/macOS simülatörü; kurulacak CLI değil
+visual-page-builder	skill	ESLESMEDI	-	haiku-derin-on: Aynı adlı skill yok; YOK-KAPANDI
+web-security	skill	ESLESMEDI	-	haiku-derin-on: web-security adlı skill yok; yalnız payload listesi
+zoom-out	skill	ESLESMEDI	-	haiku-derin-on: Repo ve kod aramaları boş; ad genel
+./scripts/install.sh	cli	ESLESMEDI	-	haiku-derin-on: Dosya yolu, araç değil
+.claude-plugin/plugin.json	cli	ESLESMEDI	-	haiku-derin-on: Dosya adı (manifest), araç değil
+.cursor-plugin	cli	ESLESMEDI	-	haiku-derin-on: Klasör adı, araç değil
+.worktreeinclude	cli	ESLESMEDI	-	haiku-derin-on: Claude Code yapılandırma dosyası; araç değil
+/clean-up	cli	ESLESMEDI	-	haiku-derin-on: Genel ad, repo yok, somut ipucu yok
+/rate-limit-options	cli	ESLESMEDI	-	haiku-derin-on: Claude Code yerleşik komut; aday ilgisiz
+3D arena	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; bağlam yok; adaylar ilgisiz
+Activity Monitor	cli	ESLESMEDI	-	haiku-derin-on: macOS yerleşik uygulama; Windows'ta ilgisiz, ad genel
+ad pilot	cli	ESLESMEDI	-	haiku-derin-on: kısa genel ad, bağlam boş, eşleşme yok
+AdBlock	cli	ESLESMEDI	-	haiku-derin-on: adaylar alakasız, tüketici tarayıcı eklentisi
+Add to Pinecone vector store	cli	ESLESMEDI	-	haiku-derin-on: n8n düğüm adı, Pinecone paketi kapsıyor
+Adobe Lumetri Color	cli	ESLESMEDI	-	haiku-derin-on: Premiere Pro özelliği, ayrı ürün değil
+AI Influencer Studio 2.0	cli	ESLESMEDI	-	haiku-derin-on: jenerik ad, aday yok, bağlam boş
+AI Marketing Hub	cli	ESLESMEDI	-	haiku-derin-on: jenerik ad, bağlam boş, aynı ürün değil
+AI or Not	cli	ESLESMEDI	-	haiku-derin-on: jenerik ad, ilgisiz repolar, bağlam boş
+Alexa	cli	ESLESMEDI	-	haiku-derin-on: amazon-alexa skill zaten var; BAĞLAM genel, tek kelime
+Allbaba Cloud	cli	ESLESMEDI	-	haiku-derin-on: Alibaba Cloud yazım hatası; HESAP'ta zaten kayıtlı
+Animation Player	cli	ESLESMEDI	-	haiku-derin-on: Godot genel terim; BAĞLAM boş
+Animator Controller	cli	ESLESMEDI	-	haiku-derin-on: Unity genel terim; BAĞLAM boş
+Announcement bar	cli	ESLESMEDI	-	haiku-derin-on: genel UI terimi; BAĞLAM boş
+apt	cli	ESLESMEDI	-	haiku-derin-on: Linux paket yöneticisi; Windows'ta ilgisiz
+apt-get	cli	ESLESMEDI	-	haiku-derin-on: Linux paket yöneticisi; Windows'ta ilgisiz
+ArchLinux User Repository	cli	ESLESMEDI	-	haiku-derin-on: Arch'a özgü depo; Windows'ta anlamsız
+Argon 4	cli	ESLESMEDI	-	haiku-derin-on: Argon40 Raspberry Pi kasası; donanım, araç değil
+ARK	cli	ESLESMEDI	-	haiku-derin-on: tek kelime, BAĞLAM boş, belirsiz
+Arnold	cli	ESLESMEDI	-	haiku-derin-on: ticari lisanslı render; tek kelime, BAĞLAM boş
+Astra 6	cli	ESLESMEDI	-	haiku-derin-on: WordPress teması; adaylar alakasız, bağlam boş
+atGPT masaüstü uygulaması.	cli	ESLESMEDI	-	haiku-derin-on: Yazım hatası; ChatGPT masaüstü, aday ve bağlam yok
+AUR	cli	ESLESMEDI	-	haiku-derin-on: Arch paket deposu; Windows'ta kurulabilir araç değil
+Auto Loop skill	cli	ESLESMEDI	-	haiku-derin-on: Genel ifade; aday yok, bağlam boş
+Bekçi	cli	ESLESMEDI	-	haiku-derin-on: Genel Türkçe sözcük; aday eşleşmesi zayıf
+Benjamin Graham	cli	ESLESMEDI	-	haiku-derin-on: Kişi adı; adaylar hisse repoları, araç değil
+BenQ	cli	ESLESMEDI	-	haiku-derin-on: Monitör markası; yazılım aracı bağlamı yok
+Blaze Plan	cli	ESLESMEDI	-	haiku-derin-on: Firebase fiyat planı; araç değil
+Blender Cycles	cli	ESLESMEDI	-	haiku-derin-on: Blender'ın alt özelliği; ayrı araç değil
+Blender Grease Pencil	cli	ESLESMEDI	-	haiku-derin-on: Blender özelliği; ilgili skill zaten var
+Block Editor	cli	ESLESMEDI	-	haiku-derin-on: WordPress özelliği; ayrı araç değil
+App Check	cli	ESLESMEDI	-	haiku-derin-on: Firebase servis özelliği; ayrı araç değil
+AppConfig	cli	ESLESMEDI	-	haiku-derin-on: AWS servis özelliği; ayrı kurulabilir araç değil
+Apple CarPlay	cli	ESLESMEDI	-	haiku-derin-on: Platform özelliği; kurulabilir ürün yok
+Apple Haritalar	cli	ESLESMEDI	-	haiku-derin-on: Ticari harita uygulaması; aday ve araç bağlamı yok
+Apple Mac mini	cli	ESLESMEDI	-	haiku-derin-on: Donanım ürünü; yazılım kategorisine uymuyor
+Apple MacBook	cli	ESLESMEDI	-	haiku-derin-on: Donanım ürünü; yazılım kategorisine uymuyor
+Apple Silicon Mac	cli	ESLESMEDI	-	haiku-derin-on: Donanım platformu; araç bağlamı yok
+Apple TV	cli	ESLESMEDI	-	haiku-derin-on: Tüketici donanımı/uygulaması; aday alakasız, bağlam yok
+apply_migration	cli	ESLESMEDI	-	haiku-derin-on: Supabase MCP iç araç adı; bağımsız paket değil
+Force LOD	cli	ESLESMEDI	-	haiku-derin-on: Oyun modu adı; ürün bağlanamadı, aday ilgisiz
+Fotoğraflar	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim; adaylar ilgisiz
+Free Fire	cli	ESLESMEDI	-	haiku-derin-on: oyun; ilgili araç adayı yok
+FreeBSD	cli	ESLESMEDI	-	haiku-derin-on: işletim sistemi; araç değil, kurulmayacak
+FreeSSL	cli	ESLESMEDI	-	haiku-derin-on: ticari hizmet; bağlam yok, adaylar ilgisiz
+Frontify	cli	ESLESMEDI	-	haiku-derin-on: ticari SaaS; bağlam yok, adaylar ilgisiz
+fustynai-claude-three-ways/build_shotlist.py	cli	ESLESMEDI	-	haiku-derin-on: hesap yok; dosya başka repoda, ilgisiz
+GA	cli	ESLESMEDI	-	haiku-derin-on: belirsiz kısaltma; ticari SaaS, kanıt yok
+Galactica	cli	ESLESMEDI	-	haiku-derin-on: tek kelime; bağlam yok, adaylar ilgisiz
+Galaxy AI	cli	ESLESMEDI	-	haiku-derin-on: Samsung özelliği; araç değil, adaylar ilgisiz
+CiaudpCode	cli	ESLESMEDI	-	haiku-derin-on: bozuk yazım; Claude Code zaten kurulu
+Cisco IOS	cli	ESLESMEDI	-	haiku-derin-on: cihaz OS; ilgili skill zaten kurulu
+Cisco IOS/IOS-XE	cli	ESLESMEDI	-	haiku-derin-on: cihaz OS; ilgili skill zaten kurulu
+Citrix	cli	ESLESMEDI	-	haiku-derin-on: ticari ürün; bağlam yok, adaylar ilgisiz
+Clash Royale	cli	ESLESMEDI	-	haiku-derin-on: mobil oyun; ilgili araç adayı yok
+Classic Editor	cli	ESLESMEDI	-	haiku-derin-on: WordPress eklentisi; Claude aracı değil
+Claude 3.5 Haiku	cli	ESLESMEDI	-	haiku-derin-on: model adı, araç değil; adaylar ilgisiz
+Claude 4	cli	ESLESMEDI	-	haiku-derin-on: model adı, araç değil; bağlam yok
+Claude in Microsoft Foundry	cli	ESLESMEDI	-	haiku-derin-on: bulut hizmeti; aday yalnız atölye malzemesi, araç değil
+Claude Opus 4.6 (Thinking)	cli	ESLESMEDI	-	haiku-derin-on: model adı, araç değil
+Claude Platform on AWS	cli	ESLESMEDI	-	haiku-derin-on: AWS hizmeti; aday araç değil
+Calculator	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik genel ad; BAGLAM boş
+Call of Duty Mobile	cli	ESLESMEDI	-	haiku-derin-on: ticari mobil oyun; araç değil
+camel	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim; BAGLAM boş
+Cannon	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim; BAGLAM boş
+Canvas 2D	cli	ESLESMEDI	-	haiku-derin-on: web API, araç değil
+Books	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik genel terim; bağlam yok
+BOOM Microphones	cli	ESLESMEDI	-	haiku-derin-on: genel donanım terimi; bağlam ve ilgili aday yok
+BOX Stüdyo Standı	cli	ESLESMEDI	-	haiku-derin-on: fiziksel ürün, yazılım aracı değil; bağlam yok
+Brave	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim; yalnız hesap adı
+building-landing-page	cli	ESLESMEDI	-	haiku-derin-on: genel ifade; bağlam yok, adaylar farklı ürün
+BuildModernWebsites	cli	ESLESMEDI	-	haiku-derin-on: eğitim kanalı adı, araç değil; bağlam yok
+BusinessNameGenerator	cli	ESLESMEDI	-	haiku-derin-on: genel web hizmeti adı; adaylar 0-1 yıldız, ilgisiz
+CDS 2.0	cli	ESLESMEDI	-	haiku-derin-on: sürüm adı; bağlam yok, adaylar ilgisiz
+Celi	cli	ESLESMEDI	-	haiku-derin-on: tek kısa ad; bağlam yok, adaylar ilgisiz, ad tesadüfi
+Cemin	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, adaylar ilgisiz; ad benzerliği
+Cemine	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, adaylar matematik projeleri, ilgisiz
+CEV	cli	ESLESMEDI	-	haiku-derin-on: kısa kısaltma, bağlam yok; adaylar ilgisiz
+Chad GPT	cli	ESLESMEDI	-	haiku-derin-on: ChatGPT yazım varyantı; bağlam yok, aday ilgisiz
+chatbt	cli	ESLESMEDI	-	haiku-derin-on: Ad tesadüfü; aday ilgisiz, bağlam boş, tek kelime
+ChatGPT 4.0	cli	ESLESMEDI	-	haiku-derin-on: Ürün eşleşmesi yok; bağlamda ipucu yok
+ChatGPT 5.6 Luna	cli	ESLESMEDI	-	haiku-derin-on: Ad tesadüfü; adaylar oyun/prompt projeleri, bağlam boş
+ChatGPT Plus	cli	ESLESMEDI	-	haiku-derin-on: Abonelik planı; ürün eşleşmesi yok
+ChatGPTPro	cli	ESLESMEDI	-	haiku-derin-on: Abonelik planı; proxy adayları ilgisiz
+Chrome 124	cli	ESLESMEDI	-	haiku-derin-on: Tarayıcı sürümü; ürün eşleşmesi yok, ipucu yok
+Chrome Geliştirici Araçları	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik genel özellik; bağlam boş, yeni kaynak getirmez
+Claude skill 2.0	cli	ESLESMEDI	-	haiku-derin-on: Genel kavram; adaylar test repoları, bağlam boş
+Claude Subscription	cli	ESLESMEDI	-	haiku-derin-on: Abonelik planı; adaylar alakasız, araç değil
+Claude Team	cli	ESLESMEDI	-	haiku-derin-on: Abonelik planı; kanıtsız, belirsiz kalem
+Claude uygulaması	cli	ESLESMEDI	-	haiku-derin-on: Resmi ürün; aday yok, yeni kaynak getirmez
+Claude wherever you work	cli	ESLESMEDI	-	haiku-derin-on: Pazarlama sloganı; bağlam boş, araç değil
+claude-haiku-4-5-20251001	cli	ESLESMEDI	-	haiku-derin-on: Model kimliği; kurulabilir araç değil, bağlam boş
+ClaudeOpun S.5	cli	ESLESMEDI	-	haiku-derin-on: Model adı; araç değil, bağlam boş
+cmd (Command Prompt)	cli	ESLESMEDI	-	haiku-derin-on: Yerlesik Windows programi; ayri urun degil
+Code Apps	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz genel ad, somut urun yok, baglam bos
+Cognition	cli	ESLESMEDI	-	haiku-derin-on: Tek ortak kelime; yalniz ad eslesmesi, adaylar ilgisiz
+collision penetration cleaning	cli	ESLESMEDI	-	haiku-derin-on: Genel teknik terim; baglam ve aday yok
+Command Prompt	cli	ESLESMEDI	-	haiku-derin-on: Yerlesik Windows programi; aday ilgisiz
+concise-writer	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş, genel tanımlayıcı terim
+contact authorization skill	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş, genel çok kelimeli terim
+Cream 5.0	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş, ortak terim ve belirsiz
+Create Dummy	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş, genel ifade, adaylar ilgisiz
+Decagon	cli	ESLESMEDI	-	haiku-derin-on: Ortak geometri terimi; BAGLAM boş
+DEPTH	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak terim; BAGLAM boş
+Dr. Plus	cli	ESLESMEDI	-	haiku-derin-on: Genel iki kelime; BAGLAM boş, ürün eşleşmesi yok
+DSLR	cli	ESLESMEDI	-	haiku-derin-on: Genel kamera türü terimi; BAGLAM boş
+Edit	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel isim; adaylar eşleşmiyor
+Edit Fields	cli	ESLESMEDI	-	haiku-derin-on: n8n düğümü adaylarla eşleşmiyor; BAGLAM boş
+Everything	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel terim; BAGLAM boş
+ewm	cli	ESLESMEDI	-	haiku-derin-on: Kısa ad, ipucu ve kanıt yok
+exe.xyz	cli	ESLESMEDI	-	haiku-derin-on: Adaylar alakasız, BAGLAM boş, genel alan adı biçimi
+ClawCo	cli	ESLESMEDI	-	haiku-derin-on: Ad birebir değil, BAGLAM boş
+Clod	cli	ESLESMEDI	-	haiku-derin-on: Claude yazım hatası, gürültü
+Clothcode	cli	ESLESMEDI	-	haiku-derin-on: Ad belirsiz, BAGLAM boş, Claude Code yanlış duyumu
+GAS	cli	ESLESMEDI	-	haiku-derin-on: kısa genel kısaltma; bağlam boş, adaylar alakasız
+Gen Space	cli	ESLESMEDI	-	haiku-derin-on: genel iki kelime; ipucu ve kanıt yok
+GGG	cli	ESLESMEDI	-	haiku-derin-on: Kısa, belirsiz ad; BAGLAM boş
+GH issue create	cli	ESLESMEDI	-	haiku-derin-on: Bilinen gh CLI komutu; BAGLAM boş
+gh) VS Code Con	cli	ESLESMEDI	-	haiku-derin-on: Parça metin; belirsiz, BAGLAM boş
+ght (Ağırlık)** sekmesi kul	cli	ESLESMEDI	-	haiku-derin-on: Parça metin; ürün adı değil
+gisine	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz kelime; aday alakasız
+gitap	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz ad; kanıt zayıf, BAGLAM boş
+GitHub Education Benefits Application	cli	ESLESMEDI	-	haiku-derin-on: Başvuru metni; ürün kaynağı değil
+Gluck	cli	ESLESMEDI	-	haiku-derin-on: Uydurma uygulama; tek kelime, ürün yok
+Gmall	cli	ESLESMEDI	-	haiku-derin-on: E-ticaret proje adı; araç değil
+God YouTube	cli	ESLESMEDI	-	haiku-derin-on: Genel terimler; kalem ürün değil
+Google Pro	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; adaylar ilgisiz, BAGLAM boş
+gp4	cli	ESLESMEDI	-	haiku-derin-on: Kısa belirsiz ad; adaylar ilgisiz
+GPD	cli	ESLESMEDI	-	haiku-derin-on: Kısa kısaltma; adaylar tesadüf, BAGLAM zayıf
+GPT-3.5 Turbo 16k	cli	ESLESMEDI	-	haiku-derin-on: Eski model sürümü; araç değil, BAGLAM boş
+GPT-5 Thinking	cli	ESLESMEDI	-	haiku-derin-on: Ürün değil, mod; adaylar ilgisiz
+grab tile	cli	ESLESMEDI	-	haiku-derin-on: Genel iki kelime; bağlam boş, ilişki zayıf
+graphify-out	cli	ESLESMEDI	-	haiku-derin-on: graphify'ın çıktı klasörü; ayrı araç değil
+Grilmi	cli	ESLESMEDI	-	haiku-derin-on: Yemek sipariş sitesi; araç değil, yalnız ad benzerliği
+H panel	cli	ESLESMEDI	-	haiku-derin-on: Genel "panel"; ürün eşleşmesi yok, bağlam boş
+HAR	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime; dosya biçimi, ürün yok
+Harik	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime; ürün yok, adaylar ilgisiz
+CSS	cli	ESLESMEDI	-	haiku-derin-on: Dil adı, araç değil; genel terim
+csv	cli	ESLESMEDI	-	haiku-derin-on: Dosya biçimi, araç değil; genel terim
+Cybercab	cli	ESLESMEDI	-	haiku-derin-on: Tesla araç ürünü; yazılım aracı değil, kategori ilgisiz
+HEVC	cli	ESLESMEDI	-	haiku-derin-on: Codec standardı, ürün değil; FFmpeg zaten kapsıyor
+hokage	cli	ESLESMEDI	-	haiku-derin-on: Ad tesadüfi; Naruto temalı alakasız projeler
+HOSTLY	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime; eşleşme yok, bağlam restoran uygulaması
+HTML	cli	ESLESMEDI	-	haiku-derin-on: Standart dil; kurulabilir araç değil
+http.server	cli	ESLESMEDI	-	haiku-derin-on: Python stdlib modülü; ayrı kaynak yok
+HubSpot Mi 2 Webcam	cli	ESLESMEDI	-	haiku-derin-on: Donanım webcam; yazılım aracı değil
+Hyper-V	cli	ESLESMEDI	-	haiku-derin-on: Windows yerleşik özellik; ayrı kaynak deposu yok
+IdentityPlatform	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; bağlam boş, sonuçlar Azure ilgisiz
+image-resize	cli	ESLESMEDI	-	haiku-derin-on: Genel işlev adı; sharp/imgproxy zaten aday
+imagefolder	cli	ESLESMEDI	-	haiku-derin-on: PyTorch sınıfı/formatı; kurulabilir araç değil
+Imprint Tool	cli	ESLESMEDI	-	haiku-derin-on: Genel terimler; bağlam boş, açık bağ yok
+Electric	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime; bağlam boş, tek ürün doğrulanamadı
+Entropic	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak terim; BAGLAM boş
+eraser	cli	ESLESMEDI	-	haiku-derin-on: Ortak kelime; BAGLAM boş; adaylar dağınık
+CMD	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Windows bileşeni; yeni araç değil
+Intel Core i7	cli	ESLESMEDI	-	haiku-derin-on: CPU donanımı, araç değil; BAGLAM boş
+Invoke-WebRequest	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik cmdlet; adaylar ilgisiz; BAGLAM boş
+iOS 26.5	cli	ESLESMEDI	-	haiku-derin-on: İşletim sistemi sürümü, araç değil; BAGLAM boş
+IRC	cli	ESLESMEDI	-	haiku-derin-on: Genel protokol adı; adaylar alakasız; BAGLAM boş
+Is-Calibration-1.5	cli	ESLESMEDI	-	haiku-derin-on: Adaylar ilgisiz; kalibrasyon aracı değil; BAGLAM boş
+IXX	cli	ESLESMEDI	-	haiku-derin-on: Ad benzerliği tesadüf; adaylar ilgisiz; BAGLAM boş
+Jiminy	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, ortak ifade, adaylar alakasız
+Jive	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, ortak tek kelime
+JoinForBet	cli	ESLESMEDI	-	haiku-derin-on: bağlam alakasız reklam gürültüsü, kanıt yok
+Juno	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, tek kelime, adaylar eşleşmiyor
+Kata	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, ortak kelime, adaylar alakasız
+Kompoz	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, ortak terim, adaylar ödev
+Kompozy	cli	ESLESMEDI	-	haiku-derin-on: bağlam yok, ortak terim, adaylar ödev
+Leah	cli	ESLESMEDI	-	haiku-derin-on: Yaygın isim; BAGLAM boş, adaylar alakasız
+Lightspeed	cli	ESLESMEDI	-	haiku-derin-on: Genel ortak terim; BAGLAM boş, adaylar alakasız
+Level Sequence	cli	ESLESMEDI	-	haiku-derin-on: Unreal özelliği, araç değil; BAGLAM boş, adaylar alakasız
+Genie	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak ad; BAGLAM boş, adaylar farklı ürünler
+Cyberpunk 2077	cli	ESLESMEDI	-	haiku-derin-on: Oyun, araç değil; BAGLAM boş, mod ürün değil
+LINE	cli	ESLESMEDI	-	haiku-derin-on: Bağlam yok, tek kelimelik genel ad; adaylar ilgisiz
+MacBook	cli	ESLESMEDI	-	haiku-derin-on: Donanım ürünü, kurulabilir araç değil; ilgili kanıt yok
+macOS 15+ (Sequoia)	cli	ESLESMEDI	-	haiku-derin-on: İşletim sistemi sürümü, araç değil; kategori yok
+memory_delete	cli	ESLESMEDI	-	haiku-derin-on: Fonksiyon adı, araç değil; ad tesadüfü
+Merchant API	cli	ESLESMEDI	-	haiku-derin-on: Genel terimler, bağlam yok; adaylar farklı ürün
+Meta API	cli	ESLESMEDI	-	haiku-derin-on: Genel terim, bağlam yok; aday bulunamadı
+MetaTrader5(MT5	cli	ESLESMEDI	-	haiku-derin-on: Önceki kanıt alakasız; BAGLAM boş
+MICROSOFT AZURE	cli	ESLESMEDI	-	haiku-derin-on: Genel bulut platformu; CLI kanıtı yok, BAGLAM boş
+Microsoft Outlook	cli	ESLESMEDI	-	haiku-derin-on: Ticari uygulama; önceki kanıt alakasız, BAGLAM boş
+Microsoft Visual Studio	cli	ESLESMEDI	-	haiku-derin-on: Ticari IDE; önceki kanıt alakasız, BAGLAM boş
+Microsoft Windows	cli	ESLESMEDI	-	haiku-derin-on: Genel işletim sistemi; önceki kanıt alakasız, BAGLAM boş
+Microsplat	cli	ESLESMEDI	-	haiku-derin-on: Önceki kanıt alakasız; BAGLAM boş
+MinGW	cli	ESLESMEDI	-	haiku-derin-on: Önceki adaylar alakasız; BAGLAM boş
+Mintify	cli	ESLESMEDI	-	haiku-derin-on: macOS temizleyici; önceki kanıt alakasız
+Monocle	cli	ESLESMEDI	-	haiku-derin-on: Adaylar alakasız, ad tesadüfi
+Motion Modifier	cli	ESLESMEDI	-	haiku-derin-on: Adaylar alakasız (Minecraft modu, Blender script)
+multicup	cli	ESLESMEDI	-	haiku-derin-on: Genel birleşik terim; bağlam yok, adaylar alakasız
+Fay	cli	ESLESMEDI	-	haiku-derin-on: Transkript hatası; gerçek hedef fal.ai, ayrı kalem
+Notes	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel terim; somut ipucu yok
+notionsites-web-builder	cli	ESLESMEDI	-	haiku-derin-on: Bağlam boş; aday yok, genel ad
+Notlar	cli	ESLESMEDI	-	haiku-derin-on: iOS yerleşik uygulama; adaylar kurs notları, araç değil
+nuzd	cli	ESLESMEDI	-	haiku-derin-on: Bağlam boş; adaylar alakasız, ad belirsiz
+Organization	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel terim; aday ilgisiz, ipucu yok
+PlayStation	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime genel platform adı, bağlam yok, araç değil
+Plugin (/plugin)	cli	ESLESMEDI	-	haiku-derin-on: Genel terim, bağlam yok, uygun aday bulunamadı
+Point Transform	cli	ESLESMEDI	-	haiku-derin-on: Genel matematik/grafik terimi, bağlam yok, adaylar alakasız
+Polygon	cli	ESLESMEDI	-	haiku-derin-on: Genel terim, bağlam belirsiz, ipucu yok, adaylar alakasız
+pPod	cli	ESLESMEDI	-	haiku-derin-on: Parodi ürün tanıtımı; gerçek araç değil
+proposal architect agent	cli	ESLESMEDI	-	haiku-derin-on: Genel rol adı, bağlam ve aday yok
+qa-test.js	cli	ESLESMEDI	-	haiku-derin-on: Kullanıcının kendi betiği; dış araç değil
+qa_clip.py	cli	ESLESMEDI	-	haiku-derin-on: Kullanıcının kendi betiği; dış araç değil
+YourSenior	cli	BAGLAMSIZ	gh search repos YourSenior; yoursenior.com	yalniz '10 best Github repos' listesinde ad geciyor; adaylar bos/ilgisiz (siva93450/YourSenior 0 yildiz bos, urspy Minecraft); yoursenior.com 114 bayt JS kabuk, islev dogrulanamadi
+PNPM workspaces	cli	ESLESMEDI	-	haiku-derin-on: Genel özellik adı; bağlam boş, adaylar kaynak değil
+Print Cover Calculator	cli	ESLESMEDI	-	haiku-derin-on: Genel işlev adı; bağlam boş, aday yok
+quest tool'unu ku	cli	ESLESMEDI	-	haiku-derin-on: Kırpık ad, bağlam boş; aranacak kimlik yok
+Radial	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; bağlam yalnız "işlevi belirsiz"
+Radiant	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; adaylar ilgisiz, bağlam boş
+Reach Target System	cli	ESLESMEDI	-	haiku-derin-on: ortak kelimeler, ipucu yok
+read_crm_history	cli	ESLESMEDI	-	haiku-derin-on: önceki kanıt: araç yok, kesin ilgisiz
+Render Layers	cli	ESLESMEDI	-	haiku-derin-on: Blender'da genel terim, bağlam boş
+Magma	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim, bağlam boş
+Rub App	cli	ESLESMEDI	-	haiku-derin-on: Genel ad (rub+app); BAGLAM boş, ilgili aday yok
+NCloth	cli	ESLESMEDI	-	haiku-derin-on: Maya'nın yerleşik özelliği; bağımsız araç değil
+Sonic 4.6	cli	ESLESMEDI	-	haiku-derin-on: Genel tek kelime; sürüm dışında somut ipucu yok
+SSSPIN	cli	ESLESMEDI	-	haiku-derin-on: Ad tesadüfi; bulunan bileşen kalemle ilgisiz
+strategy.py	cli	ESLESMEDI	-	haiku-derin-on: genel dosya adı; ilgili ürün kanıtı yok
+Table	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik genel terim; bağlam ipucu yok
+Theme	cli	ESLESMEDI	-	haiku-derin-on: genel terim; bağlam ve ipucu yok
+Think Mode	cli	ESLESMEDI	-	haiku-derin-on: genel ad; bağlam boş
+Tiled	cli	ESLESMEDI	-	haiku-derin-on: genel kelime; bağlam ipucu yok, adaylar ilgisiz
+title.py	cli	ESLESMEDI	-	haiku-derin-on: dosya adı; ipucu yok, adaylar ilgisiz
+oVideo	cli	ESLESMEDI	-	haiku-derin-on: belirli ürün yok, adaylar ilgisiz; BAGLAM boş
+oVideo V	cli	ESLESMEDI	-	haiku-derin-on: belirli ürün yok, adaylar 0-1 yıldız; BAGLAM boş
+P torch	cli	ESLESMEDI	-	haiku-derin-on: ad belirsiz ve genel; PyTorch zaten pip'te
+Pace Focus	cli	ESLESMEDI	-	haiku-derin-on: belirli ürün yok; iki genel kelime; adaylar ilgisiz
+Parallel	cli	ESLESMEDI	-	haiku-derin-on: tek genel kelime; BAGLAM boş; ürün doğrulanamadı
+patina	cli	ESLESMEDI	-	haiku-derin-on: tek genel kelime; BAGLAM boş; ürün belirsiz
+Tracki	cli	ESLESMEDI	-	haiku-derin-on: ad tesadüfi, konu ilgisiz; BAGLAM boş
+Translate Manipulator	cli	ESLESMEDI	-	haiku-derin-on: zayıf eşleşme, ürün değil; BAGLAM boş
+trend_watch	cli	ESLESMEDI	-	haiku-derin-on: adaylar alakasız; genel ad; BAGLAM boş
+Trevor AI	cli	ESLESMEDI	-	haiku-derin-on: ad tesadüfi, adaylar ilgisiz; ipucu zayıf
+Trivi	cli	ESLESMEDI	-	haiku-derin-on: gürültü/marka; alakasız; genel kısa ad
+Trust Emerald	cli	ESLESMEDI	-	haiku-derin-on: iki genel kelime; aday yok; BAGLAM boş
+TUNGSTEN	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; bağlam boş, ürün bulunamadı
+Turtle	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; bağlam boş, adaylar ilgisiz
+ui-programmer	cli	ESLESMEDI	-	haiku-derin-on: Genel rol terimi; bağlam boş, adaylar alakasız
+update_work	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; bağlam boş, adaylar alakasız
+Vain	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; bağlam boş, adaylar ilgisiz
+verify_case.py	cli	ESLESMEDI	-	haiku-derin-on: Genel script adı; bağlam boş, adaylar alakasız
+Vicon Nexus	cli	ESLESMEDI	-	haiku-derin-on: Adaylar ürün değil, araştırmalar; ticari yazılım
+video editing with adobe premiere pro for beginners	cli	ESLESMEDI	-	haiku-derin-on: Eğitim başlığı, araç değil; aday yok
+Video&Capture	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; eşleşen ürün yok
+VO3.1	cli	ESLESMEDI	-	haiku-derin-on: Yalnız ad benzerliği; açıklama yok
+Vocaloid	cli	ESLESMEDI	-	haiku-derin-on: Adaylar ürünün kendisi değil; ticari yazılım
+voice-verify	cli	ESLESMEDI	-	haiku-derin-on: Ortak terim; adaylar alakasız
+VRED	cli	ESLESMEDI	-	haiku-derin-on: Autodesk VRED bulunamadı; yalnız ad benzerliği
+VS Studio	cli	ESLESMEDI	-	haiku-derin-on: Visual Studio yazım hatası; ürün yok
+Wasabi	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime ortak terim; adaylar farklı ürün
+wc	cli	ESLESMEDI	-	haiku-derin-on: Ortak kısa ad; adaylar alakasız
+Webex	cli	ESLESMEDI	-	haiku-derin-on: Ad benzerliği; Cisco ürünü yok
+WebStorm	cli	ESLESMEDI	-	haiku-derin-on: Adaylar eğitim/paket; ticari IDE, ürün yok
+WeChat	cli	ESLESMEDI	-	haiku-derin-on: Adaylar veri araçları; uygulamanın kendisi değil
+Windows Dosya Gezgini	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Windows uygulaması; aday yok
+Windows Video Editörü	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Windows uygulaması; aday yok
+Wisk	cli	ESLESMEDI	-	haiku-derin-on: Ad benzerliği tesadüfi; adaylar farklı konular
+QBot	cli	ESLESMEDI	-	haiku-derin-on: Video kurgusal; gerçek repo farklı ürün
+QuickSend	cli	ESLESMEDI	-	haiku-derin-on: Video kurgusal uygulama; jackblatch/QuickSend farklı ürün
+XD	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik kısaltma; bağlam boş, ticari ürün
+YAML	cli	ESLESMEDI	-	haiku-derin-on: Biçim adı, araç değil; bağlam yalnız biçim tanımı
+ZeroGPT	cli	ESLESMEDI	-	haiku-derin-on: Ticari SaaS, kaynak değil; kurulmaz kararı var
+ZIP	cli	ESLESMEDI	-	haiku-derin-on: Format adı, araç değil; adaylar alakasız
+hookity	cli	ESLESMEDI	-	haiku-derin-on: Bağımsız araç bulunamadı; ASR hatası, hookify ile eşleşiyor
+Swift	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel terim; video/link bağlamı yok
+The Agency masaüstü uygulaması	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; bağlam boş, aday yok
+Titan mobil/masaüstü uygulaması	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel ad; bağlam boş, aday yok
+Cloud SQL MCP	mcp	ESLESMEDI	-	haiku-derin-on: Genel bulut hizmeti adı; bağlam boş
+Craft CLI ve MCP sunucusu	mcp	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel ad; bağlam boş
+screwdriver	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; adaylar ilgisiz, bağlam boş
+SEAWEED	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel ad; bağlam boş, belirsiz
+Seeker	cli	ESLESMEDI	-	haiku-derin-on: Tek kelime genel ad; adaylar ilgisiz, ipucu yok
+house-rules modu	plugin	ESLESMEDI	-	haiku-derin-on: Genel ortak terim; bağlam boş
+Momentum	plugin	ESLESMEDI	-	haiku-derin-on: Tek kelime ortak terim; aday ilgisiz, bağlam yok
+Court (12 Claude jüri skill)	skill	ESLESMEDI	-	haiku-derin-on: Genel ad, bağlam boş; court zaten kurulu
+HI EDITING SKILL	skill	ESLESMEDI	-	haiku-derin-on: Genel ad, bağlam boş; belirli kaynak yok
+Kim Barrett suite	skill	ESLESMEDI	-	haiku-derin-on: Gerçek kaynak bulunamadı, kanıt yok, bağlam boş
+Owen	skill	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ad; adaylar alakasız, eşleşme tesadüf
+Time Machine	skill	ESLESMEDI	-	haiku-derin-on: Genel ad; bağlam boş; adaylar ürünle eşleşmiyor
+Stash	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak terim; bağlam boş, aday eşleşmiyor
+Sticky Note	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; aday birebir değil, bağlam boş
+Stripe Atlas	cli	ESLESMEDI	-	haiku-derin-on: SaaS; CLI/MCP yok, adaylar alakasız
+Style Savvy	cli	ESLESMEDI	-	haiku-derin-on: Nintendo oyunu; araç değil, adaylar alakasız
+TrollStore	cli	ESLESMEDI	-	haiku-derin-on: iOS exploit tabanlı; Windows'ta kurulamaz
+Turbopack	cli	ESLESMEDI	-	haiku-derin-on: Next.js'e gömülü; bağımsız araç yok
+Turnitin	cli	ESLESMEDI	-	haiku-derin-on: Ticari SaaS; resmi CLI/MCP yok, adaylar farklı ürün
+TutorCruncher	cli	ESLESMEDI	-	haiku-derin-on: Ticari CRM SaaS; adaylar ilgisiz örnek repolar
+TVPaint	cli	ESLESMEDI	-	haiku-derin-on: Ticari uygulama; pytvpaint onsuz işlevsiz
+Undetectable AI Humanizer	cli	ESLESMEDI	-	haiku-derin-on: Ticari SaaS; adaylar düşük yıldızlı üçüncü taraf
+WebSearch	cli	ESLESMEDI	-	haiku-derin-on: Claude Code'da yerleşik; ayrı kurulum gerekmez
+WhatsApp Business	cli	ESLESMEDI	-	haiku-derin-on: Meta ticari platform; adaylar aynı ürün değil
+whoop	cli	ESLESMEDI	-	haiku-derin-on: Giyilebilir cihaz uygulaması; adaylar ilgisiz
+Wii U	cli	ESLESMEDI	-	haiku-derin-on: Donanım; yazılım aracı değil, adaylar farklı
+Windows CMD	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik cmd.exe; ek kurulum gerekmez
+Windows Explorer	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Windows bileşeni; kurulacak araç yok
+Windows File Explorer	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Windows bileşeni; kurulacak araç yok
+Windows Movie Maker	cli	ESLESMEDI	-	haiku-derin-on: Sonlandırılmış Microsoft uygulaması; adaylar klon
+Windows XP	cli	ESLESMEDI	-	haiku-derin-on: işletim sistemi, araç değil; adaylar kitap/klon
+WindowsDefenderFirewall	cli	ESLESMEDI	-	haiku-derin-on: yerleşik bileşen; adaylar ilgisiz, kurulabilir araç yok
+Wisp	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik genel ad; BAGLAM yok
+Wolfteam	cli	ESLESMEDI	-	haiku-derin-on: ticari oyun, araç değil; adaylar hile projeleri
+Word	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik genel ad; BAGLAM yok
+WordPress 6.4.3	cli	ESLESMEDI	-	haiku-derin-on: sürüm etiketi, ürün değil
+WordPress 6.8	cli	ESLESMEDI	-	haiku-derin-on: sürüm etiketi; ürün WordPress'te kapsanır
+GitHub Container Registry	cli	ESLESMEDI	-	haiku-derin-on: servis, docker/gh ile erişilir; adaylar ilgisiz
+GitHub Discussions	cli	ESLESMEDI	-	haiku-derin-on: GitHub özelliği; gh api ile zaten erişilir
+gitlab-ci.yml	cli	ESLESMEDI	-	haiku-derin-on: dosya biçimi, ürün değil; yazılabilir
+Gmail label	cli	ESLESMEDI	-	haiku-derin-on: genel terim; BAGLAM yok
+GNOME Keyring	cli	ESLESMEDI	-	haiku-derin-on: Linux servisi, Windows'ta yok
+Google AI Overview	cli	ESLESMEDI	-	haiku-derin-on: Google arama özelliği; kurulabilir araç yok
+Google Alert	cli	ESLESMEDI	-	haiku-derin-on: Google servisi; resmi CLI yok, BAGLAM gürültü
+Google Arama	cli	ESLESMEDI	-	haiku-derin-on: genel ad; adaylar ilgisiz Android projeleri
+Postgres	cli	ESLESMEDI	-	haiku-derin-on: Tek ortak terim; bağlam boş; adaylar ilgisiz
+animated-website	skill	ESLESMEDI	-	haiku-derin-on: Genel terim; aday kütüphane, skill değil; bağlam yok
+HTML Online Viewer	cli	ESLESMEDI	-	haiku-derin-on: Genel tanım, tek kavram; adaylar 0 yıldız
+Hypershade	cli	ESLESMEDI	-	haiku-derin-on: Maya özelliği, bağımsız araç değil; bağlam boş
+KD agents Usage	cli	ESLESMEDI	-	haiku-derin-on: KDE Plasma widget'ı; Windows'ta kurulmaz
+Kindle	cli	ESLESMEDI	-	haiku-derin-on: Tek marka kelime; bağlam yok; adaylar alakasız
+Kraft	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; yalnız ad; belirsiz
+KSampler	cli	ESLESMEDI	-	haiku-derin-on: ComfyUI yerleşik düğümü; ayrı araç değil
+Martini	cli	ESLESMEDI	-	haiku-derin-on: Tek genel kelime; amacı belirsiz; bağlam yok
+Master A Automation	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz genel ad; bağlam yok; aday ilgisiz
+maxfps	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz genel ad; aday repolar doğrulanamadı
+Maxwood	cli	ESLESMEDI	-	haiku-derin-on: Belirsiz genel ad; aday repolar kişisel, ilgisiz
+mcp__ide__getDiagnostics	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code iç aracı; ayrı ürün veya kurulum yok
+Meet	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel terim; ticari Google Meet SaaS
+Memory tool	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; BAGLAM boş; API özelliği, ayrı ürün değil
+pencil MCP	cli	ESLESMEDI	-	haiku-derin-on: Genel kelime; BAGLAM boş; MCP uygulamayla birlikte gelir
+PersonVue	cli	ESLESMEDI	-	haiku-derin-on: Yazılım aracı değil; sınav kayıt platformu, ilgisiz
+Photo Booth	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; yerleşik macOS uygulaması, BAGLAM boş
+phpartisan	cli	ESLESMEDI	-	haiku-derin-on: php artisan Laravel komutu; ayrı araç değil
+PinterestDownloader	cli	ESLESMEDI	-	haiku-derin-on: Çevrimiçi indirme sitesi; kurulabilir araç değil
+Plan CO Review	cli	ESLESMEDI	-	haiku-derin-on: Genel kelimeler; gstack komutu doğrulanamadı
+Planilhas	cli	ESLESMEDI	-	haiku-derin-on: Google Workspace CLI'nin Sheets servisi; ayrı ürün değil
+SG Cache	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar ilgisiz
+Shopify dashboard	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar taklit/ilgisiz
+Shopify payments	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar ilgisiz
+Shopify Scraper	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; genel terim, adaylar ilgisiz
+Shopify store	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; genel ad, ticari SaaS
+swix	cli	ESLESMEDI	-	haiku-derin-on: Kütüphane, araç değil; swi-tools ilgisiz
+TailNet	cli	ESLESMEDI	-	haiku-derin-on: Ağ kavramı, ürün adı değil; BAGLAM boş
+task output	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code aracı; adaylar ilgisiz
+task stop	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik Claude Code aracı; adaylar ilgisiz
+Teamwork	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; BAGLAM boş; adaylar ilgisiz
+UniFi	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar ilgisiz
+Twingate	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar ilgisiz
+universal rendering pipeline	cli	ESLESMEDI	-	haiku-derin-on: URP'nin açık adı; ayrı ürün değil, BAGLAM boş
+Unreal Editor	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; genel ürün sınıfı, CLI değil
+Unreal Engine 5.0.2	cli	ESLESMEDI	-	haiku-derin-on: sürüm etiketi; BAGLAM boş
+Unreal Engine 5.4	cli	ESLESMEDI	-	haiku-derin-on: sürüm etiketi; adaylar farklı ürünler, BAGLAM boş
+Unreal Engine Marketplace	cli	ESLESMEDI	-	haiku-derin-on: ticari mağaza; BAGLAM boş, adaylar ilgisiz
+VAE Decode	cli	ESLESMEDI	-	haiku-derin-on: ComfyUI düğüm adı, araç değil; BAGLAM boş
+vapor cloud	cli	ESLESMEDI	-	haiku-derin-on: barındırma hizmeti; araç kaynağı yok, BAGLAM boş
+WordPress6.6.2	cli	ESLESMEDI	-	haiku-derin-on: sürüm etiketi, araç değil
+WP Rocket	cli	ESLESMEDI	-	haiku-derin-on: ticari eklenti, CLI değil; BAGLAM boş
+WSL:UBUNTU-24.04	cli	ESLESMEDI	-	haiku-derin-on: kurulu platform; sürüm uyuşmuyor, araştırma gerekmez
+Xsens	cli	ESLESMEDI	-	haiku-derin-on: donanım markası, CLI değil; BAGLAM boş, ilgili aday yok
+RENDO	cli	ESLESMEDI	-	haiku-derin-on: iki aramada yok; ASR hatası, kanıt kapandı
+strategy tester	cli	ESLESMEDI	-	haiku-derin-on: genel terim; MT5 yerleşik özelliği, BAGLAM boş
+whatRuns	cli	ESLESMEDI	-	haiku-derin-on: ticari tarayıcı eklentisi; BAGLAM boş, adaylar ilgisiz
+Codex Spark	cli	ESLESMEDI	-	haiku-derin-on: Model adı; kurulabilir araç değil, tanıtım sayfası
+Denetim Masası	cli	ESLESMEDI	-	haiku-derin-on: Windows yerleşik ayar paneli; dış ürün yok
+device toolbar	cli	ESLESMEDI	-	haiku-derin-on: Tarayıcı yerleşik özelliği; adaylar ilgisiz, bağlam boş
+DHL	cli	ESLESMEDI	-	haiku-derin-on: Ticari kargo hizmeti; yerel CLI/MCP yok
+finance:financial-modeling	cli	ESLESMEDI	-	haiku-derin-on: Bu adda skill yok; ağaçta yalnız referans var
+Finder	cli	ESLESMEDI	-	haiku-derin-on: macOS yerleşik dosya yöneticisi; Windows'ta karşılığı yok
+Firebase Dynamic Links	cli	ESLESMEDI	-	haiku-derin-on: Google servisi kapatıldı; var olmayan hizmet
+fit.py	cli	ESLESMEDI	-	haiku-derin-on: Dosya adı, ürün değil; ilgili ürün bulunamadı
+Flare	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik belirsiz ad; bağlam boş
+Flathub	cli	ESLESMEDI	-	haiku-derin-on: Linux uygulama mağazası; Windows'ta yok
+Flatpak	cli	ESLESMEDI	-	haiku-derin-on: Linux paket sistemi; Windows'ta yok
+flxa	cli	ESLESMEDI	-	haiku-derin-on: belirsiz kısa ad; flxanimate farklı ürün, bağlam boş
+Google Excel	cli	ESLESMEDI	-	haiku-derin-on: SaaS ürün adı, adaylar ilgisiz, bağlam boş
+Google Images	cli	ESLESMEDI	-	haiku-derin-on: genel Google web servisi, resmi araç yok, bağlam boş
+Google Maps Timeline	cli	ESLESMEDI	-	haiku-derin-on: ticari hesap özelliği, kişisel veri, bağlam boş
+Google One	cli	ESLESMEDI	-	haiku-derin-on: abonelik gider kalemi, araç değil, bağlam boş
+Google Play Store	cli	ESLESMEDI	-	haiku-derin-on: ticari mağaza, politika konusu, bağlam boş
+Google Translate	cli	ESLESMEDI	-	haiku-derin-on: genel Google çeviri servisi, resmi CLI yok, bağlam boş
+Google Travel	cli	ESLESMEDI	-	haiku-derin-on: ticari web servisi, kanıt bağlamı boş
+IK Rig	cli	ESLESMEDI	-	haiku-derin-on: Unreal özelliği, tek-iş projeler, bağlam boş
+Image Detail Contrast	cli	ESLESMEDI	-	haiku-derin-on: ComfyUI düğümü, ürün eşleşmesi doğrulanamadı, bağlam boş
+Images 2.0	cli	ESLESMEDI	-	haiku-derin-on: SaaS özellik, prompt koleksiyonu, bağlam boş
+KVM	cli	ESLESMEDI	-	haiku-derin-on: Linux çekirdek özelliği, genel terim, bağlam boş
+Let Claude cook	cli	ESLESMEDI	-	haiku-derin-on: video başlığı deyimi, ürün adı değil, bağlam boş
+Lev8	cli	ESLESMEDI	-	haiku-derin-on: özgün ad ama ürün doğrulanamadı, bağlam boş
+GorillaPod	cli	ESLESMEDI	-	haiku-derin-on: Fiziksel tripod, yazılım değil
+OMN.CH	cli	ESLESMEDI	-	haiku-derin-on: Ticari AI-görünürlük şirketi; araç değil
+onboard-project	cli	ESLESMEDI	-	haiku-derin-on: Jenerik ad; bağlam yok, kanonik kaynak yok
+Opal C1	cli	ESLESMEDI	-	haiku-derin-on: Donanım webcam; yazılım aracı değil
+Ponder	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik ortak terim; kaynakta yalnızca etiket
+ComfyUI-Native	cli	ESLESMEDI	-	haiku-derin-on: ComfyUI yerleşik özelliği; ayrı ürün değil
+Cortex Suite	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; bağlam yok, adaylar ilgisiz
+Doola	cli	ESLESMEDI	-	haiku-derin-on: ticari SaaS; resmi CLI yok, adaylar ilgisiz
+durable object	cli	ESLESMEDI	-	haiku-derin-on: Cloudflare kavramı, araç değil; bağlam boş, adaylar ilgisiz
+Easing Functions	cli	ESLESMEDI	-	haiku-derin-on: easings.net referans sitesi, araç değil
+eight sleep	cli	ESLESMEDI	-	haiku-derin-on: ticari donanım; resmi araç yok, bağlam boş
+RPM	cli	ESLESMEDI	-	haiku-derin-on: Linux paket yöneticisi; Windows'ta yok, adaylar ilgisiz
+Tella.tv	cli	ESLESMEDI	-	haiku-derin-on: ticari SaaS; resmi CLI/MCP yok, tek 0 yıldızlı aday
+Terra	cli	ESLESMEDI	-	haiku-derin-on: tek kelime, alıntıda anlatılmıyor, ad birebir değil
+Text editor tool	cli	ESLESMEDI	-	haiku-derin-on: Claude API araç adı; paket değil, CC Edit var
+The Weather Channel	cli	ESLESMEDI	-	haiku-derin-on: ticari; resmi CLI/MCP yok, adaylar eski/ilgisiz
+SketchUp Cloud	cli	ESLESMEDI	-	haiku-derin-on: Ticari SaaS; resmi CLI/MCP yok, BAGLAM boş
+Skill(pr-review)	cli	ESLESMEDI	-	haiku-derin-on: Genel terim; BAGLAM boş
+Skyrim	cli	ESLESMEDI	-	haiku-derin-on: Oyun, araç değil; BAGLAM boş
+slash compact	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik CC komutu; aday boş, BAGLAM boş
+slash model	cli	ESLESMEDI	-	haiku-derin-on: Yerleşik CC komutu; adaylar ilgisiz
+SmartScreen	cli	ESLESMEDI	-	haiku-derin-on: Windows özelliği, kurulabilir araç değil
+GPT-3.5	cli	ESLESMEDI	-	haiku-derin-on: Model adı, araç değil
+GPT-4.5	cli	ESLESMEDI	-	haiku-derin-on: Model adı, araç değil
+gpt-5.1-search	cli	ESLESMEDI	-	haiku-derin-on: Model adı, araç değil
+GPT-5.2	cli	ESLESMEDI	-	haiku-derin-on: Model adı, araç değil
+grease pencil	cli	ESLESMEDI	-	haiku-derin-on: Blender özelliği; mevcut skill kapsıyor
+grok pot	cli	ESLESMEDI	-	haiku-derin-on: Genel ad; adaylar ilgisiz, BAGLAM boş
+Gutenberg	cli	ESLESMEDI	-	haiku-derin-on: WP eklentisi, bağımsız araç değil; BAGLAM boş
+H.264	cli	ESLESMEDI	-	haiku-derin-on: Codec standardı, araç değil
+Vcot	cli	ESLESMEDI	-	haiku-derin-on: Adaylar alakasız JUCE tuner; BAGLAM boş
+Vdeal	cli	ESLESMEDI	-	haiku-derin-on: Adaylar alakasız; BAGLAM boş
+Video to Anime	cli	ESLESMEDI	-	haiku-derin-on: kavram adı; BAGLAM boş; eşdeğer AnimeGANv2 ayrı kalem
+Visual Website Optimizer	cli	ESLESMEDI	-	haiku-derin-on: resmi MCP/CLI yok; adaylar alakasız
+Snipping Tool	cli	ESLESMEDI	-	haiku-derin-on: Windows yerleşik; adaylar aynı ürün değil
+Space Mail	cli	ESLESMEDI	-	haiku-derin-on: BAGLAM boş; adaylar 0-1 yıldız ilgisiz
+Spline 3D	cli	ESLESMEDI	-	haiku-derin-on: resmi MCP/CLI yok; spline skill zaten kurulu
+Instagram video download	cli	ESLESMEDI	-	haiku-derin-on: ad genel; yt-dlp zaten kurulu ve destekliyor
+IOS-XE	cli	ESLESMEDI	-	haiku-derin-on: işletim sistemi, araç değil; adaylar ilgisiz
+iPhone Mirroring	cli	ESLESMEDI	-	haiku-derin-on: macOS özelliği; Windows'ta çalışmaz
+iPhone mirroring app	cli	ESLESMEDI	-	haiku-derin-on: macOS-only; Windows'ta çalışmaz
+iPhone Simulator	cli	ESLESMEDI	-	haiku-derin-on: Xcode/macOS bileşeni; Windows'ta çalışmaz
+YandexNavi	cli	ESLESMEDI	-	haiku-derin-on: tüketici navigasyon uygulaması; adaylar alakasız
+Yemeksepeti	cli	ESLESMEDI	-	haiku-derin-on: tüketici hizmeti; resmi CLI/MCP yok
+YouTube Ads	cli	ESLESMEDI	-	haiku-derin-on: Google reklam hizmeti; adaylar alakasız; google-ads skill mevcut
+YouTube Live	cli	ESLESMEDI	-	haiku-derin-on: YouTube özelliği; adaylar alakasız
+youtube_machine.sh	cli	ESLESMEDI	-	haiku-derin-on: birebir ad yok; adaylar alakasız
+Zencoder	cli	ESLESMEDI	-	haiku-derin-on: ticari SaaS; repo yok, adaylar alakasız
+Ziva Dynamics	cli	ESLESMEDI	-	haiku-derin-on: ticari Maya/Unity yazılımı; kurulabilir aday yok
+ZModeler	cli	ESLESMEDI	-	haiku-derin-on: ticari modelleyici; adaylar alakasız eklentiler
+Chrome DevTools Integration	mcp	ESLESMEDI	-	haiku-derin-on: zaten kurulu chrome-devtools-mcp; ayrı kalem değil
+Competitor Content Skill	skill	ESLESMEDI	-	haiku-derin-on: genel ad, BAGLAM boş; tek kişisel 0 yıldızlı repo
+instagram-carousel	skill	ESLESMEDI	-	haiku-derin-on: birebir ad yok; eşdeğerleri zaten kurulu
+Open Editors	cli	ESLESMEDI	-	haiku-derin-on: genel ad, BAGLAM boş; VS Code paneli, araç değil
+openai-proxy	cli	ESLESMEDI	-	haiku-derin-on: genel kavram, BAGLAM boş; adaylar ayrı ürünler
+OpenCode Free	cli	ESLESMEDI	-	haiku-derin-on: OpenCode özelliği; ayrı araç değil
+OpenRider	cli	ESLESMEDI	-	haiku-derin-on: oyun portu repo; araç değil, hakem notu ilgisiz
+OpenSFX	cli	ESLESMEDI	-	haiku-derin-on: ilgisiz ses kütüphanesi; araç değil
+OpStack	cli	ESLESMEDI	-	haiku-derin-on: blokzincir protokolü; araç değil, adaylar eşleşmiyor
+OptiTrack	cli	ESLESMEDI	-	haiku-derin-on: ticari donanım/yazılım; kurulabilir aday yok
+OrbStack	cli	ESLESMEDI	-	haiku-derin-on: yalnız macOS; Windows'ta çalışmaz
+tin can	cli	ESLESMEDI	-	haiku-derin-on: xAPI spesifikasyonu, kurulabilir ürün değil; BAGLAM boş
+Toon Boom Harmony	cli	ESLESMEDI	-	haiku-derin-on: ticari yazılım; adaylar aynı ürün değil
+Trading Journal	cli	ESLESMEDI	-	haiku-derin-on: genel kavram, BAGLAM boş; adaylar ayrı ürünler
+voice memos app	cli	ESLESMEDI	-	haiku-derin-on: genel ifade, bağlam ve özgül ad yok
+Ward	cli	ESLESMEDI	-	haiku-derin-on: tek kelimelik ortak terim, bağlam boş
+Liquify	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel ad; bağlam yok, Photoshop özelliği
+Live artifacts	cli	ESLESMEDI	-	haiku-derin-on: Genel iki kelime; bağlam yok, Claude SaaS özelliği
+Loop Over Items	cli	ESLESMEDI	-	haiku-derin-on: n8n düğüm adı, bağımsız ürün değil; bağlam yok
+Bucket UI	cli	ESLESMEDI	-	haiku-derin-on: Video bağlamı yok; genel ad, eşleşme yalnız tahmin
+Scheme 4	cli	ESLESMEDI	-	haiku-derin-on: Genel dil adı; bağlam boş, birebir ürün eşleşmiyor
+Scrap	cli	ESLESMEDI	-	haiku-derin-on: Tek kelimelik genel ad; bağlam yok, adaylar ayrı ürün
+MOCAP STUDIO	cli	ESLESMEDI	-	haiku-derin-on: Ekran başlığı; anlatılan araç Quickmagic AI, ad tesadüfü
+Motion Layer	cli	ESLESMEDI	-	haiku-derin-on: iClone özelliği, bağımsız araç değil
+Motion Trails	cli	ESLESMEDI	-	haiku-derin-on: iClone özelliği, bağımsız araç değil
+MPX	cli	ESLESMEDI	-	haiku-derin-on: Transkript bozukluğu; gerçek araç npx skills
+3DJutsu	cli	BAGLAMSIZ	-	video OFvi-pvHmbo: Higgsfield arayuzunde yalniz OCR-bozuk ad ('GENJUTSU'/'3DJutsu'); gh search repos 3DJutsu bos; resmi kaynak yok
+4 Disciplines of Execution	cli	BAGLAMSIZ	-	kitap/metodoloji adi, yazilim urunu degil; BAGLAM bos; kurulacak arac yok
+5 Legends Judge Your Pick	cli	BAGLAMSIZ	-	video DfNnfYUisOz: alintida anlatilmiyor; gh search repos '5 legends judge' bos
+5FREEREPOS	cli	BAGLAMSIZ	-	video DfP53TPCL0Z: yalniz yorum-teklif metni ('five links' gonderilir), repo listesi yok; gh search repos 5FREEREPOS bos
+/moneybags-produce	cli	BAGLAMSIZ	-	Video DejoN2ZBZmT (Nate Herk herk-edit-kit tanitimi); komut islevi videodan/aciklamadan cikarilamadi (IG aciklamasi yalniz 'Comment EDIT'); gh search repos/code moneybags-produce bos; herk-edit-kit'te moneybag gecmiyor; uydurma skill yazilmadi
+8N	cli	BAGLAMSIZ	-	baglam bos; 'n8n' yazim hatasi olabilir ama dogrulanamadi (n8n-mcp zaten kurulu); gh search ilgisiz
+@BookZeroBot	cli	BAGLAMSIZ	-	Telegram botu, baglam bos; kamuya acik kaynak/API yok
+@motion_so	cli	BAGLAMSIZ	motion.so	motion.so 'general video agent' SaaS; gh/npm'de resmi MCP/CLI yok, video kimligi (DemjbkYjH0w) YouTube'da erisilemez, islev cikarilamadi
+AAlliAI	cli	BAGLAMSIZ	-	aalli.ai erisilemedi (curl 35); gh search yalniz ilgisiz repo; video kimligi yok
+Abox AI	cli	BAGLAMSIZ	-	tek aday cxh0416/abox-airport (firmware) ilgisiz; baglam yok
+Agent SDK	cli	BAGLAMSIZ	-	Video DdtP_L9FljV UI-tasarim skilleri, SDK gecmiyor; genel terim (Claude/OpenAI Agent SDK); gh/npm arandi (@anthropic-ai/claude-agent-sdk lisans README'de, baglamla ilgisiz) kurulmadi
+Ai2	cli	BAGLAMSIZ	-	oGI1YmC2L00 Skills videosunda alintida anlatilmiyor, derin json'da gecis yok; gh search repos --owner allenai 'Ai2 CLI' bos. Ad bir kurum (Allen Institute), tek arac degil
+CC Cleaner	cli	BAGLAMSIZ	winget:Piriform.CCleaner	videoda yalniz ornek ad; CLI/repo dogrulanamadi; istenirse CCleaner uygulamasi winget Piriform.CCleaner (ucretsiz surum) - karisik oldugundan kurulmadi
+Alpine	cli	BAGLAMSIZ		Video DdBlwBIFGvC Lightpanda tanitimi, metinde Alpine gecmiyor; Alpine Linux/Alpine.js jenerik, kurulacak arac degil; gh repo/winget aramalari anlamli tek urun vermedi
+Ampify API	cli	BAGLAMSIZ		Alintida yalniz adi geciyor; gh search, npm view ampify (rkazakov HTML-AMP donusturucu, ilgisiz), pip index sonuc yok; web aramasi izin verilmedi; resmi Ampify API bulunamadi
+CC Cleaner	cli	BAGLAMSIZ	-	gh search repos 'cc-cleaner claude' bos; videoda yalniz ornek ad; CCleaner ticari uygulama ile karisir; winget aramasi anlamli Claude araci vermedi
+AUTHORWAVE	cli	BAGLAMSIZ	-	BAGLAM bos; gh search repos AUTHORWAVE sonuc yok; winget yok
+AutoEdit	cli	BAGLAMSIZ	-	video DfBlCCBlN7O YouTube'da erisilemez (unavailable); gh search 'autoedit video' adaylari (huyvvh/autoedit-video-web) urun dogrulanamadi; winget yok
+Avafine	cli	BAGLAMSIZ	-	BAGLAM bos; gh search repos Avafine sonuc yok
+AvaterTV	cli	BAGLAMSIZ	-	BAGLAM bos; gh search 'avatar tv' alakasiz (Avatar dizisi/ramavatarmeena99); winget yok
+CCRIBE	cli	BAGLAMSIZ	-	DeKIi1Vos0s IG reel (blinkcut ping-pong VFX); karede yalniz 'CCRIBE' yazisi (filigran/kanal), yazilim degil; gh search / video aciklamasi sonuc yok
+CDS 2.5	cli	BAGLAMSIZ	-	39IlNR-P3-Q (Yazilimci Gozuyle, Awwwards scroll sitesi): aciklamada linkler design-dna/frontend-design/taste-skill/scroll-craft; 'CDS 2.5' bunlarda yok, STT hatasi (muhtemelen Claude model adi); yt-dlp/gh aramalari bos
+Blurb	cli	BAGLAMSIZ	-	kitap yayin SaaS (Blurb); gh search 'blurb mcp', npm/pip aramalari: resmi MCP/CLI/SDK yok; baglam bos
+BoardWise	cli	BAGLAMSIZ	ig-DYd19cHDBaH	Claude for Legal ucretsiz connector listesinde gecer; acik kaynak/MCP/CLI yok (gh search boardwise: EasyEDA, oyun uygulamasi - farkli urun); WebSearch izni verilmedi
+Apowerui	cli	BAGLAMSIZ	-	baglam bos, kayit.jsonl'de video yok; winget Apowersoft yalniz Background Eraser (msstore) - ad ile eslesme belirsiz
+AskFramer	cli	BAGLAMSIZ		gh search repos askframer bos; baglam alani bos; yt-dlp video yok; Framer AI ticari SaaS, resmi CLI/MCP bulunamadi
+Asona	cli	BAGLAMSIZ		gh search repos 'asona ai' bos; video 3XIGcM7VICc (6 AI skills) genel anlatim, Asona islevi cikarilamadi
+Augmer	cli	BAGLAMSIZ		gh search repos augmer: alakasiz (augmero 9 yildiz); npm augmer 404; video Dei2Xs-k6hk erisilemez
+Augustus	cli	BAGLAMSIZ		praetorian-inc/augustus (LLM guvenlik tarayici, 323 yildiz) var ama videodaki n8n/mobil-web API baglamli Augustus ile ayni oldugu dogrulanamadi; kurulmadi
+belegram web	cli	BAGLAMSIZ	-	Temlik2024/belegram bos (client/server boyut 0, aciklama yok, 0 yildiz); video Ddx_ku0Bxmk erisilemez (unavailable); aramalar: gh search repos belegram, yt-dlp. Telegram web istemcisi zaten telegram* skill'leri kapsiyor
+ByFable	cli	BAGLAMSIZ	-	video DfOJxegPQmA yt-dlp: unavailable; gh search repos/code ByFable, npm byfable (404): ilgili depo yok; fable* skill'leri Anthropic model rehberi, iliski kanitlanamadi
+CCRIBE	cli	BAGLAMSIZ	-	video DeKIi1Vos0s yt-dlp: unavailable; gh search repos/code CCRIBE, npm ccribe (404): sonuc yok; ad muhtemelen ASR hatasi
+AUTHORWAVE	cli	BAGLAMSIZ		gh search repos authorwave: sonuc yok; video-tarama derin/*.json icinde gecmiyor; baglam bos
+Avafine	cli	BAGLAMSIZ		gh search repos avafine: sonuc yok; EIoPt1ry6ng videosunda yalniz 'eski Avafine anildi, konu disi'; arac tanimi yok
+AvaterTV	cli	BAGLAMSIZ		gh search repos avatartv: sonuc yok; baglam bos; derin/*.json icinde gecmiyor
+Apple Metal	cli	BAGLAMSIZ		macOS/iOS grafik API'si (isletim sistemi bileseni); kurulabilir arac degil; gh adaylari (jax-mps, metal-sketch-dojo) urun degil; npm apple-metal 404
+Forecastcreator	cli	BAGLAMSIZ		gh search repos forecastcreator: sonuc yok; npm 404; docs/ icinde gecmiyor; BAGLAM bos
+Forkverifieragent	cli	BAGLAMSIZ		gh search repos 'fork verifier agent': sonuc yok; npm 404; docs/ icinde gecmiyor; BAGLAM bos
+Formotion	cli	BAGLAMSIZ		clayallsopp/formotion = iOS RubyMotion form kutuphanesi (Windows'ta calismaz, arac degil); kategori kayitlari celisik (animasyon prompt), baglam yok
+Forter	cli	BAGLAMSIZ		ticari dolandiricilik SaaS; resmi MCP/CLI yok (gh forter org: yalniz Magento/Salesforce eklentileri, npm @forter/* UI bilesenleri); merchant hesabi gerekir, kurulmadi
+Azur VMGC	cli	BAGLAMSIZ		gh search repos VMGC: ilgisiz (ObliVMGC, vmgc Rust GC); npm 404; video 64B3Qr0VmX4 (3 saatlik sohbet yayini) notlarinda gecmiyor; BAGLAM bos
+B Fiam Studio	cli	BAGLAMSIZ		gh 'Fiam Studio' sonuc yok; npm 404; video 1nGx7WR8YLE yalniz TopView AI/Astra anlatiyor, Fiam gecmiyor; muhtemel yanlis OCR, baglam yok
+BadSEO	cli	BAGLAMSIZ		gh adaylari okul odevi; DdeLN4ujZGN gonderisinde BadSEO gecmiyor (OpenSEO ayri kalem, zaten kurulu: every-app/open-seo); npm 404
+Blog Auto	cli	BAGLAMSIZ		video listesinde yalniz ad, ekran/link yok; gh: ddean2009/blog-auto-publishing-tools (Cince CSDN/zhihu yayinci, ayni urun kaniti yok), npm blog-auto 404; baglam yok
+Claude 5	cli	BAGLAMSIZ		Model adi (Anthropic), arac degil; gh aramasi yalniz video listesi/ilgisiz repolar; npm claude-5 404; BAGLAM'da link yok
+AppFly	cli	BAGLAMSIZ		video T7xJ1gaZP7I aciklamasi/yapilis dosyasinda yalniz adi geciyor (Instant+Apollo ile birlikte); gh search repos, npm 404; resmi site/repo bulunamadi
+AppImage	cli	BAGLAMSIZ		Linux paket bicimi (arac degil), Windows'ta calismaz; videolarda yalniz StemKit/xtool dagitim formati olarak geciyor; kurulacak ayri bir kaynak yok
+Cana	cli	BAGLAMSIZ	-	video De9fglWpd1K erisilemez (IG/YT unavailable); gh/npm adaylari (alibaba/canal, npm cana=rx-pubsub) ilgisiz; hakem: Canva benzeri arac, yazim bozuk
+CANEDIT	cli	BAGLAMSIZ	-	video cLOhuWxqQvI: kanal marka yazisi, arac degil; gh CanEditGrid/npm canedit ilgisiz
+CARROUSELSX	cli	BAGLAMSIZ	-	video Dd1j5HMCKIa: "cok yakin" teaser, GOAT suite arac listesi, islev anlatilmiyor; gh 0, npm 404; benzer is icin carousel-builder, ig-carousel, carousel-writer zaten kurulu
+Bookatime	cli	BAGLAMSIZ	gh search repos bookatime; DeWPBbShCBu transkripti	Video 'replica skill' ile uygulama klonlama anlatiyor; Bookatime yalniz klonlanan demo uygulamanin rezervasyon ekrani, kamuya acik urun/repo yok (ehsaan90/bookatime 0 yildiz ilgisiz)
+Borsatek	cli	BAGLAMSIZ	gh search repos borsatek, npm view borsatek; DQ4sA5rjI8b transkripti	Video iOS yaprak duvar kagidi efekti; Borsatek yalniz ekranda gecen etiket, repo/npm/winget yok
+Breathly	cli	BAGLAMSIZ	-	video DRAKDV8DG1D erisilemiyor; alinti fotograf canlandirma uygulamalari listesinde yalniz ad; gh aday mmazzarolo/breathly-app nefes egzersizi uygulamasi, alakasi dogrulanamadi (gh/npm aramalari yapildi)
+Celeris 1 Mignus	cli	BAGLAMSIZ		BAGLAM bos; gh search repos + npm view bos; ad Gemini/Cemin benzeri ASR bozulmasi gibi, kaynak yok; video id yok
+Cemin Pro	cli	BAGLAMSIZ		BAGLAM bos; gh search repos + npm view bos; ad Gemini/Cemin benzeri ASR bozulmasi gibi, kaynak yok; video id yok
+Ceminay	cli	BAGLAMSIZ		BAGLAM bos; gh search repos + npm view bos; ad Gemini/Cemin benzeri ASR bozulmasi gibi, kaynak yok; video id yok
+Cemini 2,5 Pro Preview	cli	BAGLAMSIZ		BAGLAM bos; gh search repos + npm view bos; ad Gemini/Cemin benzeri ASR bozulmasi gibi, kaynak yok; video id yok
+Ceren 5.3 flash	cli	BAGLAMSIZ		BAGLAM bos; gh search repos + npm view bos; ad Gemini/Cemin benzeri ASR bozulmasi gibi, kaynak yok; video id yok
+CodeFast	cli	BAGLAMSIZ	-	Kodlama ogrenme platformu (ticari web kursu), CLI/MCP/masaustu uygulamasi yok: gh search repos codefast (React UI kutuphanesi/ilgisiz SaaS sablonlari), npm 404, winget 'No package found'
+Codex 5.6 Sol 5.6 Astra	cli	BAGLAMSIZ	-	Model/surum adi kombinasyonu, baglam yok, npm 404, gh sonucu yok; kurulabilir ayri arac degil. Codex CLI zaten kurulu (0.164.0)
+Clod of Tanks	cli	BAGLAMSIZ		video Dcw20sWpLgs yt-dlp ile erisilemez; gh search/npm bos; oyun demosu, kamuya acik kaynak yok
+Cloud Motion	cli	BAGLAMSIZ		video DeyQg57pIvw erisilemez; gh sonuclari bulut hareketi optik akisi (alakasiz); npm cloud-motion yok; kurulu motion-* skill'leri genel animasyonu kapsiyor
+Cloud Video	cli	BAGLAMSIZ	-	genel ad; videolar (DX2ubACJYRN) yt-dlp 'unavailable'; gh search repos 'cloud video', npm cloud-video 404; olasi Google Video Intelligence/Transcoder ise gcloud CLI kapsar
+Charlie OS	cli	BAGLAMSIZ	gh search repos charlie os; npm charlie-os E404; yt-dlp DaLGdlHuOKh	Video unavailable, aciklama alinamadi; gh adaylari Lego/Linux alakasiz; kategori yalniz ajan-arac
+chat GPD image 2.5	cli	BAGLAMSIZ	gh search repos, npm chat-gpd-image-2-5 E404; video id yok	Ad bozuk (GPD), baglam/video yok; gh bos; gorsel uretim icin gpt-image-2-style-library, scenario-gpt-image, imagen skill leri zaten kurulu
+Compozeo	cli	BAGLAMSIZ	-	gh/npm/winget bos; yalniz bir kurs videosunda (Xu2SIKz8B58) adi geciyor, urun tanimi yok; gh search repos compozeo bos
+Creatd	cli	BAGLAMSIZ	-	Video DOYy0i3DAFS erisilemiyor (yt-dlp: unavailable); alintida yalniz 'Creatd' basligli sohbet arayuzu geciyor, islev yok. gh search repos creatd (ilgisiz), npm creatd E404
+CTOFMXER	cli	BAGLAMSIZ	-	Video qZTQB9MDArM; alintida kalem anlatilmiyor; gh search repos ve npm ctofmxer bos; baska kaynak yok
+Confine UA	cli	BAGLAMSIZ	-	Video DTabXgXDfA4 yayindan kalkmis (yt-dlp unavailable); gh/npm bos; alintida yalniz ad (OBI AI kurulum programi) - amac belirsiz
+Copilot Discover (Preview)	cli	BAGLAMSIZ	-	Video OvNkC8m7B54; gh/npm bos; yalniz ekran etiketi (Microsoft Copilot arayuz ozelligi), kurulabilir kaynak yok
+cordGenerator Creote a	cli	BAGLAMSIZ	-	Video eS-lEvneqBo'da kalem anlatilmiyor, ad bozuk/kesik; gh/npm bos
+CustomizeClaude	cli	BAGLAMSIZ	-	Videoda yalniz kanal etiketi ('CustomizeClaude | Code with mods'); gh search repos 'claude customize' ve npm 404: ilgili ozgun arac yok
+CustomLight_LT_Advisor	cli	BAGLAMSIZ	-	Maya proje dosyasi adi; gh/npm 404, islev videoda dogrulanmiyor
+CUI Pro Max	cli	BAGLAMSIZ	-	gh 0 sonuc, npm cui-pro-max 404; kategori baglami bozuk ad (UI skills reposu), video yok
+Darwin	cli	BAGLAMSIZ	-	Video DfD4q2sDyNN: ad ipucusuz; npm darwin 0.0.5 bos paket, gh Darwin/macOS emulasyonu alakasiz
+Gatekeeper	cli	BAGLAMSIZ	-	macOS isletim sistemi ozelligi (uygulama imza/acma korumasi), kurulacak arac degil; npm gatekeeper=veri dogrulama kutuphanesi, OPA Gatekeeper=Kubernetes (ilgisiz, zaten 2 skill kurulu); ana-liste hakemi 0.3 guven; video DbEIoM4Fd08 yt-dlp 'unavailable'; Windows'ta karsiligi yok
+gb40	cli	BAGLAMSIZ	-	Ad anlamsiz (muhtemelen ASR'de GPT/model adi bozulmasi); npm/gh aramasi bos ya da alakasiz (npm gbt 0.0.7 ilgisiz); BAGLAM sutunu bos; kurulabilir kamuya acik kaynak yok
+gbd4	cli	BAGLAMSIZ	-	Ad anlamsiz (muhtemelen ASR'de GPT/model adi bozulmasi); npm/gh aramasi bos ya da alakasiz (npm gbt 0.0.7 ilgisiz); BAGLAM sutunu bos; kurulabilir kamuya acik kaynak yok
+GBD40	cli	BAGLAMSIZ	-	Ad anlamsiz (muhtemelen ASR'de GPT/model adi bozulmasi); npm/gh aramasi bos ya da alakasiz (npm gbt 0.0.7 ilgisiz); BAGLAM sutunu bos; kurulabilir kamuya acik kaynak yok
+GBT	cli	BAGLAMSIZ	-	Ad anlamsiz (muhtemelen ASR'de GPT/model adi bozulmasi); npm/gh aramasi bos ya da alakasiz (npm gbt 0.0.7 ilgisiz); BAGLAM sutunu bos; kurulabilir kamuya acik kaynak yok
+GBT 5.4 medium reasoning	cli	BAGLAMSIZ	-	Muhtemelen OpenAI 'GPT-5.4' model varyanti (ASR: GPT->GBT); model adi, kurulacak arac/skill degil; npm/gh aramasi bos; API anahtari gerektiren model secimi
+GBT 5.4 mini	cli	BAGLAMSIZ	-	Muhtemelen OpenAI 'GPT-5.4' model varyanti (ASR: GPT->GBT); model adi, kurulacak arac/skill degil; npm/gh aramasi bos; API anahtari gerektiren model secimi
+Elegant Themes	cli	BAGLAMSIZ	-	BAGLAM bos; Divi/Elegant Themes ticari WordPress temasi, resmi MCP/CLI yok; gh+npm aramasi bos, winget masaustu degil
+Engelrock Tunnel	cli	BAGLAMSIZ	-	BAGLAM yok, gh/npm bos; ngrok varsayimi kanitsiz (winget Ngrok.Ngrok mevcut); islev cloudflared + omni-tunnels skill ile kurulu
+Director World/3GS	cli	BAGLAMSIZ	-	video DcXvWV0z077 yt-dlp: unavailable; gh search director world 3gs / gaussian splatting virtual set bos; npm 404; ekran metni yalniz ozellik cumleleri, kamuya acik kaynak/urun adi yok
+DPIN	cli	BAGLAMSIZ	-	64B3Qr0VmX4 yayin sohbeti: DPIN yalniz Gnome/Hyprland/XFCE ile masaustu secenegi (muhtemelen Deepin, Linux dagitimi); gh dpinger/dpin-uptime alakasiz, npm 404; Windows'ta kurulacak arac degil
+DellProPrecision	cli	BAGLAMSIZ	-	rdn59XRREM8: yalniz hashtag (#DellProPrecision, Dell sponsorlu Ornith 1.0 LLM videosu); urun/arac degil, donanim markasi; gh 0, npm 404
+Desigr	cli	BAGLAMSIZ	-	DdEDQBby0pg: Omarchy videosunda kare 24 OCR gurultusu (Hyper|Soekir|FreeL|Desigr); gh bos/alakasiz 0 yildiz repolar, npm 404; Omarchy Linux dagitimi, Windows araci degil
+DEB	cli	BAGLAMSIZ	yok	DEB = Linux paket formati; DE1IdFfjpAL (Hibi, schmayterling/hibi) indirme listesinde gecer. Kurulabilir arac degil. Aramalar: gh/npm/winget deb. Hibi masaustu editoru (lisans other, win-x64.exe 149 MB) isteniyorsa UYGULAMA-ONAY adayi
+DellProMax	cli	BAGLAMSIZ	yok	gh/npm/winget: yalniz alakasiz tez deposu; BAGLAM bos; ticari Dell urun adi, arac degil
+Excalibro	cli	BAGLAMSIZ		video 8NSyI-npJCU (RoboNuggets Agentic OS): yalniz ad geciyor, Claude'a yaptirilan platform; npm 404, yt-dlp aciklamasi ve YapIlis'ta islev yok; gh rate limit (reset sonrasi tekrar denenebilir)
+Fable 5.1 Medium	cli	BAGLAMSIZ		LLM model/efor seviyesi adi (videolar Deb6a1su1Pz, Debhj5guuoI yt-dlp: unavailable); kurulacak arac degil, claude --model ile secilir; npm 404
+Fluid-1 Mini	cli	BAGLAMSIZ		gh search repos 'fluid-1' ve 'fluid audio tts mini pico' alakasiz; npm fluid-1-mini 404; video DeumBWoFWks transkripti yerelde yok, alintida anlatilmiyor; Fluid-1 Pico ile birlikte
+fnaimpi	cli	BAGLAMSIZ		video eD2WncwdnKg (Higgsfield animasyon) icinde bozuk OCR 'fnaimpi | Done.'; npm 404, gh sonuc yok; gercek ad cozulemedi
+FACEHD	cli	BAGLAMSIZ	-	BAGLAM bos; gh Toyin-Stark/FaceHD (2018, aciklamasiz, 0 yildiz, ilgisiz), npm facehd 404; baska video kaydi yok
+Falaya	cli	BAGLAMSIZ	-	BAGLAM bos; npm falaya 404, kayit.jsonl/envanterde gecmiyor, winget bos; gh arama rate-limit sonrasi tekrarlanmadi
+GPT-4.1-nano	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+GPT-5.6-Soll	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+GPT-5.6SolMedium	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+GPT-6.1	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+GPT-7	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+Grock 4.6	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+Grock 4.7	cli	BAGLAMSIZ	-	Model adi, kurulabilir arac degil; BAGLAM yalniz kategori, videolar yt-dlp ile 'unavailable'; GH/npm adaylari ilgisiz (ON_ARAMA)
+Gentoo	cli	BAGLAMSIZ		Linux dagitimi (liste icinde yalniz ad geciyor); winget paketi yok, wsl --list --online'da Gentoo yok; gentoo/gentoo ebuild deposu arac degil
+GoPro 10	cli	BAGLAMSIZ	-	donanim (aksiyon kamerasi); video 7xYyfWeAHiA mocap/UE5 anlatiyor, GoPro gecmiyor; gh/npm 0 uygun
+GPD 4	cli	BAGLAMSIZ	-	video D7BzTxVVMuw'da GPT-4 (OpenAI model) anlami; haiku-on adayi GPD4Rotate (Hyprland/GPD Pocket 4 donanim) alakasiz; kurulacak yazilim yok
+GPD 40	cli	BAGLAMSIZ	-	D7BzTxVVMuw'da GPT-4o model adi (yazim hatasi); gh bos, npm 404; model, kurulacak arac degil
+Gpt 2.0 Image	cli	BAGLAMSIZ	-	DcvZMSqtFRQ'da gorsel model etiketi, video erisilemez; gh bos, npm 404; yalniz API modeli
+GPT 2.5 Flare	cli	BAGLAMSIZ	-	DO45w8HX6nA'da Loomshot icinde gorsel model; gh bos, npm 404; kurulabilir kaynak yok
+GPT 2.5 Sunburst 2K	cli	BAGLAMSIZ	-	DO45w8HX6nA'da Loomshot gorsel modeli, yalniz ad; gh bos, npm 404
+GPT 5.6 souls	cli	BAGLAMSIZ	-	HDJL5_grCbg'de CyberGym kiyasinda model adi; gh bos, npm 404; kurulacak arac degil
+Gitnimble	cli	BAGLAMSIZ	-	Dd3t72TH8uh/Ddqj0svm6yq videolari kullanilamaz (unavailable); alinti sadece sponsor listesi (Paradigm/Framer ile). gh(rate limit)/npm/winget bos; kaynak bulunamadi
+GLI net comet	cli	BAGLAMSIZ	gl-inet.com GL-Comet	Donanim KVM (tarayici uzerinden makine kontrolu); kurulacak yazilim yok. winget bos. Ek: cihaz alinirsa yerel web arayuzu kullanilir
+Godot Turkish	cli	BAGLAMSIZ	-	ryX4RSMJf9Q: sadece itch.io icin dil/filtre etiketi olarak geciyor; arac degil. Godot icin cli-anything-godot zaten kurulu
+GooeAiStudio	cli	BAGLAMSIZ	gooey.ai	Gooey.AI ticari SaaS; npm/pip'te resmi SDK/MCP yok (gooeyai, gooey-ai, gooey-sdk 404); GooeyAI org repolari alakasiz (djpb, flutter-pilot...). Yalniz REST API var
+Google's new Omni flash model	cli	BAGLAMSIZ	-	Gemini Omni Flash hizli video uretim modeli, arac degil; kurulu gemini-api-dev/ask-gemini skilleri Gemini API icin mevcut. API model kimligi dogrulanamadi, eslestirme yapilmadi
+Gemni3Fissh	cli	BAGLAMSIZ	-	Video Ddrki7GugWV 5 Claude Code eklentisi anlatiyor, bu ad gecmiyor; bozuk yazim; gh search bos, npm 404
+iPhone 14 Pro Max	cli	BAGLAMSIZ	-	Telefon modeli, arac degil; videolarda cihaz adi (39IlNR-P3-Q). gh/npm aramasi bos (npm iphone-14-pro-max E404); kurulacak kamuya acik kaynak yok
+iPhone 8	cli	BAGLAMSIZ	-	Telefon modeli, arac degil (7v4kvH2CTkk); gh/npm bos (E404)
+irm	cli	BAGLAMSIZ	-	PowerShell Invoke-RestMethod takma adi (Claude Code kurulum komutu 'irm ... | iex', DYSM2zSsbmk); ayri arac degil, Claude Code zaten kurulu; npm 'irm' ilgisiz (Install Required Dependencies)
+Is.graphics	cli	BAGLAMSIZ	-	Ekran metninden bozuk ad (DeWrEkJjMkv); gh/npm is-graphics bos, urun bulunamadi
+ithub.c	cli	BAGLAMSIZ	-	'github.com' kesik OCR parcasi; gh/npm bos
+iZephyr.hg	cli	BAGLAMSIZ	-	7XhX8P0ebEU videosu (13 ajan dongusu) ile baglantisi kanitlanamadi; gh: yalniz Sen1233/iZephyr-Example (bos ornek); npm izephyr-hg E404
+Clubhouse	cli	BAGLAMSIZ		Mobil sosyal ses uygulamasi, masaustu/winget paketi yok (winget'te yalniz alakasiz Scorecapture Clubhouse Board); npm clubhouse = Clubhouse.io(Shortcut) API istemcisi, ayni urun degil; denenen: gh, npm, winget
+Instagum	cli	BAGLAMSIZ		Ad bozuk ekran metni; video 3XIGcM7VICc (Nate Herk 6 AI Skills) aciklamasinda urun yok; gh/npm sonucu yok
+Cloudoffice	cli	BAGLAMSIZ		Video DaFXZ1mAsAZ yt-dlp: unavailable; ad belirsiz, npm/gh sonucu yok; Nextcloud+OnlyOffice adayi ayni urun degil
+iOS 26	cli	BAGLAMSIZ		Isletim sistemi surumu/ozellik (duvar kagidi), kurulabilir arac degil
+iOS17	cli	BAGLAMSIZ		Isletim sistemi platformu/UI ornegi, kurulabilir arac degil
+iPhone	cli	BAGLAMSIZ		Donanim/genel ad; npm iphone=test paketi; kurulabilir arac degil
+HermesAstros	cli	BAGLAMSIZ	-	gh search repos (HermesAstros, hermes astros, hermes-astros, hermes agent astro/dashboard tabs) yalniz Astro-site alakasiz repolar; npm E404; video DbkhHb9TJSQ yt-dlp "unavailable"; baglam yalniz "Hermes ajan arayuzunde sekme" - islev cikarilamadi
+IMRS 2.5	cli	BAGLAMSIZ	-	Video o4iY8QEeKmU baglaminda ne anlatildigi belirsiz; gh search 'IMRS image' alakasiz, npm imrs-2-5 404; WebSearch izni yok, urun dogrulanamadi
+influentgram	cli	BAGLAMSIZ	-	Alintida kalem anlatilmiyor; gh search repos influentgram bos, npm 404, pip bulunamadi
+Inseego	cli	BAGLAMSIZ	-	Vertex Wireless tanitim videosunda OEM listesinde yalniz ad geciyor (donanim ureticisi); kullanilacak arac yok. gh: sjoerger/inseego M2000/M3000 API kutuphanesi ilgisiz
+Cloud Stream	cli	BAGLAMSIZ	-	video DRAKDV8DG1D YouTube'da erisilemez (unavailable); alintida yalniz ad (foto canlandirma listesi); gh/npm aramalari bos veya ilgisiz
+Cloudee	cli	BAGLAMSIZ	-	video Dc5YDjKI9ta erisilemez (unavailable); alinti yalniz 'Create your account' ekrani; gh/npm adaylari ilgisiz (CloudeeCMS, Angular TagCanvas); muhtemelen Claude yanlis yazimi
+ID.me	cli	BAGLAMSIZ	-	Tek geçiş: H84vfy96m_k (MarshalDesk dev eğitimi) indirim kodu doğrulama örneği; ayrı araç/video işlevi yok. Arama: npm id-me E404, gh alakasız (ldlywt/IdeaMemo vb.)
+iex	cli	BAGLAMSIZ	-	PowerShell yerleşik Invoke-Expression takma adı (irm ... | iex Claude Code kurulum satırı, video DYSM2zSsbmk); kurulacak ayrı araç değil, sistemde zaten var. npm iex = IEX Cloud kütüphanesi, alakasız
+Hermes Astros Studio	cli	BAGLAMSIZ	video DekBdvcCXgG / DbkhHb9TJSQ	HermesAstros yalniz bir Hermes panelinde kenar cubugu sekmesi adi (Chat, Apollo, HermesOra, HermesAstros...); gh search repos 'hermes astros','HermesAstros' bos, npm bos, gh code aramasi yalniz kendi rapor dosyamiz, WebSearch izni yok; kamuya acik kaynak yok
+jiraiya	cli	BAGLAMSIZ	video:INymz5VwLmk	Naruto karakteri olarak geciyor, arac degil; npm jiraiya=ilgisiz ORM; gh/npm arandi
+JOCAas	cli	BAGLAMSIZ	video:1nGx7WR8YLE	Yalniz menu sekmesi olarak geciyor; gh/npm arandi, sonuc yok
+KEDIN CODEPL	cli	BAGLAMSIZ		BAGLAM yok; gh/npm aramasi bos (gh 403 rate limit, WebSearch izni verilmedi)
+Kestrel Platform	cli	BAGLAMSIZ		BAGLAM yok; adaylar (ISMAIL-OYELEKE, roykaushik07 terraform) ayni urun degil; npm yok
+Kao Code	cli	BAGLAMSIZ	-	DcDgvucqG5K videosu OmniRoute'u anlatiyor, 'Kao Code' metinde yok; gh search 'kao code' alakasiz (kaopu-codex-plugins, KaosCode vb.), npm kao-code 404; OmniRoute zaten kurulu (omniroute@3.8.50)
+katzensteg	cli	BAGLAMSIZ	github.com/rjwittams/katzensteg	tek aday Zig dili 3 yildizli kucuk repo, aciklamasiz, videoda baglam/link yok; ayni urun oldugu kanitlanamadi
+Kindle Vella	cli	BAGLAMSIZ	-	BAGLAM bos; Amazon seri kurgu platformu (kapandi), araci/MCP/CLI yok; gh search repos kindle-vella, npm kindle-vella (404) denendi
+Dashverse	cli	BAGLAMSIZ	-	Dashverse(Dashtoon) AI video/cizgi roman SaaS; video Deunc_Lzyns yt-dlp 'unavailable' (islev cikarilamadi); npm/gh/winget: resmi MCP/CLI/SDK yok (npm dashtoon 404, gh adaylari 0-6 yildiz odev repolari); esdeger skill yazilamadi
+Lila Sciences	cli	BAGLAMSIZ	video:DcTlre1oRoH	Ozel biyoteknoloji sirketi, Nvidia Nemotron 3.5 Lightning ortagi olarak ekranda geciyor; ne CLI/MCP/SDK ne acik kaynak araci var (gh search lilasciences, gh org 404, npm lila-sciences 404)
+Memory World Kit	cli	BAGLAMSIZ		Video DfIWdqglUI8: kit yorumda 'WORLD' yazinca DM ile veriliyor, kamuya acik repo yok; gh search repos 'memory world kit' ve npm memory-world-kit bos. Icindeki NVIDIA Lyra 2.0 ayri arac olarak ele alinmali
+Meridian	cli	BAGLAMSIZ		Videolar DeIQfJsz2vc,o4iY8QEeKmU: edge hosting site-ilham (fiyat tablosu); CLI/MCP yok. npm 'meridian' ve 'Meridian' ilgisiz ag kutuphanesi; gh search bos
+Merlin	cli	BAGLAMSIZ		Video Deu24KoDMx4: bozuk metinde marka etiketleri arasinda yalniz ad. npm merlin = ORM, Asuswrt-Merlin = router firmware; ikisi de ilgisiz
+Mesajlar	cli	BAGLAMSIZ		Video DQ4sA5rjI8b: telefon ana ekranindaki iOS Mesajlar simgesi; arac degil. npm mesajlar yok, gh bos
+Messages	cli	BAGLAMSIZ		Video DYRmKH2CTuP: OKCAROS ekran listesinde (Phone, Music, Maps, Messages) uygulama adi; arac degil. npm messages = metin uretici, ilgisiz
+Meta AI	cli	BAGLAMSIZ		Videolar DUJB_FcDL8g,Des1P9yGWvx: alintida anlatilmiyor; Meta AI tuketici asistani, resmi CLI/MCP/SDK yok (Llama modelleri ayri). npm meta-ai yok
+Meta-Discover	cli	BAGLAMSIZ	-	video DUJB/Db_H8ScP5y- erisilemez (unavailable); gh search repos/code meta-discover: ilgili arac yok (metatron-discovery, Unity-Discover alakasiz)
+LOYA	cli	BAGLAMSIZ	-	video cQm5Tdyhgps (Claude for Google Workspace) altyapı metninde LOYA geçmiyor; gh search ve npm view loya sonuçsuz/ilgisiz (loyalty uygulamaları); yt-dlp video erişilemez
+Makope Pro	cli	BAGLAMSIZ	-	video 5G7_mEsdhNo = Reallusion Video Mocap eklentisi incelemesi, açıklamada Makope geçmiyor (ses-yazım hatası olası); gh/npm 0; winget aranmadı (ürün yok)
+Malt Cloud	cli	BAGLAMSIZ	-	video DbFKUuwiqq9 erişilemez; gh/npm 0; Malt = Fransız freelance platformu (ig-DdwCkzIAjcp), bulut ürünü/API/CLI yok
+Maltic	cli	BAGLAMSIZ	-	gh/npm 0; ad benzerliği: Maltego/MALT; baglam yok; video bulunamadı
+KVCash	cli	BAGLAMSIZ	-	video jDtLcMOLjIQ'da yalniz 'KVCash tricks' (token azaltma) diye gecen bozuk ifade; gh search kvcash 0, npm kvcash 404; kurulabilir urun yok
+DeepSeek 4.1 Flash	cli	BAGLAMSIZ	-	Model adi, kurulacak arac degil; gh: yalniz 0-5 yildizli alakasiz repolar, npm 404; model OmniRoute/API uzerinden kullanilir, ayri kurulum yok
+defunnel	cli	BAGLAMSIZ	-	gh whatisboom/DEFunnel = World of Warcraft eklentisi (Lua), video baglami yok, kurulabilir arac degil; npm 404
+MimMimAI	cli	BAGLAMSIZ	-	gh search repos "mimmim ai"/MimMimAI bos, npm mimmim-ai E404, baglam yok, video erisilemez.
+MINDRONE	cli	BAGLAMSIZ	-	gh: tek aday SAMUELEEEEEEEEE/MINDRONE (beyin dalgasiyla dron sanat projesi, 0 yildiz, kalemle ilgisiz); pip/npm yok; video DYcnbvpkUsY erisilemez; baglam: 3B web sitesi.
+Mullica	cli	BAGLAMSIZ	-	video DX8i0U3vTA1 (raycfu): ekranda yalniz 'Check out my new project Mullica' (videocunun kendi projesi, repo linki yok); gh search repos mullica 0 ilgili sonuc, npm mullica 404, transkriptte gecmiyor
+Musark	cli	BAGLAMSIZ	-	video 64B3Qr0VmX4: ASR hatasi, 'Muse Spark 1.3' (Meta LLM, $1.60 fiyatli model) denmis; kurulabilir arac degil; gh musark = alakasiz bos repo, npm 404
+Excalibur	cli	BAGLAMSIZ	-	video R_uf5OfMGio (The Cherno 'Can AI Make a Game Engine?'): Excalibur = AI'a yazdirilan demo oyun motoru, prompt dokumani gist'te; kamuya acik kaynak repo yok (gh search 0). Adaylar excaliburjs/camelot/ExHyperV farkli urunler
+FaceTime	cli	BAGLAMSIZ	-	video DQ4sA5rjI8b (iOS 26 derinlik efekti duvar kagidi ipucu); FaceTime Apple yerlesik uygulamasi, Windows'ta kurulumu/winget paketi yok; gh facetimehd = webcam surucusu, alakasiz
+hermes-pc	cli	BAGLAMSIZ	-	video DfCz8bJBlwm erisilemez (unavailable); gh search repos hermes-pc / hermes agent windows pc control: ilgili repo yok; npm E404
+Hexfield	cli	BAGLAMSIZ	-	gh/npm aramasi: yalniz jimblom/Hexfield-Deck (editor eklentisi, kalemle eslesmedi); BAGLAM bos
+Highmotion	cli	BAGLAMSIZ	CkmJes/highmotion	video 1eFShSYATOI aciklamasi Cascadeur/Tripo parkour animasyonu, Highmotion linki yok; tek aday CkmJes/highmotion 0 yildiz bos aciklama; npm yok
+Notly	cli	BAGLAMSIZ	-	video Dc6jk1-DhMN erisilemez; gh/npm: alakasiz sonuclar (verify4js Notly blockchain PDF, LeetCode, DSPy)
+Nowtask	cli	BAGLAMSIZ	arthurr0/nowtask.app (aday)	video DeYfv2rBGGu erisilemez; tek aday arthurr0/nowtask.app 0 yildiz BSL-1.1 cok servisli kendi-barindirma gorev yonetimi (31 araclik MCP), videodaki urun oldugu dogrulanamadi; hakem etiketi 'AI ile backend uretimi' uyusmuyor
+hallpass	cli	BAGLAMSIZ	-	yalniz DEVMODE listesinde ad; tailscale/hallpass 'DO NOT USE YET' deneysel; npm hallpass baska SDK; islev cikarilamaz
+Haro	cli	BAGLAMSIZ	-	Source of Sources (eski HARO) ticari SaaS; gh 'source of sources' 0 ilgili, resmi MCP/CLI/SDK yok; npm haro alakasiz DataStore
+Haven	cli	BAGLAMSIZ	-	alintida anlatilmiyor; gh adaylari (guardianproject Android, GlassHaven) baglamla eslesmiyor; npm haven Browser Package Manager alakasiz
+Hay	cli	BAGLAMSIZ	-	Omarchy roportajinda adi gecen ozellikleri anlatilmayan proje; gh/npm uygun yok (npm hay alakasiz)
+Haylu	cli	BAGLAMSIZ	-	gorsel uretim araci denmis; haylu.ai erisimi bos, video DUJB_FcDL8g erisilemez; gh haylu 0 yildizli alakasiz repolar, npm 404
+NeoCsAPI	cli	BAGLAMSIZ	-	neocsapi npm 404; neocsapi.com bos yanit; video aciklamasi alinamadi; GH aramasi rate limit; WebSearch izni yok; ozellik yalniz '60K+ API dizini' (finance/weather vb.)
+Hermes 2.0	cli	BAGLAMSIZ	-	Videoda yalniz Claude Design ekran goruntusunde proje basligi (landing-page-design, web-design-engineer klasorleri); gh search Hermes 2.0, npm hermes-2-0 404; Hermes Agent zaten kurulu (hermes-agent-os)
+NVIDIA RTX 4090	cli	BAGLAMSIZ	-	Donanim (GPU) urunu; kurulacak yazilim yok; gh/npm aramalari LLM egitim repolari
+NVL72	cli	BAGLAMSIZ	-	NVIDIA GB200 sunucu rafi donanimi; yazilim degil; gh yalniz gorsellestirme repolari
+NYSE	cli	BAGLAMSIZ	-	Borsa kurumu adi, arac degil; gh/npm uygun paket yok (NYSegmentedControl vb. alakasiz)
+Nalubaan 2	cli	BAGLAMSIZ		kayıt.jsonl/video-tarama bağlamı yok; gh search repos nalubaan boş, npm nalubaan-2 E404; ad tanımlanamadı
+Opes.4.6	cli	BAGLAMSIZ	-	Ad bozuk (muhtemelen Opus 4.6 model adi); gh/npm aramasi alakasiz; kurulacak arac yok
+Optic Lab FX	cli	BAGLAMSIZ	-	video DeyDEFlCBsL yt-dlp: unavailable; gh search bos, npm 404; kaynak bulunamadi
+Opus 4.4	cli	BAGLAMSIZ	-	Claude model adi, kurulacak arac degil; gh/npm alakasiz
+Opus 4.8 High	cli	BAGLAMSIZ	-	Claude model/dusunme seviyesi adi, arac degil; gh sonuclari benchmark/saka repo
+Opus 5.5.Claude Max	cli	BAGLAMSIZ	-	Claude modeli + Max abonelik plani etiketi; arac degil; aday yok
+Oracle Radar	cli	BAGLAMSIZ	-	video DeY7VzKjgZP yt-dlp: unavailable; hakem: metin bozuk; gh adaylari kripto sistemi alakasiz
+Palantir Technologies Inc.	cli	BAGLAMSIZ	-	Sirket adi (hisse analizi baglami), arac degil; video CqOTUYBIUl2 erisilemez; gh/npm bos; foundry-platform-sdk var ama alakasiz, kurulmadi
+PaperColorManager	cli	BAGLAMSIZ	-	gh search repos 2 sorgu bos, npm E404, video Dd9ePCsDITL erisilemez, baglam yok
+Nvidia Chimera	cli	BAGLAMSIZ	-	gh repos/code (NVIDIA, NVlabs, genel), yt-dlp ytsearch: yalniz 2014 'always-on HDR' kamera demosu; baglam videosu 1eFShSYATOI Cascadeur animasyon, acik kaynak yok
+OCTOMXER	cli	BAGLAMSIZ	-	gh search repos octomxer 0 sonuc, npm octomxer 404; BAGLAM'da video/ekran metni yok
+odexPlugin 60DAYS UN	cli	BAGLAMSIZ	-	Kesik/bozuk ad (muhtemelen "Codex Plugin 60 days" parcasi); gh 0 sonuc, npm 404, BAGLAM yok
+Omarchy AI Linux	cli	BAGLAMSIZ	omacom/omarchy (47k yildiz, Arch tabanli Linux dagitimi)	Gercek proje var ama isletim sistemi ISO'su; Windows'ta kurulacak arac degil, BAGLAM'da video yok; kurulamayan sey istenmedigi icin atlandi
+OmniSkills	cli	BAGLAMSIZ	-	gh adaylari (rai-opensource/hold, omniskills2018, brainyveiny/Omniskills) ilgisiz; npm omniskills 404; BAGLAM yok. Not: kurulu omni-* skill'leri OmniRoute'a ait, ayri konu
+Pezz/Screencorder	cli	BAGLAMSIZ	-	GH aramasi bos, npm yok; videoda 'kodlama islemlerini kaydeden benzeri arac' olarak geciyor; kurulu cli-anything-obs-studio/macos-screen-recorder/screenstudio-alt benzer isi yapiyor
+OOKGENERATOR.SKiLL	cli	BAGLAMSIZ	-	gh repos/code aramasi bos, npm 404; video DfAO1ykDQPe yt-dlp ile erisilemiyor (unavailable), yapilis notu bos; muhtemelen HOOKGENERATOR.SKILL (videocunun kendi skill'i), islev cikarilamadi; ad-hook-analyzer benzeri kurulu
+PositiveSSL	cli	BAGLAMSIZ	video fFJz7ZSrUCA (Spaceship hosting)	Sectigo ticari sertifika urunu, hosting paketiyle gelen secenek; CLI/SDK/MCP yok. GH/NPM/winget aramasi sonucsuz; kurulabilir arac degil
+Postopus	cli	BAGLAMSIZ	video DX9ApC9gumN (gelir gosterilen uygulamalar listesi)	Yalniz ekranda ad geciyor; aciklama/link yok. GH: postopus/postopus2 (Valstan, alakasiz bolgesel haber botu 0 yildiz), NPM 404; kamuya acik ilgili kaynak yok, uydurma esdeger yazilmadi
+PLUG FIXYOU	cli	BAGLAMSIZ	-	Video De4dE0Fbpy4 altyazısı/özeti ve ana-liste'de ad geçmiyor; gh search repos 'plug fixyou' boş, npm plug-fixyou 404; docs'ta yalnız genel 'fix your agent' ifadesi. Eşleşecek ürün yok.
+Quantan MCP	cli	BAGLAMSIZ	-	gh search repos 'quantan mcp' ve 'quantan' (ilgisiz), gh code search, npm quantan/quantan-mcp 404; PyPI 'quantan' = histoloji analizcisi (mjirik/quanta), MCP değil. Kayıt.jsonl'de bağlam yok.
+PulseAudio	cli	BAGLAMSIZ		video JlRiNyHS5ks prompts.chat tanıtımı; metinde PulseAudio geçmiyor (muhtemel yanlış çıkarım); gh search: pulseaudio/pulseaudio Linux ses sunucusu, videoyla ilgisiz, Windows'ta anlamsız
+pych	cli	BAGLAMSIZ		video D7BzTxVVMuw 8,5 saatlik AI Engineer Summit; adı yalnız konuşmada geçiyor (yerel ajanlar, işe alım), transkript hatası olası; gh/npm: pych bulunamadı, adaylar ad benzerliği
+pyge	cli	BAGLAMSIZ		video D7BzTxVVMuw; 'pyge'de hata yazdık cümlesi dışında bağlam yok, transkript hatası olası; gh adayları pygeoapi (alakasız), npm pyge Angular şablonu
+R&R	cli	BAGLAMSIZ	DbRCWzpxXwq	Reynolds&Reynolds otomotiv bayi DMS (ticari kurumsal yazilim, public repo/MCP/winget yok); videoda yalniz Keyloop/CDK/R&R DMS senkron listesinde ad olarak geciyor; gh search + npm r-r bos; kurulabilir arac yok
+RADIENTOOL	cli	BAGLAMSIZ	DeTqN3uEidC	video: gradyan/grenli kanvas ureticisi (Linear/Radial/Orbit, Relief&Grain); gh search ve npm radientool bos; kamuya acik kaynak bulunamadi
+Ralph Story Guy	cli	BAGLAMSIZ	Dewh3oOINu1	video Roblox zombi hikaye kanali (ralphanimations etiketi); arac degil icerik uretici adi; gh/npm bos
+ralphanimations	cli	BAGLAMSIZ	Dewh3oOINu1	Roblox hikaye kanal adi (Video by ralphanimations); arac degil; gh/npm bos
+ReStructure AI	cli	BAGLAMSIZ	-	Video DdscwJUROKo yt-dlp 'unavailable'; kalem bir kanal adı (restructureai), ürün değil; gh search restructure ai yalnız borç danışmanlığı/model_restructure repoları; npm restructure-ai 404
+Reverse Anything	cli	BAGLAMSIZ	-	Yalnız 'top 30 Claude plugin' listesinde ad geçiyor (DfDvhU7opmg unavailable); gh/npm eşleşme yok; benzer işi reverse-engineer-anything, reverse-any-video skill'leri zaten kurulu
+Riverside	cli	BAGLAMSIZ	-	Riverside.fm web SaaS (podcast/video kayıt); winget search riverside boş; resmi MCP/CLI bulunamadı (gh 'riverside' eşleşmeleri alakasız, npm riverside farklı paket); video DetwYlqiDo5 unavailable
+RNDIS	cli	BAGLAMSIZ	-	Windows'ta RNDIS sürücüsü yerleşik (USB tethering takınca çalışır); kalem macOS sorunu (TetherKit-akext-free) — bu makinede kurulacak şey yok; gh arama rate limit nedeniyle yapılamadı
+Sempra Systems	cli	BAGLAMSIZ		Sirket adi (enerji sirketi), arac degil; video DdUu9f_uBL0 baglaminda ipucu yok. Arama: gh/npm bos, kategori diger-genel.
+Sennebogen 825	cli	BAGLAMSIZ		Sennebogen vinc/malzeme tasima makinesi modeli, yazilim degil; gh/npm bos, kurulacak kaynak yok.
+Reklamyon	cli	BAGLAMSIZ		Video Dd8pE6DgjVC erisilemiyor (yt-dlp unavailable); gh search reklamyon: yalniz reklamyoneticisi rehber/site repolari (0 yildiz), urun degil; ekran metninde yalniz ad
+RelayAPI	cli	BAGLAMSIZ		Video De4926nC1iw erisilemiyor; gh adaylari zzsting88/relayAPI (API relay oneri listesi), SIPC/RelayAPI (Codex OAuth) videodaki urunle dogrulanamadi; ekran metninde yalniz ad (AgentFloor ile)
+Rely Labs	cli	BAGLAMSIZ		Video DeSY-CliO19 erisilemiyor; yalniz 'pay for runs, not seats' fiyat sayfasi ve $29/$89/$290 etiketi; kamuya acik repo/npm/SDK bulunamadi
+Magic.dev	cli	BAGLAMSIZ	-	Magic.dev = 100M-token baglam arastirma sirketi (video DIu7xA898go: 'what magic.dev is doing'); kamuya acik kod/SDK/CLI/MCP yok. gh search 'magic dev' (MariusQuabeck/magic-device-tool, portfolio vb. alakasiz), npm magic-dev 404; 21st-dev/magic-mcp farkli urun. Kurulacak sey yok.
+Maltika	cli	BAGLAMSIZ	-	Video 8yE6G1Lup1s: ad yalniz Hermes Agent gorevinde proje/yer adi olarak geciyor. gh search 'maltika' tek sonuc maltika/maltika-project (0 yildiz, bos aciklama), npm maltika 404, winget yok. Urun degil.
+RCO Vision	cli	BAGLAMSIZ		Video 7xYyfWeAHiA QuickMagic mocap/UE5 Metahuman videosu; aciklamada RCO Vision yok, ad transkript hatasi olasi; gh search repos 'rco vision' yalniz alakasiz R konusmasi, npm rco-vision 404; video DeYv.. vb. erisilemez
+Roomba (رمبة)	cli	BAGLAMSIZ		Robot supurge urunu; GH bos, npm roomba=0.0.1 alakasiz
+Rpads	cli	BAGLAMSIZ		Videoda yalniz ad geciyor; GH/npm adaylari alakasiz (rpad-cogs, DAAA)
+RTX 3080	cli	BAGLAMSIZ		Donanim (ekran karti), arac degil
+S&P5	cli	BAGLAMSIZ		Borsa ekraninda endeks etiketi (reel CqOTUYBIUl2), arac degil
+S6S-Doy	cli	BAGLAMSIZ		Alintida anlatilmiyor; GH/npm bos
+GooeAiStudio	cli	BAGLAMSIZ		Video 3XIGcM7VICc aciklamasinda Gooey/AI Studio gecmiyor; GooeyAI/GooeyAI orkestrasyon reposu eslesme kaniti yok (muhtemelen Google AI Studio yazim hatasi)
+Real-Time Al Voi	cli	BAGLAMSIZ		Video Cq5XLzYII6G unavailable; gh/npm bos
+Realtek	cli	BAGLAMSIZ		Cip ureticisi, tek arac degil; winget yalniz DDU/D-Link; surucu kurulumu istenmedi
+reCAPTCHA	cli	BAGLAMSIZ		Video DbFKUuwiqq9 unavailable; tek aday AceDataCloud/RecaptchaMCP captcha cozucu servis, kotuye kullanim riski nedeniyle kurulmadi
+Reel creator	cli	BAGLAMSIZ		Video DeWfqTdm94Z unavailable; genel ad, ozgun islev cikarilamadi
+Safari	cli	BAGLAMSIZ		Apple tarayicisi, Windows surumu yok; winget Apple.Safari 5.34 = 2012 terk edilmis guvenlik acikli surum, kurulmadi; gh/npm adaylari ilgisiz (safaribooks, HazyResearch/safari)
+Safari 26	cli	BAGLAMSIZ		Video De64R5emX-i: Safari 26'da WebGPU desteginden bahsediyor, arac/urun degil surum bilgisi; Windows'ta Safari yok; gh adaylari ilgisiz
+Samsung Note 23 Ultra	cli	BAGLAMSIZ		Video 7xYyfWeAHiA: mocap cekimi icin kamera olarak gecen donanim telefon (model adi da hatali); yazilim degil, kurulacak arac yok; gh/npm bos
+scripts/optimize.mjs	cli	BAGLAMSIZ		Video Deo4rfIFA5A unavailable; genel betik adi; gh/npm aday yok (a-partovii/web-image-optimizer tesaduf)
+scripts/review.mjs	cli	BAGLAMSIZ		Video Deo4rfIFA5A unavailable; genel betik adi; gh/npm aday yok
+Septem Agents Pack	cli	BAGLAMSIZ		gh search repos ve npm septem-agents-pack: sonuc yok; video baglami yok
+SetMyGuide	cli	BAGLAMSIZ		Video 0_3A0uAkBZ0 aciklamasi logomakr.com anlatiyor, SetMyGuide gecmiyor; gh/npm aday yok
+Shortcuts	cli	BAGLAMSIZ		Video Deo8gR9IPmz (xtool): ekran metninde iOS Ayarlar listesinde gecen Apple Shortcuts; iOS/macOS'a gomulu uygulama, Windows surumu/CLI/MCP yok; gh/npm adaylari (mousetrap, Rectangle, shortcuts lib) alakasiz; videonun gercek araci xtool zaten C:\AI\araclar/xtool'da
+Siri	cli	BAGLAMSIZ		Video DTkg34VjW5j: cocuk guvenligi ayarlari videosu / Apple sesli asistan; isletim sistemine gomulu kapali ozellik, kurulacak arac yok; SiriProxy (2012 terk) alakasiz
+SiteGround Website Builder	cli	BAGLAMSIZ		Ticari hosting ici web sitesi olusturucu (SaaS); resmi MCP/CLI/SDK yok (gh 0, npm 404), video baglami yok; kurulacak acik kaynak yok
+SiteLock Essentials	cli	BAGLAMSIZ		Ticari web guvenlik tarama hizmeti (SaaS); resmi MCP/CLI yok (gh 0, npm 404), video baglami yok
+Muse	cli	BAGLAMSIZ		Video DdEDQBby0pg Omarchy (basecamp Linux dagitimi) videosu; Muse ayri bir urun olarak gecmiyor (ASR'de Omaki/Omarchy); Muse, Grok Bot ve Dots ile birlikte kapali Cin ajan istemcisi olarak anilir; acik kaynak/CLI yok; MuseScore/MUSE alakasiz
+Muse Dots	cli	BAGLAMSIZ		Video DeyQg57pIvw (huashu-motion): ekranda 'Claude Code, Codex, WorkBuddy, Grok Bot, Muse, Dots' uyumlu istemci listesi; ayri urun degil, kurulacak arac yok (videonun asil araci huashu-motion ayri kalem)
+SBUX	cli	BAGLAMSIZ	-	Starbucks borsa sembolu; CqOTUYBIUl2 videosunda Palantir hisse ekraninin ustundeki kayan seritte (Dow Jones, S&P 500 ile) gorunuyor, anlatilmiyor; arac degil; gh/npm adaylari ilgisiz (sbux/unity-sbux-hackathon)
+netomi	cli	BAGLAMSIZ	-	Ticari CX SaaS; GH/npm'de resmi MCP/CLI/SDK yok (yalniz netomi/netomi.github.io); BAGLAM bos
+Slackware	cli	BAGLAMSIZ	-	Linux dagitimi (arac degil); BAGLAM yok; winget search Slackware: paket yok; gh adaylari alakasiz
+Slashsave	cli	BAGLAMSIZ	-	gh/npm/winget'te aday yok; BAGLAM yok; video aciklamasi/ana-liste'de ek bilgi yok
+Softakulus Apps Installer	cli	BAGLAMSIZ	-	Hosting kontrol paneli ozelligi (WordPress kurucu); gh/npm'de yok, bagimsiz arac degil
+SOLVENT - Autonomous Treasury	cli	BAGLAMSIZ	-	gh'de aday yok; videoda anlatilmiyor (ana-liste-ozellik: 'Alintida anlatilmiyor')
+StackAI	cli	BAGLAMSIZ	-	Ticari SaaS (stack-ai.com); resmi CLI/MCP/SDK yok: gh search 'stack-ai mcp' yalnizca resmi olmayan 0 aciklamali Machiavelli-DaVinci/stack-ai-mcp, pip stackai-sdk yok, npm stackai baska urun (coding agent); kurulmadi
+Stageecast	cli	BAGLAMSIZ	-	gh search repos/npm/pip sonuc yok, baglam yok, yazim hatasi olabilir (Stagecast?); denenen: gh search repos stageecast, npm view stageecast E404
+Steam Deck	cli	BAGLAMSIZ	-	Donanim cihazi adi; adaylar (decky-loader, EmuDeck, steam-deck-utilities) Steam Deck/Linux uzerinde calisir, Windows'ta kurulamaz; winget Steam Deck paketi yok; steam-publish skill kurulu
+myJio	cli	BAGLAMSIZ	-	Jio operator mobil uygulamasi (Gemini teklifi banner'i, 9VSs2glPECM); winget paketi yok, gh adaylari klon/script; kurulabilir kaynak yok
+StoryChic	cli	BAGLAMSIZ	-	gh/npm aday yok; video CKZcRTIBWFU yok/erisilemez; yalniz Canva IG gonderi listesinde ad geciyor
+Stretched Type Repeater	cli	BAGLAMSIZ	-	gh aday yok; video Dc0gZmUSMnN erisilemez; yalniz web gelistirme kare listesinde baslik, aciklama yok
+Strikingly	cli	BAGLAMSIZ	-	ticari site olusturucu, resmi MCP/CLI/SDK yok (gh/npm aramasi bos); videoda yalniz Vanta.js ekleme talimati satirinda geciyor
+System Settings	cli	BAGLAMSIZ	-	video DaoObOyOfIE unavailable; baglam 'videoda gosterilen ayarlar'; gh/npm aramalari alakasiz urunler
+parayo	cli	BAGLAMSIZ	-	video DekYgTXot6c erisilemiyor (unavailable); gh/npm: yalniz kisisel repolar benimario/parayo-api(11 yildiz), human264/parayo; urun/islev belirlenemedi
+TheSpec	cli	BAGLAMSIZ	-	ig-Ddyxm8hk7DV 8 skill'lik karusel etiketi (Plan); gh search repos thespec, npm thespec E404; islevi bilinmiyor; to-spec/tlc-spec-driven/grill-me kurulu
+Thumbly	cli	BAGLAMSIZ	-	gcuR_-rzlDw videocunun kendi girisimi, islev kesik transkript; gh/npm sonuc alakasiz (thumbor); thumbnail-creator/thumbnail-design/youtube-thumbnail kurulu
+Thunderbolt	cli	BAGLAMSIZ	-	DdlyTncEpZq videosunda Thunderbolt 5 donanim baglantisi (Plexo/TetherKit); thunderbird/thunderbolt AI istemcisi baglamla ilgisiz, baglam disi eslestirme yapilmadi
+Thunely	cli	BAGLAMSIZ	-	gcuR_-rzlDw bozuk metinde yalniz baslik; gh search thunely/npm E404, islev yok
+Tinkercad	cli	BAGLAMSIZ	-	40KWXNxzgPA yalniz ad listede (Blender/Fusion 360 ile); Autodesk web uygulamasi, winget paketi yok, resmi CLI/MCP yok
+Try Claude	cli	BAGLAMSIZ	-	genel ifade; gh search 'try claude' yalniz 0 yildizli ogrenci repolari, npm try-claude E404; sUvLZHSXslQ/DaXevEOjmPx baglaminda arac degil
+Trytree	cli	BAGLAMSIZ	-	Dewgqrvjz3P (Claude skill listesi) ekran metninde yalniz ad; gh search trytree 0 yildizli kisisel repolar, npm E404; islev cikarilamadi
+TuneShader	cli	BAGLAMSIZ	-	zp13W8z6WQM yalniz Tripo arayuzundeki onizleme/yeniden uretim bolumu icin ad; gh/npm sonuc yok, ayri urun kaniti yok (islev tripo-mcp icinde)
+TURTLI	cli	BAGLAMSIZ	-	DeEkmIAguB3 donanim gadget gonderisi (Hak5 LAN Turtle benzeri Ethernet Linux cihazi); fiziksel sizma cihazi, yazilim/CLI/MCP yok, kurulamaz
+Templify	cli	BAGLAMSIZ	-	DdWzc45k8wY tasarim ilham siteleri listesinde ScreensDesign ekran goruntusu olarak gecen 'Templify Video & Reel Maker' iOS uygulamasi (Templify Media, Inc.); mobil ticari uygulama, winget paketi yok, kamuya acik kaynak/CLI/MCP yok; gh endjin/Templify (paketleme) ve wlbr/templify (Go) alakasiz, npm templify alakasiz
+TrimRx	cli	BAGLAMSIZ	video:ig-DX9ApC9gumN (TrustMRR startup gelir listesi)	TrimRx kilo-ilaci telesaglik sirketi, yazilim araci/skill degil; gh adaylari kisisel landing page repolari, npm yok
+Triple Oil	cli	BAGLAMSIZ	video:DZCGFaNs_Dj ('like Triple Oil' ifadesi)	Tek gecis; muhtemelen Triple Whale yanlis duyumu, resmi MCP dogrulanamadi (mcp.triplewhale.com 404, yalniz topluluk repolari). Reklam analizi icin ads-expert/ads-performance-analytics kurulu. gh/npm triple-oil: bootcamp repo
+VantageInternational	cli	BAGLAMSIZ	-	Baglam bos; npm vantageinternational E404, gh search repos bos; anlamli ad cikarilamadi (IG video kimligi yt-dlp ile erisilemedi)
+Versal plugin	cli	BAGLAMSIZ	-	Baglam bos; gh search 'vercel plugin claude code' bos, onceki adaylar (Versely/TRMNL) alakasiz; ad kesin cozulemedi
+VIDEOMODELS FROMON	cli	BAGLAMSIZ	ig De4dE0Fbpy4	yapilis notu: alintida anlatilmiyor; npm videomodels-fromon 404, gh arama bos; ad bozuk OCR gibi
+VidSkipper AI Chrome Plugin	cli	BAGLAMSIZ	ig DIu7xA898go	videoda yalniz 'thanks to' kredisi; npm 404, winget yok, gh arama sonucsuz/rate-limit; islevi belirsiz
+UGINS FOREVE	cli	BAGLAMSIZ		ad OCR bozuk (plugins forever?); gh/npm bos, IG videosu girissiz alinamadi (De4dE0Fbpy4)
+Umachi Quattro	cli	BAGLAMSIZ		Umachi=Omarchy ASR hatasi; Quattro bulunamadi; gh/npm/winget bos
+UniteHairX	cli	BAGLAMSIZ		IG DcjTjuYOcM4 Blender egitim listesi; gh/npm/winget bos, kamuya acik kaynak yok
+WJPixel	cli	BAGLAMSIZ	-	video kQZpaUDdBus (Cascadeur easing eklentisi) transkript/ekran/aciklamada WJPixel gecmiyor; gh search 0, npm 404
+Westm	cli	BAGLAMSIZ	-	video EIoPt1ry6ng: konusmacinin kendi yaptigi ozel uygulama (baska yerden indirilmedi); gh/npm uygun sonuc yok
+WebView	cli	BAGLAMSIZ	-	video DctdIykgb9C: mobil uygulama inceleme kontrol listesinde genel bilesen adi (webview/webview, react-native-webview kutuphane, arac degil)
+Windows Advanced Startup	cli	BAGLAMSIZ	-	video CaHT7D_B03s: Windows dahili ozelligi (kurulacak paket yok; shutdown /r /o /t 0 ile acilir); gh/npm uygun sonuc yok
+PZERO	cli	BAGLAMSIZ		DdoRKQUAdeM ekran metninde yalniz browser-use commit satiri 'docs: add PZERO OpenAI-compatible provider example' (saglayici adi, urun degil); gecos-lab/PZero jeoloji yazilimi, kimin npm 'pzero' promise lib; hicbiri baglamla uyusmuyor; arama: gh search repos pzero, npm view pzero, derin json taramasi
+Quiller	cli	BAGLAMSIZ		MxyRjL7NG18 konusma metninde yalniz 'Fireflies, Google Drive, PandaDoc, Quiller' diye gecer (ASR kaynakli yazim, muhtemelen toplanti/belge SaaS'i); gh/npm 'quiller' bos, slab/quill editor farkli; urun dogrulanamadi
+Free WebAccess	cli	BAGLAMSIZ	-	gh search repos "free webaccess" 0, npm free-webaccess 404, video baglami bos
+Acculips	plugin	BAGLAMSIZ	-	BAGLAM bos; gh/npm/winget/bing arandi; bilinen tek es: Reallusion iClone AccuLips (ticari, winget yok)
+ActorMIXER PRO	plugin	BAGLAMSIZ	-	BAGLAM bos; gh/npm/winget/bing sonuc yok (Wwise Actor-Mixer terimi disinda)
+Nim Video MCP	mcp	BAGLAMSIZ	-	gh search repos 0, npm 404, nim.video 403, nimvideo.ai DNS yok, nim.ai alakasiz Chrome eklentisi; video baglami yok
+PitchBook MCP	mcp	BAGLAMSIZ	-	gh/npm sonuc yok; github.com/pitchbook yalniz kube-up; pitchbook.com 403 ile okunamadi; ticari, resmi MCP dogrulanamadi
+Soundbox MCP sunucusu	mcp	BAGLAMSIZ	-	gh 0; soundbox.ai bos sayfa, soundbox.app sertifika hatali, soundbox.com satilik; video baglami yok
+RTX 4090 Ada Tensor Core unlock	cli	BAGLAMSIZ	-	baglam: videoda 'yazilim kilidi ile FP16 verimi 2x' iddiasi, acik kaynak Ada projesi adi yok; gh search 2 sorgu bos, sonra GitHub arama limiti doldu, WebSearch izni verilmedi
+Solvent Autonomous Treasury dashboard	cli	BAGLAMSIZ	-	hizmet solvent.finance (SaaS, resmi CLI/MCP/SDK bulunamadi); gh search bos/limit, curl ana sayfa bos; gh:ianalloway/solvent-agent baska urun (Solana rent), kurulmadi
+VideoSOS 2	cli	BAGLAMSIZ	-	acik kaynak masaustu video studyosu (OpenRouter/fal/Runware, multitrack) ama repo adi bulunamadi; gh search 'videosos' yalniz alakasiz 0 yildizli repolar, npm videosos-2 404, winget yok; limit nedeniyle ek arama yapilamadi
+XYN Motion Studio	cli	BAGLAMSIZ	-	Sony mocopi ile mobil mocap uygulamasi (OCR bozuk); gh search bos, winget yok; limit nedeniyle ek arama yapilamadi
+Headcount	plugin	BAGLAMSIZ	-	video De2yzLsHIcw erisilemiyor (unavailable), BAGLAM ad-iskeleti; gh: bluewave-labs/Headcount HRM uygulamasi (SaaS degil skill, zaten klonlu C:/Projeler/_araclar/v); npm headcount SEO araci alakasiz
+Sendify	cli	BAGLAMSIZ	gh/npm aramalari	video erisilemez; GH adaylari ilgisiz (staj yarismasi, sohbet servisi), npm sendify bildirim kutuphanesi; lojistik sirketi, resmi MCP/CLI yok
+Limo Opus Car	plugin	BAGLAMSIZ	LimoLab (MIT dendi)	gh search repos/code, users/limolab (0 repo): bulunamadı; WebSearch izni verilmedi, resmi site doğrulanamadı
+BookBounty Chrome extension	plugin	BAGLAMSIZ	video JrFZ_ky7AzE; gh TheWicklowWolf/BookBounty (Readarr/LibGen, alakasiz)	KDP icin yorum alma sitesi, resmi MCP/CLI/SDK yok; karsilikli yorum takasi Amazon politikasina aykiri oldugu icin esdeger skill yazilmadi
+Reverse Anything Agent	plugin	BAGLAMSIZ	-	Videoda yalniz top-30 Claude plugin listesinde ad geciyor (DfDvhU7opmg); gh search 'reverse anything agent' bos, npm reverse-anything-agent 404; islev bilgisi yok.
+Supaste	cli	BAGLAMSIZ	-	Pano yöneticisi diye tanımlı ama gh supaste: 3 sıfır yıldızlı alakasız repo, npm 404; ürün kaynağı bulunamadı; video Deu24KoDMx4
+TTS Generator	cli	BAGLAMSIZ	-	Jenerik ad, bağlam boş; gh/npm alakasız; işi yapan kurulu skill'ler zaten var: gemini-flash-tts-ses-uret, kokoro-deepinfra, voiceover-maker
+3D Property Configurator	cli	BAGLAMSIZ	-	Önceki turda gh/npm 0 uygun sonuç, bağlam boş; ticari yapılandırıcı ürün adı
+Ergify	plugin	BAGLAMSIZ	video:DfSqjuMvgvz,DfSvGGrPLqr	Yalniz ad geciyor (UI-UX Pro Max/Impeccable ile listede, muhtemelen OCR bozuk adi); gh search ergify bos, npm 404, Instagram yt-dlp giris istiyor (aciklama alinamadi)
+Stock Analyzer	cli	BAGLAMSIZ	gh/npm: stock-analyzer aramalari	Ad jenerik; tek eslesen kayit ihVwU9usxgQ (RocketSim iOS ag izleyici videosu, 'stocks uygulamasi' demo metni) alakasiz; npm stock-analyzer E404, gh eslesme kaniti yok. Islev zaten kurulu: xvary-stock-research, stock-snapshot
+Umachi	cli	BAGLAMSIZ	video Dcw20sWpLgs (Chase AI top-10 repo)	Transkript: "AI ajanlarını çekirdek altyapı yapan özel Linux dağıtımı"; gh search repos umachi / "agent-native linux distro" / "linux distribution AI agents core infrastructure" / agent OS: eşleşme yok (umachimi-id Uma Musume modu alakasız; resident 0★ doğrulanamadı); gh hız sınırı doldu, WebSearch izni verilmedi; yazım muhtemelen ASR hatası
+UMG	cli	BAGLAMSIZ	-	Unreal Motion Graphics = Unreal Engine UI çerçevesi, ayrı araç değil; npm umg paketi "User manager for git" alakasız; videoda (-o8hT175bHI/a4rdunCvT3o) yalnız Reallusion bağlamı
+UMG/CommonUI	cli	BAGLAMSIZ	-	Unreal Engine UI eklentisi (CommonUI) motor bileşeni; ayrı kurulabilir araç yok; npm/gh eşleşme yok
+WebUtility	cli	BAGLAMSIZ	-	video DeTqN3uEidC erisilemez (unavailable); gh search: yalniz Unity/.NET kutuphaneleri, npm 404; yalniz bilesen listesinde ad geciyor, urun belirlenemedi
+GOATBOTX	skill	BAGLAMSIZ	Dd1j5HMCKIa (Instagram, 'cok yakin')	Turk icerik ureticisinin yayinlanmamis urun lansmani (GOAT STARTER VENTURES: GOATBOTX/DESIGNER/CARROUSELSX); aciklama 'cok yakinda', transkript yok, ekran OCR bozuk, islev cikarilamadi. gh search goatbotx: ilgili repo yok (goatbotx/goatbot kripto bot, ilgisiz).
+Test Engineer	skill	BAGLAMSIZ		DcQqOxezCkd aciklamasi: tasarimcilar icin 3 web sitesi; 'ter kit.contestengineered with' OCR parcasi, test muhendisligiyle ilgisiz. gh/npm 'test-engineer' aramalari: yalniz mulakat/pentest repolari; craftkit adayi icerik kaniti yok
+HixView	cli	BAGLAMSIZ	-	BAGLAM bos; gh search repos hixview (tek: Reality-out/hixview Spring yan proje), npm 404, pip yok, hixview.com yanit yok
+Keyloop	cli	BAGLAMSIZ	-	ticari otomotiv DMS SaaS; resmi MCP/CLI/SDK yok (gh/npm/winget arandi: publicdomain/keyloop tus dongusu alakasiz); videoda yalniz ad
+Kinect	cli	BAGLAMSIZ	-	donanim (cihaz yok); Azure-Kinect-Sensor-SDK/libfreenect cihaz gerektirir, kurulamayan; npm kinect 0.3.0 deneysel
+Kula	cli	BAGLAMSIZ	-	videoda yalniz ad (sizan API anahtari ornegi); c0m4r/kula Linux sunucu monitoru ilgisiz, Windows'ta calismaz
+CheckGPT	cli	BAGLAMSIZ	-	N3zTn2Q1spI: Prompt Master videosunda "ChatGPT veya Cursor gibi araclarda" cumlesinin yanlis duyulmasi; ayri arac yok; Prompt Master skill'i ~/.claude/skills/prompt-master kurulu; gh/npm aramalari (liuzey/CheckGPT makale kodu) ilgisiz
+HugoAI	cli	BAGLAMSIZ	-	video DX9ApC9gumN erisilemez (unavailable); gh: HugoAI-GIT/HugoAI (2 yildiz, Fransizca sohbet projesi, videoyla baglanti yok), Hteam121/HugoAi 1 yildiz bos, hugomod/hugoai 0; npm hugoai E404; yapilis kaydinda aciklama yok
+HumanAtlas	cli	BAGLAMSIZ	-	video Dd2dbtOPpv- erisilemez; kayitta yalniz ad gecer ('Interactive Education Products' maddesi); gh adaylar 0 yildiz aciklamasiz (UltrasoundSonicBoom/HumanAtlas vb.); npm humanatlas E404
+HyperOS 3	cli	BAGLAMSIZ	-	Xiaomi mobil isletim sistemi, kurulacak arac degil; gh adaylari port/root rehberleri (toraidl/HyperOS-Port-Python vb., cihaz flas araci) - istenmeyen/riskli; npm hyperos-3 E404
+Replet	cli	BAGLAMSIZ	-	BAGLAM yok; GH/npm replete(ClojureScript REPL) alakasız; denenen: gh search, npm view replet
+Replyme	cli	BAGLAMSIZ	-	video DX9ApC9gumN erişilemez (unavailable); GH 0 yıldız alakasız, npm yok
+Retention Doctor	cli	BAGLAMSIZ	-	video Dd9jX-YtWL2 bağlamı yok; shadow1420/retention-doctor 0 yıldız açıklamasız; kurulmadı
+Shadow Work Journal	cli	BAGLAMSIZ	-	CZgZmPd-ETY: pazarlama videosunda 70M izlenen reklam ornegi olarak gecen basili kitap, yazilim degil; GH adaylari 0 yildizli rastgele uygulamalar; aramalar: gh search repos, npm view (E404), video transkripti
+sweetgreen	cli	BAGLAMSIZ	gh/npm/winget arandi	restoran markasi (musteri logosu listesi); resmi MCP/CLI/SDK yok; emacs/cis191 repolari ilgisiz
+Pixel Me	cli	BAGLAMSIZ	-	alinti yalniz 'Got a digital mascot? Pixel Me / Made with Higgsfield' ekran yazisi; gh search 0; npm pixel-me 2021'de kaldirilmis; Higgsfield skill'leri zaten kurulu
+Pixo Studio	cli	BAGLAMSIZ	-	ticari 24 saatte web sitesi hizmeti, yorum+DM akisi; gh/npm/winget yok; kamuya acik kaynak yok
+Takvim	cli	BAGLAMSIZ	-	genel Turkce kelime; video DQ4sA5rjI8b iOS 26 duvar kagidi/kilit ekrani, takvim araci degil; gh/npm adaylari ilgisiz
+DesignPilot	cli	BAGLAMSIZ	-	video DVnNflYAN4_ erisilemez (yt-dlp unavailable); alintida yalniz ad, ekran metni sahibi belirsiz; gh adaylari 0 yildiz (ZhentongL/designpilot PM araci, mdasif-x1) birebir dogrulanamadi; npm 404
+gpt 2.5	cli	BAGLAMSIZ	-	Videoda (J4oygRI6mN0) yalniz karsilastirma icinde model adi geciyor; resmi arac yok, gh/npm aramalari yalniz 3. parti API yeniden saticilari verdi; gorsel uretim icin gpt-image-2-style-library skill'i zaten kurulu
+IG TV	cli	BAGLAMSIZ	-	Instagram icerik formati, arac degil; gh/npm aramalari alakasiz indirici ve RN sablonu verdi
+Image AI	cli	BAGLAMSIZ	-	Genel ad (DetJ4SJgGuv); OlafenwaMoses/ImageAI agir TF/torch kutuphanesi, videodaki urun oldugu dogrulanamadi; npm image-ai kaldirilmis
+Telemachus	cli	BAGLAMSIZ	-	video Ddqym0VAqzU erisilemez (unavailable); tek ad eslesmesi KSP telemetri modu (KSP-Telemachus) ilgisiz, thgibbs/telemachus 1 yildiz; gh search 'telemachus agent', npm 404; kurulmadi
+OBI	cli	BAGLAMSIZ	-	gh search/npm view: obi=object builder (alakasız), obico/obi-sync farklı ürün; video DTabXgXDfA4 YouTube'da erişilemiyor (unavailable), hakem 'belirsiz'. Aramalar: gh repos, npm obi, ON_ARAMA.
+Old Roll	cli	BAGLAMSIZ	-	Video DKUuw1iIRSJ erişilemiyor; ad genel; gh/npm 'old-roll' sonuç yok (ON_ARAMA: alakasız rolldown/Unity). Aramalar: gh repos, npm, BAGLAM kategori mobil/ipucu yok.
+FluidMeet	cli	BAGLAMSIZ	-	gh search yalniz 0-1 yildiz ogrenci projeleri, npm fluidmeet 404, video DeumBWoFWks YouTube'da erisilemiyor (unavailable), baglamda link/ekran metni yok
+Lama3	cli	BAGLAMSIZ	-	Llama 3 yazim hatasi/model adi (DZI1ok5Ss4b); npm lama3 yok, gh aramasi alakasiz; arac degil
+LANDR	cli	BAGLAMSIZ	-	Video DdCUfgfOb_5 selfhosted dosya yoneticileri listesi, LANDR OCR bozulmasi; LANDR SaaS'in resmi CLI/MCP'si yok; winget'te yalniz LANDrop (alakasiz); npm landr web sitesi uretici (alakasiz)
+Lantern	cli	BAGLAMSIZ	-	Dd8pE6DgjVC: videocunun kendi Claude Code oturum notu ('Lantern tarafinda kaynaginiz bu makinede'); winget'te Lantern VPN yok (yalniz msstore Lantern Files), gh yalniz Lantern.proxy 1 yildiz alakasiz
+LaunchKit	cli	BAGLAMSIZ	-	DcvkRl6j2ux: kalem awesome-design-md videosunda reklam afisinde ('Launchkit gives your AI coding assistant a complete working product'); EveryFeed ile iliskili, kamuya acik repo bulunamadi (gh/DDG; sonra gh rate limit); LaunchKit/LaunchKit Rails sunucusu zaten klonlu C:/Projeler/_araclar/v
+Launchpad	cli	BAGLAMSIZ	-	DbxcRQLjS9T: GoHighLevel CRM menu ogesi (Launchpad) ve macOS baslaticisi; kurulabilir ayri urun yok; npm launchpad tarayici baslatici alakasiz
+CodeCodex	mcp	BAGLAMSIZ	-	ekran metni bozuk (CodeCodex or any AI agent with MCP install them for you); gh/npm adaylari ilgisiz; islev (bilesenleri MCP ile ajana kurdurma) shadcn MCP ile zaten kurulu (claude mcp get shadcn)
+Consilio	cli	BAGLAMSIZ	-	yalniz alintida ad geciyor (Relativity/Everlaw ile e-discovery konnektorleri); video DYd19cHDBaH erisilemez; gh search repos consilio ediscovery / consilio mcp: sonuc yok; npm consilio = ilgisiz tasarim sistemi; ticari SaaS, resmi MCP/CLI bulunamadi
+DriveBook	cli	BAGLAMSIZ	-	Video erisilemez; winget DriveBook yok; gh adaylari 0 yildiz ilgisiz (Qesava/DriveBook, rbieniek/drivebook); npm drivebook yok
+Dynamics Modeling Tool	cli	BAGLAMSIZ	-	Video De8BW-1Rsqr erisilemez; genel ifade (hakem: 3D simulasyon / TradeMaster trading arasi celiski); gh adaylari 0 yildiz; npm yok
+EAP	cli	BAGLAMSIZ	-	Video DdSaxEKjhg_ erisilemez; kisaltma belirsiz (EAP protokol/JBoss EAP); gh: eaphammer (saldiri araci, istenmez), jboss quickstarts ilgisiz; npm eap bos paket
+guac	cli	BAGLAMSIZ	video D7BzTxVVMuw (AI Engineer Summit, 8 saatlik konusma)	transkriptte tek gecis: "didn't believe it until llama... mol... guac came out... deep SE" = acik model dalgalari, ASR hatasi (buyuk olasilikla Qwen/GLM); guacsec/guac ve apache guacamole ilgisiz; npm guac bos 0.0.0; aranan: gh search, npm view, transkript baglami
+HackGuardian	cli	BAGLAMSIZ	WP yonetim cubugunda gorunen eklenti (kare 0:14, kullanilmadi)	api.wordpress.org eklenti aramasi 0 sonuc; GH adaylari 0-1 yildizli ilgisiz; npm E404; videoda islevi anlatilmiyor
+VisualARP	cli	BAGLAMSIZ	-	video DbzttxfNxjK erisilemez (unavailable); gh search: kalwalt/visualARPoetry baska urun (WebAR sanat), npm 404, hakem 'Belirsiz arac'
+VMake AI	cli	BAGLAMSIZ	vmake.ai	Ticari web SaaS; resmi CLI/MCP/SDK yok, npm 404, winget yok, gh'ta yalniz vaka calismasi reposu; video baglami yok
+Softaculous	cli	BAGLAMSIZ	-	Ticari hosting paneli otomatik yukleyicisi; sunucu tarafi, hosting hesabi gerekir, kamuya acik CLI/MCP yok, winget/npm yok; gh adaylari ucuncu taraf sarmalayici/ilgisiz; video 65ALoG4S4mU ucretsiz hosting rehberi
+SolEngine	cli	BAGLAMSIZ	-	Video erisilemez; hakem: MiniMax-H3 hizlandirma (AI video); gh adaylari (Godot/oyun motoru) ilgisiz, npm 404
+Easyco	cli	BAGLAMSIZ	-	BAGLAM bos; gh search EasyConnect/EasyBuild/easycontrol ilgisiz, npm easyco 404, winget Easyco yok (EasyConnect=VPN), video acik degil
+VEGO	cli	BAGLAMSIZ	-	DeJxYRblNR2 tasarim araclari carousel'inde bulanik OCR'da yalniz ad (TypoTab ile yan yana, 'all in one assistant'); gh/npm adaylari alakasiz (vego-canvas); WebSearch izni verilmedi
+VeoStudio	cli	BAGLAMSIZ	-	DVQd446DxqG reel'inde yalniz ekran metni; kalem anlatilmiyor; gh adaylari 0 yildizli kopya, npm 404
+Vicon	cli	BAGLAMSIZ	-	Yalniz karsilastirma ('Vicon or OptiTrack is $10.000+', 7v4kvH2CTkk); mocap donanimi, kurulabilir arac yok; npm 'vicon' alakasiz
+SLAPI	cli	BAGLAMSIZ	DWeYUnHCOjn (Oğuzhan Karagöz Reels)	Videoda laptopa vurunca inleyen/USB takılınca ses çıkaran uygulama; adı kaynak linki yok. En yakın açık kaynak taigrr/spank (MIT, 5k yıldız) yalnız Apple Silicon ivmeölçer (macOS) — bu makine Windows, kurulamaz. winget search slapi: paket yok; gh search repos slapi: hız sınırı, slapmac/spank sonuçları Mac'e özgü
+SmartGraphics	cli	BAGLAMSIZ	video DemgZ8DoY3F	Adobe alternatifleri karuseli: InDesign karşılığı 'DesignCraft' altında @smart.graphicss etiketi; ürün/repo/paket yok (npm 404). Açık kaynak InDesign alternatifi Scribus: winget Scribus.Scribus 1.6.6 mevcut ama videodaki ürün değil; Ömer isterse UYGULAMA-ONAY
+VO3	cli	BAGLAMSIZ	-	BAGLAM boş; gh vo3 adayları 0-3 yıldız alakasız, npm vo3 404; olası VEO3 yazımı (veo-3 ve scenario-veo skill zaten kurulu) ama kanıt yok
+Vrlo	cli	BAGLAMSIZ	-	BAGLAM boş; gh 0 sonuç, npm vrlo 404, adaylar VR locomotion ödev repoları
+Primer	cli	BAGLAMSIZ	-	video DX3iYGwM6Di erisilemiyor (unavailable); hakem 'Motion web animasyon kutuphanesi' dedi ama aday eslesmesi yok; gh: system-design-primer, jekyll primer; npm primer = GitHub CSS; kurulmadi
+Opus 5 High	cli	BAGLAMSIZ	-	model+efor etiketi (Claude Opus 5, high effort), arac degil; gh/npm aramalari 0 yildizli ilgisiz repolar; video DeAYuSDIweJ LiquidTrade/QuiverQuant ticaret ajani anlatiyor
+OrbitCRM	cli	BAGLAMSIZ	-	video DVnNflYAN4_ (Draftly 3D site uretici, ticari SaaS, kaynak yok) cikti demosu olabilir; gh aramasi bos, npm 404; kamuya acik kaynak yok
+IronCoding	cli	BAGLAMSIZ	-	Kanal/marka adi; video erisilemez (yt-dlp unavailable); aramalar: gh search ironcoding (adaylar IronCode OpenCode fork KSD-CO, castor, ironcodeio/site - ad birebir degil), winget/npm sonuc yok; GitHub kotasi doldu
+Z Shale	cli	BAGLAMSIZ	-	BAGLAM bos; aramalar: gh (ZpdicShaleian sozluk uygulamasi, smit4k/zed-shale renk semasi) iliskisiz, npm 404; hangi urun oldugu belirlenemedi
+Processor Registry	cli	BAGLAMSIZ	-	genel terim; video DbsM7RMBSzo erişilemez; gh/npm aramaları yalnız Erlang gproc/syn, npm 404; ürün kimliği çıkarılamadı
+Propoland	cli	BAGLAMSIZ	-	video elOexRIdA4c (Claude Code eğitimi) açıklamasında geçmiyor; GH sonuçları 0 yıldızlı alakasız repolar, npm 404
+Prospector	cli	BAGLAMSIZ	-	video DeohAJhNMw1 erişilemez; bağlam "örnek oturum adı"; GH prospector-dev Python linter/ZMK farklı ürünler; lead bulma için kurulu coreyhaines-prospecting ve prospect-research-compiler skill'leri var
+Zephyr	cli	BAGLAMSIZ	Transkriptte sadece ekran-OCR gürültüsü var ("Zephyr","iZephyr.hg","eZephyrhg" - başka bir UI metninin yanlış okunmuş hali); video 7XhX8P0ebEU konusu Telegram botlu ajan zinciri, Zephyr adlı hiçbir ürün/CLI anılmıyor	-	docs/video-tarama/derin/7XhX8P0ebEU.json OCR karesi 0002/0009.jpg; gh search zephyrproject-rtos/zephyr bir RTOS kaynak ağacı, kurulacak CLI değil
+OpenAI Responses API	cli	BAGLAMSIZ	-	BAGLAM'da sadece kategori satırları var, video/ekran bağlamı yok; "Responses API" OpenAI'ın bir API özelliği, kurulacak bağımsız bir CLI/ürün değil (denenen: gh search openai-responses-starter-app bir örnek proje, ürünün kendisi değil)
+soma analyze	cli	BAGLAMSIZ	-	Alintida yalniz ad geciyor (SOMA'nin soma build/analyze/render komutlari); gh 'soma analyze' ve 'soma agent cli' bos/ilgisiz (SomaNews 0 yildiz), npm soma-analyze 404; video Devb42_CIpc erisilemez
+SparkArena	cli	BAGLAMSIZ	-	Yalniz alinti: recipe model: alani HF org id olmali; kamuya acik CLI/repo yok (gh adaylari 0 yildiz demo/sonuc), npm 404; video DeyxY_PS4JW erisilemez
+Pryzm	cli	BAGLAMSIZ	video DdWzc45k8wY	Tasarım galerisi karuselinde (3116 site; Agency/Culture/Software kategorileri) 'Pryzm · Software' yalnız site örneği olarak geçiyor; araç/ürün değil. gh/npm: ruesandora/Pryzm kripto testnet, npm pryzm 'reserved' - alakasız.
+Pserve	cli	BAGLAMSIZ	video wvV-kgc6krI (TestSprite vibe-coding akışı)	Videoda 'Pserve' adı geçen bir araç yok (ekranda 'Use Vercel's MCP server' gibi OCR bozulması olası). gh/npm: pserve 0.0.2 boş paket, P2PServer/PServerCMS alakasız. Vercel MCP ayrı kalem.
+PUBG Mobile	cli	BAGLAMSIZ	video DfPwDJPj0dz	Yalnız mobil oyun türü örneği olarak anılıyor (Call of Duty Mobile, Free Fire, PUBG Mobile...). Araç değil, oyun; gh adayları ESP/hile repoları - ZARARLI/istenmeyen, kurulmadı.
+Capd	cli	BAGLAMSIZ	-	Video Dd4UPS4gD8Z erişilemez (unavailable). Önceki turda macOS yerel yakalama uygulaması (cihaz üstü OCR kayıt arama) denmişti; gh/npm/winget'te eşleşen ürün yok (seL4/capdl, CapDec, CAPD alakasız; winget yalnızca MicaPDF). Resmi kaynak doğrulanamadı.
+Mokopi	cli	BAGLAMSIZ	-	Video 5G7_mEsdhNo Reallusion Video Mocap incelemesi, aciklamada Mokopi yok; gh search repos mokopi (kafe/POS siteleri), gh search code, npm 404; winget yok; WebSearch izin verilmedi
+motif	cli	BAGLAMSIZ	video VeOU0FnTjjc,zp13W8z6WQM (Tripo/3B doku)	gh/npm adayları ilgisiz (iOS stil, JS pattern); YouTube açıklamaları ürün linki vermiyor; WebSearch izni reddedildi
+rig	cli	BAGLAMSIZ	-	video 4xGKY7-PrBI Cascadeur (3D animasyon) sohbeti; "rig" burada karakter rigging genel terimi, arac degil; 0xPlaygrounds/rig (Rust LLM kutuphanesi), npm rig (barepipe), rigdev/rig ilgisiz; gh search+npm view+yt-dlp aciklama denendi

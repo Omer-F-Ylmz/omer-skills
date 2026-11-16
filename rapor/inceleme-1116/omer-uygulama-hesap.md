@@ -1,0 +1,214 @@
+# Ömer — uygulama ve hesap listesi (915 inceleme, 16 Kas)
+
+Bunları sen kuruyor/açıyorsun. Güven: y=yüksek o=orta d=düşük.
+
+## UYGULAMA-ONAY
+- /tidewell [o] — https://apps.apple.com/app/id6788731790 — Tidewell: Tide Times & Chart, iOS/Apple App Store uygulamasi; Windows surumu yok.
+- Acculips [o] — https://www.reallusion.com/iclone/lipsync-animation.html — Reallusion iClone'un AccuLips ses-dudak senkron ozelligi (ticari, iClone gerekir).
+- ActorMIXER PRO [y] — https://www.reallusion.com/character-creator/actor-mixer/ — Reallusion'ın Character Creator eklentisi (ActorMIXER / ActorMIXER Pro, HD tarama kafa karıştırma ve rastgele yüz üretimi), ücretli, ücretsi
+- AdBlock [o] — https://chrome.google.com/webstore/detail/adblock/gighmmpiobklfepjocnamgkkbiglidom — Tarayıcı reklam engelleyici eklentisi; videoda hangisi kastedildiği belirsiz (AdBlock / Adblock Plus / uBlock Origin).
+- Adobe Lumetri Color [o] — https://www.adobe.com/products/premiere.html — Premiere Pro icindeki renk duzeltme paneli; ayri urun degil, Premiere gerektirir.
+- Arnold [y] — https://www.autodesk.com/products/arnold/overview — Autodesk Arnold ticari (abonelikli) render motoru; Maya/3ds Max/Houdini/Cinema 4D eklentileriyle, ucretsiz surum yok.
+- atGPT masaüstü uygulaması. [o] — https://openai.com/chatgpt/download/ — Ses tanima hatasi: 'ChatGPT masaustu uygulamasi'; OpenAI'in resmi Windows uygulamasi (tum kullanicilara ucretsiz acik).
+- Breathly [o] — https://github.com/mmazzarolo/breathly-app — Acik kaynak React Native nefes egitimi uygulamasi; videodaki adla eslesmesi dogrulanamadi.
+- Bucket UI [o] — https://bucketui.com — Mac/Windows/Linux icin S3 bucket yonetim masaustu GUI istemcisi, temel plan ucretsiz.
+- Call of Duty Mobile [y] — https://www.callofduty.com/mobile — Activision mobil oyunu (Android/iOS), gelistirme araci degil
+- Capd [y] — https://github.com/jamiedavenport/capd — MIT lisansli, yalnizca macOS yerel yakalama + tam metin/OCR arama uygulamasi (capd CLI'li, site capd.jxd.dev); Windows'ta calismaz.
+- Citrix [o] — https://www.citrix.com/downloads/workspace-app/ — Ticari sanal masaustu/uygulama erisim istemcisi (Citrix Workspace)
+- Clash Royale [y] — https://supercell.com/en/games/clashroyale/ — Supercell mobil oyunu, arac degil
+- Claude uygulaması [y] — https://claude.com/download — Anthropic'in resmi Claude masaustu uygulamasi (winget id dogrulandi); Ömer'de zaten kurulu.
+- Clubhouse [y] — https://www.clubhouse.com — Sosyal sesli sohbet mobil uygulamasi, AI/gelistirme araci degil.
+- collision penetration cleaning [y] — https://cascadeur.com — Cascadeur animasyon yazilimindaki 'Collision Penetration Cleaning' ozelligi; karakter parcalarinin birbirine girdigi kareleri otomatik duzel
+- Entropic [o] — https://github.com/dominant-strategies/entropic — qu.ai Entropic: OpenClaw'i tek tikla kuran, Docker sandbox ve sifreli kasa kullanan acik kaynak yerel AI ajan masaustu uygulamasi.
+- Everything [o] — https://www.voidtools.com/ — voidtools Everything: Windows icin anlik dosya adi arama uygulamasi; videodaki kullanimla eslesmesi kanitsiz.
+- Haven [d] — https://haventerminal.com/ — Claude Code oturumlarini Mac ve uzak sunucularda yoneten terminal uygulamasi (acik kaynak yalniz daemon: github.com/christiansafka/haven-dae
+- Kindle [o] — https://wingetly.io/apps/amazon/kindle — Amazon Kindle masaustu okuyucu uygulamasi.
+- LINE [o] — https://wingetgui.com/apps/LINE-LINE — LINE mesajlasma uygulamasi masaustu surumu; videoda baglam yok.
+- Makope Pro [o] — https://electronics.sony.com/more/mocopi — Ses hatasi: Sony mocopi Pro Kit (giyilebilir tam vucut mocap sensor seti, mocopi mobil/PC uygulamasi ile); donanim, winget yok.
+- Microsoft Outlook [y] — https://www.microsoft.com/microsoft-365/outlook — Microsoft e-posta istemcisi, ticari uygulama.
+- Microsoft Visual Studio [o] — https://visualstudio.microsoft.com — Microsoft IDE (Community ucretsiz).
+- Microsplat [y] — https://assetstore.unity.com/packages/tools/terrain/microsplat-96478 — Unity terrain shading sistemi (Asset Store, ucretli moduller); Unity kurulumu gerekir.
+- Mokopi [y] — https://xyn.sony.net/en/apps/download/mocopi_pc — Sony mocopi mobil/PC mocap uygulamasi (yazim varyanti), donanim sensorlerine bagli.
+- Motion Layer [o] — https://www.reallusion.com/iclone/ — Reallusion iClone ozelligi; bagimsiz arac degil, iClone ticari.
+- Motion Modifier [o] — https://www.reallusion.com/iclone/ — iClone'daki Motion Modifier/Motion Director animasyon duzenleme ozelligi, bagimsiz arac degil.
+- Motion Trails [o] — https://www.reallusion.com/iclone/ — iClone ozelligi; bagimsiz arac degil.
+- Muse [o] — https://developer.meta.com/ai/products/muse-code/ — Meta'nin Muse Code kodlama ajani (Muse Spark modeli, macOS/Linux; Windows kurulumu dogrulanmadi, kapali kaynak, Meta hesabi gerekir).
+- My Ad Finder [y] — https://microsoftedge.microsoft.com/addons/detail/my-ad-finder/hhnkgpjfdidadkpapeldclhbffndhdjg — Facebook akisindaki reklamlari otomatik toplayip kaydeden ucretsiz tarayici eklentisi (reklam casusu/rakip arastirma).
+- myJio [o] — https://apps.apple.com/app/id1074964262 — Reliance Jio operatorunun mobil uygulamasi; Jio kullanicilarina ucretsiz Gemini AI Pro teklifi (Google ortakligi) bu uygulamadan alinir.
+- Nowtask [d] — https://apps.apple.com/us/app/nowtask/id6748883521 — Avi Shany'nin iPhone gorev yonetimi uygulamasi (sesli not, alt gorev, PDF disa aktarim); yalniz iOS, video baglami dogrulanamadi.
+- Old Roll [o] — https://apps.apple.com/app/id1570093460 — OldRoll - Vintage Film Camera, iOS/Android'de nostaljik film kamerasi mobil uygulamasi (video baglami dogrulanamadi, ticari); film gorunumu 
+- OptiTrack [y] — https://optitrack.com — Ticari hareket yakalama (mocap) donanim/yazilimi (Motive)
+- OrbStack [y] — https://orbstack.dev — macOS'a ozel hafif Docker/Linux VM uygulamasi; Windows'ta calismaz (Docker Desktop zaten kurulu)
+- pencil MCP [y] — https://www.pen.dev/downloads — Pencil (pen.dev) ajan-surumlu tasarim araci; .pen dosyasini MCP ile Claude Code'a acar (acik kaynak alternatif: ZSeven-W/openpencil, dogrula
+- PUBG Mobile [o] — https://www.pubgmobile.com — Mobil oyun (Windows'ta emulator gerekir); arac degil, oyun; hile repolari kurulmaz
+- Septem Agents Pack [y] — https://septimlabs.vercel.app/agents — Gerçek adı Septim Agents Pack: 10 Claude Code alt ajanı (Atlas, Luca, Canon...); 49 USD tek seferlik, repo özel ve davetle geliyor, ödeme on
+- soma analyze [o] — https://github.com/Kai-Jungsthoefel/SOMA — CadQuery ile parametrik 3D model tasarim masaustu uygulamasi (GPLv3); ajana soma build/analyze/render CLI komutlari sunar.
+- Supaste [y] — https://feedbagel.com/post/supaste — macOS icin yerel-oncelikli gorsel pano/ekran goruntusu gecmisi uygulamasi; Windows'ta kurulamaz.
+- TailNet [o] — https://tailscale.com — Tailnet, Tailscale'in ozel ag adi; kurulacak urun Tailscale (ad eslesmesi cikarim).
+- Templify [o] — - — Templify Video & Reel Maker iOS mobil ticari uygulamasi.
+- Toon Boom Harmony [y] — https://www.toonboom.com/products/harmony — Ticari profesyonel 2D animasyon yazilimi
+- Topaz [o] — https://www.topazlabs.com/ — Topaz Labs ticari AI video/foto yukseltme masaustu uygulamalari (baglam yok, en olasi urun)
+- TVPaint [y] — https://www.tvpaint.com — Ticari 2D animasyon uygulamasi (winget paketi dogrulanmadi).
+- Umachi [o] — https://github.com/basecamp/omarchy — Muhtemelen ASR hatasi: Omarchy (DHH'nin Arch+Hyprland dagitimi, AI ajan odakli anlatiliyor); Omer ayri Linux kurmayacak
+- UniFi [o] — https://ui.com/ — Ubiquiti ag donanimi ve UniFi Network yonetim yazilimi (donanima bagli)
+- Unreal Editor [y] — https://www.unrealengine.com/ — Unreal Engine editoru, Epic Games Launcher ile kurulur
+- Unreal Engine 5.0.2 [y] — https://www.unrealengine.com/ — Unreal Engine 5.0.2 surumu
+- Unreal Engine 5.4 [y] — https://www.unrealengine.com/ — Unreal Engine 5.4 surumu
+- Vicon Nexus [o] — https://www.vicon.com/software/nexus/ — Vicon'un ticari hareket yakalama yazilimi
+- Vocaloid [y] — https://www.vocaloid.com — Yamaha ticari ses sentezi yazilimi
+- VRED [o] — https://www.autodesk.com/products/vred/overview — Autodesk VRED ticari gercek zamanli 3D gorsellestirme yazilimi
+- VS Studio [o] — https://visualstudio.microsoft.com — Visual Studio yazim varyanti, Microsoft IDE (Community ucretsiz)
+- Webex [y] — https://www.webex.com — Cisco video toplanti uygulamasi
+- WebStorm [y] — https://www.jetbrains.com/webstorm/ — JetBrains JavaScript/TypeScript IDE (ticari, kisisel ucretsiz)
+- WeChat [y] — https://www.wechat.com — Tencent mesajlasma uygulamasi
+- whatRuns [y] — https://chromewebstore.google.com/detail/whatruns/cmkdbmfndkfgebldhnkbfhlneefdaaip — Bir sitenin kullandığı teknoloji, font ve renkleri gösteren ücretsiz Chrome/Firefox tarayıcı eklentisi (Wappalyzer benzeri).
+- Windows Video Editör [o] — https://clipchamp.com/en/windows-video-editor/ — Windows'un video editoru artik Microsoft Clipchamp; Store uygulamasi, winget msstore ID'si hafizadan, dogrulanmadi.
+- XD [d] — https://www.adobe.com/products/xd.html — Tek harfli kisaltma; en olasi anlam Adobe XD (UI/UX tasarim ve prototip uygulamasi, bakim modunda); baska arac eslesmedi.
+- XYN Motion Studio [y] — https://xyn.sony.net/en/products/xyn_motion_studio — Sony'nin mocopi hareket yakalama verisini duzenleyen/disa aktaran uygulama (xyn.sony.net, PC ve mobil indirme); winget kimligi dogrulanamadi
+- YandexNavi [o] — https://apps.microsoft.com/detail/9wzdncrfj432 — Yandex.Navi (Yandex Navigator) tuketici navigasyon uygulamasi, Microsoft Store/Android'de mevcut
+- ZModeler [y] — https://www.zmodeler3.com/ — Zanoza Software'in oyun modlama (GTA vb.) 3D modelleme programi, Blender icin Collada DAE import/export destegi var
+
+## HESAP
+- 3D arena [o] — https://huggingface.co/spaces/dylanebert/3d-arena — Hugging Face Space: image-to-3D modellerin insan oylamasiyla karsilastirildigi acik platform (Dylan Ebert); ucretsiz web, kurulum yok.
+- 3DJutsu [y] — https://higgsfield.ai/blog/higgsfield-3d-jutsu — Higgsfield'in 3D sahne/kamera acisi ozelligi (3D Jutsu).
+- @motion_so [o] — https://www.motion.so/ — Motion: motion design / video uretimi icin ajan SaaS, MCP destegi var.
+- AAlliAI [o] — https://www.alliai.com/ — Büyük olasılıkla ses tanıma hatasıyla 'Alli AI' (alliai.com), SEO otomasyonu ve AI arama görünürlüğü SaaS'ı.
+- ad pilot [d] — https://www.admetrics.io/allocate/ad-pilot — Admetrics Allocate icindeki Meta reklam butcesini saatlik otomatik yoneten ajan (21 gun deneme); video baglami belirsiz, alternatif acik kay
+- AI Influencer Studio 2.0 [y] — https://higgsfield.ai/ai-influencer — Higgsfield'in AI Influencer Studio ozelligi.
+- AI or Not [y] — https://www.aiornot.com/ai-image-detector — AI uretimi goruntu/ses tespit SaaS'i, API: detection.aiornot.com.
+- Allbaba Cloud [y] — https://www.alibabacloud.com — Yazim hatasi: Alibaba Cloud bulut hizmetleri; hesap/API anahtari gerekir.
+- App Check [y] — https://firebase.google.com/docs/app-check — Firebase'in uygulama butunlugu dogrulama servisi; Firebase hesabi gerekir.
+- AppConfig [y] — https://aws.amazon.com/systems-manager/features/appconfig/ — AWS Systems Manager AppConfig yapilandirma/feature flag servisi; AWS hesabi gerekir.
+- AskFramer [d] — https://www.framer.com/marketplace/components/ask-ai/ — Tam ad bulunamadi; Framer sitelerine 'Ask AI' bileseni/butonu ekleyen Framer marketplace bilesenleri (Ask AI, Ask AI Tools) en yakin esdeger
+- Augmer [d] — https://www.augmentcode.com — 'Augmer' dogrudan bulunamadi; en yakin ses varyanti Augment Code (Auggie CLI + Context Engine MCP), hesap girisi gerektirir.
+- AutoEdit [o] — https://autoeditai.net — Claude ile calisan Adobe Premiere Pro video duzenleme eklentisi (ucretli SaaS).
+- B Fiam Studio [d] — https://framia.converge.ai/ — Muhtemel ses varyanti Framia (AI video uretim platformu, avatar/sesli anlatim, sohbetle duzenleme); dogrudan 'B Fiam Studio' eslesmesi yok, 
+- Blurb [y] — https://www.blurb.com — Kitap/foto kitap basim ve self-publish web servisi (ucretli Print API var, resmi MCP/CLI bulunmadi).
+- BoardWise [o] — https://claude.com/marketplace/connectors/boardwise — Claude for Legal connector listesinde yer alan kurul/yonetim kurulu yonetim yazilimi, ticari hesap gerekir
+- BookBounty Chrome extension [o] — https://chromewebstore.google.com/detail/nlehcljakajojglejcgpbbhhgojdklco — Chrome Web Store'daki Book Bounty eklentisi (book-bounty.com) kitap yorum takasi onayi icin hesap gerektirir; ayri bir acik kaynak TheWicklo
+- Cana [d] — https://cana.build — Colate Ltd'nin AI ajan olusturma/yonetme platformu (waitlist, TS/Python SDK); videodaki 'Cana' bu mu yoksa Canva mi dogrulanamadi.
+- Celeris 1 Mignus [o] — https://artificialanalysis.ai/providers/celeris — Celeris Labs'in difuzyon tabanli hizli LLM'i Celeris-1 (OpenAI uyumlu API, gelistirici portali anahtari); 'Mignus' eki dogrulanamadi, acik k
+- chat GPD image 2.5 [y] — https://openai.com/index/introducing-chatgpt-images-2-5/ — 'ChatGPT Images 2.5' (OpenAI gorsel modeli; API: gpt-image-2.5-flare/sunburst, https://developers.openai.com/api/docs/models/gpt-image-2.5-f
+- ChatGPT 5.6 Luna [o] — https://developers.openai.com/api/docs/models/gpt-5.6-luna.md — OpenAI'in GPT-5.6 Luna modeli gercek ve ChatGPT'de ucretsiz kullanicilara aciliyor (onceki 'dogrulanamaz' duzeltildi); chatgpt.com hesabi ve
+- ChatGPT Plus [y] — https://chatgpt.com/#pricing — OpenAI ChatGPT Plus abonelik plani
+- ChatGPTPro [y] — https://chatgpt.com/#pricing — OpenAI ChatGPT Pro abonelik plani
+- Claude in Microsoft Foundry [y] — https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry — Claude modellerinin Azure/Microsoft Foundry uzerinden sunumu
+- Claude Platform on AWS [y] — https://platform.claude.com/docs/build-with-claude/claude-platform-on-aws — Anthropic'in yerel platformunu AWS hesabi uzerinden sunan hizmet
+- Claude Subscription [y] — https://claude.ai/upgrade — Claude Pro/Max abonelik planlari (Omer'de Max var)
+- Claude Team [y] — https://claude.com/pricing/team — Claude Team is plani
+- CodeFast [o] — https://codefast.com — Ticari kodlama öğrenme kursu platformu
+- Cognition [o] — https://cognition.ai — Devin'i yapan şirket (Cognition AI), ticari hesap gerekir
+- Cream 5.0 [o] — https://dreamina.capcut.com/ — Büyük olasılıkla ses hatası ile Seedream 5.0 (ByteDance görsel modeli; Dreamina/CapCut, BytePlus ve fal/Krea gibi aracılar üzerinden hesap/A
+- Dashverse [y] — https://dashversewebsite.pages.dev — Dashtoon'un yeni adi; AI kisa dizi/cizgi roman uretim sirketi (Frameo.AI, DashReels, ShortFree); API/MCP/CLI yok
+- Decagon [y] — https://decagon.ai — Kurumsal AI musteri destek ajani SaaS; Ömer'in kullanacagi acik kaynak arac degil
+- Doola [y] — https://doola.com — Yabanci kurucular icin ABD LLC kurulus/banka hesabi hizmeti; arac degil
+- Elegant Themes [y] — https://www.elegantthemes.com — Divi WordPress temasi (ticari); toplulukta Divi MCP: wordpress.org/plugins/diviops-agent
+- eraser [y] — https://www.eraser.io — Eraser.io AI diyagram araci; resmi MCP sunucusu ucretsiz katmanla var, Eraser hesabi (OAuth) gerekir.
+- exe.xyz [y] — https://exe.dev — exe.dev bulut servisinin VM alan adi (vmadi.exe.xyz); aylik abonelikle uzun omurlu VM/ajan calistirma, ssh exe.dev ile kayit gerekir.
+- Falaya [d] — https://fal.ai — Muhtemelen fal.ai (uretken medya API'si) icin ses tanima hatasi; Falaya adinda arac bulunamadi, arama sonuclari fal.ai'ye yonlendiriyor (FAL
+- Fay [o] — https://fal.ai — Buyuk olasilikla fal.ai (uretken medya API'si, resmi MCP relay'i var, giris /mcp ile tarayicidan); kesin kanit yok.
+- Forter [y] — https://www.forter.com — Ticari dolandiricilik onleme SaaS, merchant hesabi gerekir
+- FreeSSL [o] — https://www.sslforfree.com — Ucretsiz SSL sertifikasi veren web hizmetleri (SSL For Free, ZeroSSL); Windows'ta yerel ACME alternatifi win-acme (https://github.com/win-ac
+- Frontify [y] — https://www.frontify.com — Marka yonetim/brand guideline SaaS platformu
+- Gen Space [d] — https://genspace.pages.dev/ — GenSpace.ai: e-posta/takvim/dosya/ERP baglayan hosted AI calisma alani (deneme/erken erisim); ses varyanti Genspark da olabilir, belirsiz.
+- Genie [d] — https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/ — Google DeepMind Project Genie (Genie 3/4 world model) erken kullanici web erisimi; yerel kurulamaz. Alternatif Claude Code orkestrasyon repo
+- GitHub Education Benefits Application [y] — https://education.github.com/benefits — Ogrenci GitHub Education basvurusu (web formu, hesap gerekir)
+- GooeAiStudio [o] — https://gooey.ai/ — Gooey.AI: low-code AI orkestrasyon platformu (web SaaS, REST API); resmi npm/pip/MCP yok
+- Google Alert [y] — https://www.google.com/alerts — Google web servisi, hesapla kullanilir; kurulabilir arac degil
+- Google Excel [o] — https://sheets.google.com — Google Sheets (Excel karsiligi); Google Workspace CLI/skill (omer-google-workspace) zaten var
+- Google Images [y] — https://images.google.com — Google web servisi, hesapla kullanilir; kurulabilir arac degil
+- Google Maps Timeline [y] — https://timeline.google.com — Google Maps kisisel konum gecmisi, hesap ozelligi
+- Google One [y] — https://one.google.com — Google depolama/abonelik hizmeti
+- Google Play Store [y] — https://play.google.com — Google uygulama magazasi; arac degil
+- Google Translate [y] — https://translate.google.com — Google web servisi, hesapla kullanilir; kurulabilir arac degil
+- Google Travel [y] — https://www.google.com/travel — Google web servisi, hesapla kullanilir; kurulabilir arac degil
+- Google's new Omni flash model [y] — https://ai.google.dev/gemini-api/docs/models/gemini-omni-flash — Gemini Omni Flash: Google'in video uretim/duzenleme modeli, Gemini API ile (GEMINI_API_KEY zaten var)
+- Gpt 2.0 Image [y] — https://developers.openai.com/api/docs/models/gpt-image-2 — OpenAI gpt-image-2 gorsel modeli, API anahtari ile; kurulabilir arac degil
+- gpt 2.5 [o] — https://fal.ai/gpt-image-2.5 — Büyük olasılıkla OpenAI GPT Image 2.5 (Flare/Sunburst) görsel modeli; fal.ai veya OpenAI API anahtarıyla kullanılır (FAL_KEY zaten tanımlı),
+- GPT 2.5 Flare [y] — https://developers.openai.com/api/docs/models/gpt-image-2.5-flare — OpenAI GPT-Image-2.5 Flare gorsel modeli; OpenAI API, fal.ai, OpenRouter uzerinden ucretli erisilir (yerel kurulum yok).
+- GPT 2.5 Sunburst 2K [y] — https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md — Gercek ad GPT Image 2.5 Sunburst: OpenAI gorsel uretim modeli (API ve Higgsfield/runcomfy gibi platformlardan erisilir), kurulabilir arac de
+- Grock 4.6 [y] — https://docs.x.ai/developers/models/grok-4.6 — xAI Grok 4.6 modeli (Grok yazim hatasi), xAI API ile
+- Grock 4.7 [y] — https://www.crowdfundinsider.com/2026/09/312007-xai-launches-grok-4-7-for-longer-coding-and-knowledge-work/ — xAI Grok 4.7 (Eyl 2026), API ve GitHub Copilot uzerinden
+- H panel [o] — https://www.hostinger.com/support/1583483-comprehensive-guide-to-hpanel-at-hostinger/ — Hostinger'in hosting kontrol paneli hPanel; Hostinger hesabi gerekir (MCP/plugin: /plugin install hostinger@claude-plugins-official).
+- HackGuardian [o] — https://www.easywp.com/blog/wordpress-site-protector-hackguardian/ — Namecheap EasyWP hosting'in dahili WordPress koruma ozelligi; bagimsiz eklenti degil
+- Haro [o] — https://www.sourceofsources.com — HARO (Help A Reporter Out) halefi Source of Sources, ticari SaaS; resmi MCP/CLI yok
+- Haylu [o] — https://hailuoai.com — Muhtemelen MiniMax Hailuo AI (gorsel/video uretim, web SaaS); yusstech/haylu ilgisiz
+- ID.me [o] — https://www.id.me — Ogrenci/asker/saglik calisani indirimi icin kimlik dogrulama servisi, web hesabi gerekir; arac degil ama gercek bir SaaS (Turkiye'de kullani
+- IdentityPlatform [o] — https://cloud.google.com/identity-platform — Google Cloud Identity Platform: musteri kimlik dogrulama (CIAM) bulut servisi, Firebase Auth tabanli.
+- Images 2.0 [o] — https://openai.com/index/introducing-chatgpt-images-2-0/ — OpenAI ChatGPT Images 2.0 (gpt-image-2) gorsel uretim modeli, ChatGPT/API uzerinden ucretli-hesapli.
+- Kestrel Platform [o] — https://usekestrel.ai — Kestrel (YC R4u): duz Ingilizce tarifi deterministik platform muhendisligi is akislarina ceviren SaaS; CLI, Python SDK ve MCP sunucusu sunuy
+- Keyloop [o] — https://www.keyloop.com — Ticari otomotiv DMS/yazilim SaaS; acik kaynak CLI/MCP yok.
+- LANDR [y] — https://www.landr.com — LANDR: yapay zeka mastering, dagitim ve isbirligi SaaS'i; ayrica ucretli mastering API'si (landr.com/pro-audio-mastering-api), resmi MCP/CLI
+- Lev8 [o] — https://lev8.com/ — Lead generation/outreach icin AI platformu (freemium, API, Salesforce/HubSpot/Slack entegrasyonu).
+- Martini [o] — https://martini.art — Martini (martini.art): YC destekli profesyonel AI video/film seti araci (kamera hareketi, sahne kontrolu); web SaaS.
+- Meet [o] — https://meet.google.com — Google Meet gorusme SaaS; hesap gerekir.
+- Merchant API [o] — https://developers.google.com/merchant/api — Google Merchant Center API; Google hesabi/OAuth gerekir.
+- Merlin [d] — https://chromewebstore.google.com/detail/merlin-ask-ai-to-research/camppjleccjaphfdbohjdohecfnoikec — Merlin AI: cok modelli AI sohbet Chrome eklentisi/SaaS; videodaki baglam bilinmiyor, ayni adli baska araclar da var (Tray Merlin Agent Build
+- Meta AI [o] — https://www.meta.ai — Meta tuketici asistani; resmi CLI/MCP yok, hesap ile kullanilir.
+- Meta API [y] — https://developers.facebook.com/docs/marketing-api — Meta Graph/Marketing API; gelistirici uygulamasi + access token gerekir (resmi Meta Ads MCP/CLI baglayicilari da var).
+- MOCAP STUDIO [o] — https://www.futuretools.io/tools/quickmagic — Ekran basligi; anlatilan arac QuickMagic AI (videodan hareket yakalama web SaaS).
+- MovePro [y] — https://www.move.ai/move-pro — Move AI'in cok kameralı markersiz mocap urunu; SaaS, hesap/kredi gerekir.
+- netomi [y] — https://www.netomi.com — Kurumsal agentic musteri hizmetleri (CX) yapay zeka SaaS platformu; acik kaynak/CLI/MCP yok, satis uzerinden hesap gerekir.
+- Nim Video MCP [d] — https://nim.video — Nim Video 25+ modelli (Veo 3, Kling) freemium video uretim platformu; MCP'si dogrulanamadi, NVIDIA NIM MCP (github.com/liewcc/NIM_MCP) video
+- Notly [d] — https://notly.page — Markdown not + gorev + gunluk uygulamasi, Claude MCP baglayicisi var, web/Windows, 6 USD/ay (14 gun deneme); video baglami dogrulanamadi, ay
+- OpenAI Responses API [y] — https://platform.openai.com/docs/api-reference/responses — OpenAI'in agent/arac cagrisi API'si; OPENAI_API_KEY gerekir
+- Optic Lab FX [o] — https://superhivemarket.com/products/opticlab — Superhive'da gigirenders'in 15 dolarlik Blender efekt araci (blur, data points, patterned glass, surface ripple; GPL-3.0); ucretsiz video es
+- oVideo [o] — https://www.producthunt.com/products/ovideo-io — ovideo.io: script/prompttan sesli, stok goruntulu, altyazili dikey kisa video (Shorts/TikTok/Reels) ureten AI video SaaS; resmi site url'si 
+- Parallel [o] — https://docs.parallel.ai/integrations/mcp/quickstart — Parallel.ai web arama/arastirma API'si ve MCP sunucusu (Desktop'ta Parallel Search zaten bagli); CC icin URL dokumandan dogrulanmali
+- PersonVue [y] — https://www.pearsonvue.com — Pearson VUE sinav kayit/sinav platformu, yazilim araci degil
+- PitchBook MCP [o] — https://website.claude.com/connectors/pitchbook — PitchBook'un Claude baglayicisi/MCP'si; ticari PitchBook aboneligi gerekir
+- PZERO [d] — https://pzero.studio/ — Yapay zeka kredilerinin alinip satildigi iki tarafli pazar yeri (alicilara en az %20 indirim); browser-use commit satiri baglami ile uyumu d
+- RCO Vision [d] — https://www.rokoko.com/products/vision — Olasi ses hatasi 'Rokoko Vision': webde calisan AI hareket yakalama araci, Starter planda ayda 30 sn ucretsiz, hesap gerekir.
+- Render Layers [d] — https://help.omi.so/en/articles/16012154-render-layers-generate-your-renders-split-into-layers — Omi (omi.so) 3D/AI render urununde render'i PNG/PSD katmanlara ayiran ozellik (Advanced Export aboneligi gerekir); Blender'daki genel teriml
+- Replet [o] — https://replit.com — Ses varyanti: Replit (AI Agent ile uygulama kuran web IDE/vibe coding platformu); 'Replet' adinda ayri urun cikmadi.
+- Retention Doctor [o] — https://www.agensi.io/skills/youtube-retention-doctor — Agensi pazaryerinde 9.99$ ucretli 'YouTube Retention Doctor' SKILL.md: izlenme tutma verisi+transkriptten montaj brifi uretir; acik repo yok
+- Riverside [y] — https://support.riverside.com/hc/en-us/articles/37803607978141-Connect-to-Riverside-MCP — Riverside.fm podcast/video kayit SaaS'inin resmi MCP sunucusu var (OAuth, Riverside hesabi gerekir)
+- Rub App [d] — https://rube.app — Muhtemelen ses hatasi: Composio'nun Rube MCP'si (500+ uygulamaya tek MCP, hesap baglama gerekir).
+- Shopify payments [y] — https://www.shopify.com/payments — Shopify'ın yerleşik ödeme altyapısı; Shopify mağaza hesabı gerekir.
+- Shopify store [y] — https://www.shopify.com — Ticari e-ticaret platformu; hesap gerekir. Geliştirme için resmi Dev MCP (@shopify/dev-mcp, kimlik doğrulamasız) kurulabilir.
+- SiteGround Website Builder [y] — https://www.siteground.com/website-builder — SiteGround hosting hesabıyla gelen ticari site oluşturucu.
+- SiteLock Essentials [y] — https://www.sitelock.com — Ticari web sitesi güvenlik tarama/koruma hizmeti.
+- SketchUp Cloud [o] — https://app.sketchup.com — Trimble SketchUp'ın tarayıcıdaki web sürümü; hesap/abonelik gerekir.
+- Softaculous [y] — https://www.softaculous.com — Hosting kontrol paneli için ticari otomatik uygulama kurucu; hosting hesabı gerekir.
+- Softakulus Apps Installer [o] — https://www.softaculous.com — Softaculous'un yazım varyantı; hosting paneli özelliği.
+- Space Mail [d] — https://www.spaceship.com/knowledgebase/spacemail-mcp/ — Muhtemelen Spaceship'in Spacemail e-posta hizmeti (AI asistan + Claude/ChatGPT'ye baglanan Spacemail MCP, npm: spacemail-mcp); hesap gerekir
+- StackAI [y] — https://github.com/stackai/stack-ai-mcp — StackAI ticari workflow platformu; resmi MCP sunucusu StackAI workflow'larini MCP istemcilerine acar.
+- Stageecast [d] — https://stagecast.io — Muhtemelen Stagecast: sanal/hibrit etkinliklere anket, Q&A, quiz ekleyen izleyici etkilesim platformu; yazim varyanti, hangisi oldugu kesin 
+- StoryChic [d] — https://www.storychief.io — Muhtemelen StoryChief (ses varyanti): AI destekli icerik pazarlama platformu, ucretsiz baslangic ve MCP ile Claude/ChatGPT taslak aktarimi.
+- Stretched Type Repeater [o] — https://jitter.video/template/stretched-type-repeater/ — Jitter (jitter.video) uzerinde ucretsiz 8 sn 1:1 tipografi hareket sablonu (uzatilmis yazi + repeater); 'Remix for free' ile kullanilir.
+- Strikingly [y] — https://www.strikingly.com — Ticari web sitesi olusturucu SaaS.
+- Stripe Atlas [y] — https://stripe.com/atlas — Stripe'in sirket kurulus hizmeti, CLI/MCP degil.
+- Tella.tv [y] — https://www.tella.com — Ekran kaydi/video duzenleme SaaS (Tella).
+- The Weather Channel [y] — https://weather.com — Ticari hava durumu servisi/uygulamasi.
+- Thumbly [o] — https://thumbly.io — YouTube verisiyle thumbnail ureten AI SaaS (ucretsiz).
+- Tinkercad [y] — https://www.tinkercad.com/ — Autodesk'in ucretsiz web tabanli basit 3D tasarim/CAD araci
+- Tracki [o] — https://www.tracki.com/ — Tracki GPS takip cihazi/uygulama hizmeti
+- Trevor AI [d] — https://www.trevorai.com/ — Gorev/takvim planlayan AI gunluk planlayici SaaS (web + masaustu/mobil); videodaki kastedilen oldugu kesin degil.
+- Turnitin [y] — https://www.turnitin.com/ — Ticari intihal tespit SaaS'i, kurumsal hesap gerekir
+- TutorCruncher [y] — https://tutorcruncher.com/ — Ozel ders/egitim isletmeleri icin ticari CRM-planlama SaaS'i
+- Twingate [y] — https://www.twingate.com/ — Zero-trust uzaktan erisim/VPN alternatifi SaaS (ucretsiz plan var)
+- Undetectable AI Humanizer [y] — https://undetectable.ai/ — AI metin humanizer/dedektor SaaS
+- Unreal Engine Marketplace [o] — https://www.fab.com/ — Marketplace artik Fab'e tasindi; Epic hesabi ile icerik satin alinir
+- VidSkipper AI Chrome Plugin [y] — https://chromewebstore.google.com/detail/cfagkddadohllfhhocabhenmkglcplbh — YouTube icin AI ozet/bolum ve sponsor atlama Chrome eklentisi (ucretli ozellikli)
+- Visual Website Optimizer [y] — https://vwo.com — VWO A/B test ve donusum optimizasyon SaaS'i
+- VMake AI [o] — https://vmake.ai — Ticari web tabanli AI video/gorsel duzenleme SaaS'i
+- VO3 [o] — https://www.vo3ai.com — VO3 AI Video Generator: Veo ve diger video modellerini sunan web SaaS (muhtemelen videodaki Veo 3 kastediliyor).
+- VO3.1 [o] — https://ai.google.dev/gemini-api/docs/video — Google Veo 3.1 video modeli (Gemini API anahtari gerekir); vo3ai.com da VO3.1 adli model sunuyor.
+- Vrlo [d] — https://virlo.ai — Muhtemelen ses hatasiyla Virlo: kisa video trend analizi/viral icerik SaaS'i (Claude x Seedance otomasyonlarinda geciyor); kesin eslesme dog
+- Wasabi [d] — https://wasabi.com — Wasabi Hot Cloud Storage (S3 uyumlu ucretli bulut depolama); videodaki baglam dogrulanamadi, AI araci degil.
+- WebUtility [d] — https://webutility.io — webutility.io web tabanli gelistirici/yardimci arac sitesi var; videodaki kullanimla eslestigi dogrulanamadi.
+- WhatsApp Business [y] — https://business.whatsapp.com — Meta isletme mesajlasma platformu/uygulamasi, hesap gerekir
+- Wisk [o] — https://labs.google/fx/tools/whisk — Ses varyanti: Google Labs 'Whisk' (gorsellerle prompt veren AI gorsel/animasyon araci), web hesabi gerekir; 'Wisk' yazimiyla baska arac cikm
+- Wisp [d] — https://www.wisp.blog — En olasi aday Wisp CMS (AI destekli blog/icerik CMS, web SaaS); baska 'Wisp' adaylari (AI asistan, Obsidian eklentisi, delehner/wisp) belirs
+- WP Rocket [y] — https://wp-rocket.me — Ucretli WordPress onbellek/hiz eklentisi
+- Yemeksepeti [o] — https://apify.com/hipersoft/yemeksepeti-scraper — Resmi CLI/MCP yok; Yemeksepeti restoran/menu/fiyat verisi icin Apify scraper aktoru, yemek siparisi MCP'si food402 ise Trendyol Go icin
+- Zencoder [y] — https://zencoder.ai — Ticari SaaS AI kodlama ajani (IDE eklentisi, MCP destekli), acik kaynak repo yok
+- ZeroGPT [y] — https://www.zerogpt.com — Ticari web tabanli AI-yazi tespit araci (ChatGPT detector); acik kaynak degil.
+
+## Ek uygulama (kur-2 dışı tutulanlar)
+- Shotcut (winget Meltytech.Shotcut), Codync (Windows exe), The Agency masaüstü (.exe), NVIDIA RTX Remix, SLAPI (ücretli)
+
+## Bekleyen kararların
+- PyTorch CPU → CUDA sürümüne geçilsin mi
+- Craft ve Spline MCP ilk kullanımda OAuth girişi
+- CC yeniden başlatılınca vercel-plugin, house-rules ve kur-2 plugin'leri yüklenir

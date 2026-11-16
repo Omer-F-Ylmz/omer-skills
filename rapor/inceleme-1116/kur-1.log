@@ -1,0 +1,24 @@
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/AI/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/AI/**) instead (Read rules cover all file-reading tools).
+Permission allow rule (C:\Users\pc\.claude\settings.json): Glob(//c/Users/pc/Desktop/**) is not matched by file permission checks — only Read(path) rules are. Use Read(//c/Users/pc/Desktop/**) instead (Read rules cover all file-reading tools).
+29 kalemin hepsi işlendi: 17 KURULDU, 9 ATLA (zaten kurulu), 3 ENGEL. Sonuçlar `rapor/inceleme-1116/kur-1-sonuc.tsv` dosyasında. Boş RAM hep 14 GB üstündeydi, bekleme gerekmedi. `tools/katalog_yenile.py` exit 0 ile bitti ama `yetenek.tsv` kopyası kilitli olduğu için atlandı, sonraki koşuda yazılır.
+
+**ENGEL**
+- **Cortex Suite:** klon `C:\AI\araclar\cortex_suite` altında ama MCP kurulmadı. Global script Windows'ta çalışmıyor. `setup.ps1` çalışma klasörüne `.cortex` ve `.vscode` yazıyor ve Rust derlemesi istiyor. Repoda lisans da yok. Onayın gerek.
+- **animated-website:** repoda yalnız README ve docs var, SKILL.md yok, yüklenebilir bir skill değil. Lisans yok. Boş klon `~/.claude/skills/animated-website` altında duruyor.
+- **zoom-out:** `mattpocock/skills` reposunda yok (38 skill, ağaç aramasında "zoom" geçmiyor). Ad değişmiş olabilir.
+
+**Senin kararın gereken noktalar**
+- **PyTorch:** 2.14.1 kurulu ama CPU sürümü, CUDA kapalı (GPU RTX 4070 Ti). "Yoksa kur" koşulu sağlandığı için ATLA yazdım. CUDA'ya geçiş senin kararın.
+- **Lisanssız repolar:** `license-gate` hafızasıyla çelişiyor. Lisanssız olup kurduğum tek skill `competitor-content-skill` (kuruldu, lisans yok uyarısı TSV'de). `cortex_suite` ve `animated-website` da lisanssız, bunları yukarıda ENGEL olarak yazdım.
+- **GPL-3.0:** OpenRider yalnız klonlandı. Dağıtırsan kaynağı açman gerekir.
+- **MinGW:** `C:\Strawberry\c\bin\gcc.exe` zaten MinGW-W64 ucrt-posix 13.2 (Brecht Sanders build), bu yüzden winget paketini kurmadım.
+
+**Dikkat edilecekler**
+- Craft ve Spline MCP için ilk kullanımda OAuth girişi gerekecek.
+- Vercel plugin ile `house-rules` Claude Code yeniden başlatılınca yüklenir.
+- `claude plugin install vercel-plugin` başarısız oldu. Düzeltme olarak `npx plugins add vercel/vercel-plugin --target claude-code` ile `vercel-plugin@vercel` kuruldu.
+- `web-security` skill'ini npx proje klasörüne kurmuştu. `~/.claude/skills/web-security` altına taşıdım.
+- Birkaç npm paketinin install-script izni onaysız bırakıldı: HumanAtlas'ta esbuild, sharp, workerd; Mintlify'da keytar, sharp, esbuild; VideoSOS'ta protobufjs ve sharp.
+- VideoSOS'ta kökte `package.json` yok. `npm install` `frontend/` içinde yapıldı, Rust/Tauri masaüstü kısmı derlenmedi.
+
+Kullanılan araçlar: `gh`, `claude mcp/plugin`, `npx plugins`, `go`, `pip`, `code`, `blender`, `tools/katalog_yenile.py`, `plan_progress`.
