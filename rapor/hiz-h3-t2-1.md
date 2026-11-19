@@ -147,3 +147,8 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - M2 v2v yeni kilavuzla (turn_e = t21 ilk 120 kare 608x1056): v2v_e5 mp0.3 adim4 416x736 toplam 164 s (orn 113, vae 7), VRAM 10905 MiB, RAM 25.4 GB, ok. Kontak rapor/hiz-h3/v2v_e5.jpg: sekil kilitli, ust duz, ~55/100 (kenar cercevesi azaldi, hala CGI, ust kutu koyu yan yuz gosteriyor). Not: hat kilavuz-kosullu (MiniMaxH3AddGuide), denoise dugumu YOK; 'denoise 0.3' uygulanamadi. Renk sapmasi (kilavuz k60 vs v2v k60, govde ort. RGB): +1.7/+0.8/+1.6 % (hedef <%5 TUTTU); fotografa gore olculmedi.
 - M3 2K buyutme zinciri tur 18'de olculdu (upscayl 31 s; hat 164+31 = ~195 s/5 sn). v2v_e5 icin yeniden calistirilmadi.
 - m3_orta kravat varsayilani YAPILMADI (gy_foto kalir): alt govde kivrimi + kenar serit duruyor.
+## TUR 22 (19 Kas)
+- M1 v2v_e5 (416x736) -> 1152x2048: tools/v2v_buyut2k.py 26 s (upscayl 23 s). Hat toplami 164+26 = ~190 s/5 sn 2K (hedef 180 s TUTMADI, 10 s fark). Kare 60: rapor/hiz-h3/t22/k60.png.
+- M2 renk sapmasi (tum kare, 5 fps, 208x368 ortalama RGB, turn_e girdi vs v2v 2K cikti): ref 86.8/90.5/97.5, cikti 86.1/89.8/96.8 -> %0.28 (<%5 TUTTU). SINIR: olcum arka plan agirlikli; kravat bolgesi ayri olculmedi. Gozle: kravat siyah olmasi gerekirken gri-mavi gorunuyor, yani kravat-ici sapma bu sayidan buyuk.
+- M3 kare yargisi (sert): ust kutu kravattan genis, koyu yan yuz gosteriyor, kesit hizasinda basamak var, doku boyali; ~45/100. v2v denoise dugumu yok (hat kilavuz-kosullu), 'denoise 0.3' uygulanamadi.
+- KALAN: kravat-bolgesi renk olcumu (maske ile), ust kutu genisligini kesit genisligine esitle, 2K hat 10 s kisaltma (upscayl-lite 23 s -> daha az kare ya da v2v 12 fps).

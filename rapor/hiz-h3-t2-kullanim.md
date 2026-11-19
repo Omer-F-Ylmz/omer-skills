@@ -32,3 +32,4 @@
 - TUR 20: kravat turntable en iyi: EDGE=1 ZERO=1 RECALC=1 KENAR=1 SOL=0 (m3_orta GLB, 240 kare 2K = 81 s); kenar cam seridi mat, ust katman kusuru kalir (~58/100).
 
 Kravat turntable (m3_orta GLB, guncel, 19 Kas tur 21): `set EDGE=1 ZERO=1 RECALC=1 SOL=0 TOP=1` + `blender -b -P tools\blender_turntable5.py -- <glb> <foto.png> <cikis> 240 50 1152 2048 1 240 EEVEE 9` -> 240 kare 2K = 74 s. v2v (kilavuz, mp0.3, 416x736, 5 sn) = 164 s; 2K buyutme (tools\v2v_buyut2k.py) +31 s.
+- v2v 2K buyutme: python tools/v2v_buyut2k.py <v2v.mp4> <cikti.mp4> -> 26 s (5 sn, 416x736 -> 1152x2048). Hat toplami v2v 164 s + 26 s = ~190 s. Renk sapmasi tum kare %0.28 (kravat bolgesi olculmedi).
