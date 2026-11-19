@@ -204,8 +204,9 @@ fn.links.new(gm.outputs[0], gr.inputs[0]); fn.links.new(gr.outputs[0], fb.inputs
 fb.inputs["Emission Strength"].default_value = 1.0
 fl.data.materials.append(fm)
 # yumusak anahtar isik
-bpy.ops.object.light_add(type="SPOT", location=(size.z * 0.8, -size.z * 1.0, size.z * 0.6)); L = bpy.context.object
-L.data.energy = 90 * (size.z ** 2); L.data.spot_size = math.radians(55); L.data.spot_blend = 1.0; L.data.shadow_soft_size = size.z * 0.12
+LD = float(os.environ.get("LIGHTD", "1"))  # TUR 31: anahtar isik mesafesi carpani (uzaklasinca dikey gradyan duzlesir, enerji LD^2)
+bpy.ops.object.light_add(type="SPOT", location=(size.z * 0.8 * LD, -size.z * 1.0 * LD, size.z * 0.6 * LD)); L = bpy.context.object
+L.data.energy = 90 * (size.z ** 2) * LD * LD; L.data.spot_size = math.radians(55); L.data.spot_blend = 1.0; L.data.shadow_soft_size = size.z * 0.12
 L.rotation_euler = (Vector((0, 0, 0)) - L.location).to_track_quat("-Z", "Y").to_euler()
 bpy.ops.object.light_add(type="SPOT", location=(-size.z * 0.9, size.z * 1.2, size.z * 0.5)); RL = bpy.context.object
 RL.data.energy = 120 * (size.z ** 2); RL.data.spot_size = math.radians(45); RL.data.spot_blend = 1.0; RL.data.shadow_soft_size = size.z * 0.6
@@ -216,6 +217,11 @@ if GOLD:  # softbox: ust + iki yan, govdeye yansiyacak cevre
         bpy.ops.object.light_add(type="AREA", location=loc_); A = bpy.context.object
         A.data.energy = 0.3 * en_ * Z * Z; A.data.size = sz_
         A.rotation_euler = (Vector((0, 0, 0)) - A.location).to_track_quat("-Z", "Y").to_euler()
+_fl = float(os.environ.get("FILL", "0"))  # TUR 31: alt on dolgu isigi (kravat dikey parlaklik gradyani)
+if _fl > 0 and not GOLD:
+    bpy.ops.object.light_add(type="AREA", location=(0, -size.z * 1.6, -size.z * 0.1)); FA = bpy.context.object
+    FA.data.energy = _fl * size.z ** 2; FA.data.size = size.z * 1.2
+    FA.rotation_euler = (Vector((0, 0, size.z * 0.25)) - FA.location).to_track_quat("-Z", "Y").to_euler()
 # kamera
 cam =bpy.data.objects.new("c", bpy.data.cameras.new("c")); sc.collection.objects.link(cam); sc.camera = cam
 cam.data.lens = 32 if GOLD else 85; cam.data.sensor_width = 36

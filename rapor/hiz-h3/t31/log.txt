@@ -1,0 +1,9 @@
+C:\Projeler\omer-skills\tools\blender_turntable5.py:77: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("kumas"); mat.use_nodes = True
+C:\Projeler\omer-skills\tools\blender_turntable5.py:161: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
+C:\Projeler\omer-skills\tools\blender_turntable5.py:191: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  fm = bpy.data.materials.new("zemin"); fm.use_nodes = True
+C:\Projeler\omer-skills\tools\blender_turntable5.py:249: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  cs.scale = (0.14 * Z, 0.14 * Z, 1); cm = bpy.data.materials.new("temas"); cm.use_nodes = True; cm.surface_render_method = "BLENDED"; cn = cm.node_tree
+model 9.7s render 42.0s ffmpeg 1.2s TOPLAM 53.0s -> C:\Projeler\omer-skills\rapor\hiz-h3\t31\turntable.mp4

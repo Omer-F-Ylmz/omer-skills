@@ -212,3 +212,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Olcum bos makine: tek komut 46.7 s (model 5.7 + render 40.0 + ffmpeg 0.9). Renk sapmasi %2.31 (<%5); nokta p95 foto 158 / kare 124 (t29: 131 -> daha soluk, TEXGAIN yeniden ayar adayi).
 - Yargi ~62/100: iz yok, renk/golge/ufuk tamam; kalan CGI hissi, beyaz noktalar foto'dan soluk. >=65 DEGIL.
 - YAPILMADI: isik_kur('urun') karsilastirma, RIFE/upscayl/2 surec, /simplify.
+
+## TUR 31 (19 Kas)
+- Kok neden: t30'daki %2.31 olcum yanlis bolgeyi olcuyordu. Ayni yontemle (nokta haric zemin medyani, ust/orta/alt) foto 81/93/88, t30 render ~167 (2x acik). Sebep EXPO=0.4 + TEXGAIN=3.0.
+- Duzeltme: foto_video.py EXPO=0, TEXGAIN=1.0. Yeni render 94/94/63 -> ort. sapma %-4.2 (hedef <%10 tuttu), ama bolgesel: ust +16%, alt -28% (anahtar isik dikey gradyani; LIGHTD 2.5/4 degistirmedi, FILL dolgu isigi cok hassas/yararsiz, varsayilan kapali). Kare: rapor/hiz-h3/t31/foto_t30_t31.jpg.
+- Tek komut 53.0 s (model 9.7, render 42.0, ffmpeg 1.2). Yeni env: LIGHTD, FILL (varsayilan etkisiz).
+- Kalan: dikey parlaklik gradyani (alt koyu), noktalar fotodan soluk, isik_kur('urun') karsilastirmasi, ust kenar egikligi, uc alti temas golgesi. Yapilmadi: /simplify.
