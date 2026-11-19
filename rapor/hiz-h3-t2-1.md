@@ -136,3 +136,7 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 ## TUR 19 (19 Kas)
 - M1 m3_orta kenar: blender_turntable5.py KENAR=1 (voxel remesh 0.002 + smooth 15, UV sonra yansitilir) + RECALC=1, tek kare 14 s (rapor/hiz-h3/t19/kenar1/k_0120.png): kenardaki cam gibi serit ve ust uc katmanlari DEVAM, desen net, gövde opak, ~50/100. SOL=0 (tur 18) ve KENAR=1 ikisi de giderilmedi -> kok neden TRELLIS geometrisi (katlanmis duz kravat, ust uste panel); m3_orta varsayilan YAPILMADI, gy_foto kalir. Kravat zeminden havada kaldi (golge kopuk), z=0 oturtma yapilmadi.
 - TUR 19 KALAN (kosulmadi): kravat z=0 oturtma, v2v denoise 0.3 yeni kilavuzla (kilavuz duzelmedigi icin anlamsiz), altin render 96->90 s, altin menteşe/plaka delikleri. Commit: yalniz blender_turntable5.py + rapor.
+
+## TUR 20 (19 Kas)
+- M1 m3_orta kenar seridi: blender_turntable5.py EDGE=1 (kenar yuzlerinde roughness 0.98, sheen/speküler 0; ek ZERO=1 zemin en alt noktaya) + RECALC=1 KENAR=1 SOL=0. Cam gibi parlak serit buyuk olcude mat/koyu oldu (rapor/hiz-h3/t20/edge1/k_0120.png); ust uc ust uste panel katmanlari (geometri) DURUYOR, ~58/100. Tam 240 kare EEVEE 1152x2048 = 81 s (hedef <=90 TUTTU), rapor/hiz-h3/t20/full (240 png). Komut: EDGE=1 ZERO=1 RECALC=1 KENAR=1 SOL=0 blender -b -P tools/blender_turntable5.py -- <glb> <foto> <cikis> 240 50 1152 2048 1 240 EEVEE 9
+- TUR 20 KALAN (kosulmadi): v2v denoise 0.3 yeni kilavuzla, altin render 96->90 s, altin mentese/plaka delikleri, renk sapmasi olcumu. m3_orta varsayilan YAPILMADI (katman kusuru), gy_foto kalir.

@@ -73,6 +73,17 @@ nt.links.new(tn.outputs[0], bn.inputs["Height"]); nt.links.new(bn.outputs[0], bs
 bsdf.inputs["Roughness"].default_value = 0.68
 for k, v in (("Sheen Weight", 1.0), ("Sheen Roughness", 0.5), ("Specular IOR Level", 0.15)):
     if k in bsdf.inputs: bsdf.inputs[k].default_value = v
+if os.environ.get("EDGE") == "1" and not GOLD:  # TUR 20: kenar yuzlerinde (|normal Y| kucuk) mat, sheen/speküler yok -> cam serit
+    ed = nt.nodes.new("ShaderNodeMath"); ed.operation = "ADD"
+    nt.links.new(mrf.outputs[0], ed.inputs[0]); nt.links.new(mrb.outputs[0], ed.inputs[1]); ed.use_clamp = True
+    inv = nt.nodes.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+    nt.links.new(ed.outputs[0], inv.inputs[1])
+    rg = nt.nodes.new("ShaderNodeMath"); rg.operation = "MULTIPLY_ADD"; rg.inputs[1].default_value = 0.3; rg.inputs[2].default_value = 0.68
+    nt.links.new(inv.outputs[0], rg.inputs[0]); nt.links.new(rg.outputs[0], bsdf.inputs["Roughness"])
+    sh = nt.nodes.new("ShaderNodeMath"); sh.operation = "SUBTRACT"; sh.inputs[0].default_value = 1.0
+    nt.links.new(inv.outputs[0], sh.inputs[1]); nt.links.new(sh.outputs[0], bsdf.inputs["Sheen Weight"])
+    sp_ = nt.nodes.new("ShaderNodeMath"); sp_.operation = "MULTIPLY"; sp_.inputs[1].default_value = 0.15
+    nt.links.new(sh.outputs[0], sp_.inputs[0]); nt.links.new(sp_.outputs[0], bsdf.inputs["Specular IOR Level"])
 if GOLD:
     for k_ in ("Base Color", "Normal"):
         for l_ in list(bsdf.inputs[k_].links): nt.links.remove(l_)
@@ -125,7 +136,7 @@ wt.links.new(lp.outputs["Is Camera Ray"], mix.inputs[0]); wt.links.new(bg.output
 wt.links.new(mix.outputs[0], out_.inputs[0])
 # cyclorama (seamless fon)
 import math as _m
-Z = size.z; z0 = (zmin - 0.002 * Z) if GOLD else (-size.z / 2 - 0.02 * size.z); r = 2.5 * Z
+Z = size.z; z0 = (zmin - 0.002 * Z) if (GOLD or os.environ.get("ZERO") == "1") else (-size.z / 2 - 0.02 * size.z); r = 2.5 * Z
 prof = [(-10 * Z, z0), (3 * Z - r, z0)]
 for k in range(1, 13):
     t = _m.pi / 2 * k / 12; prof.append((3 * Z - r + r * _m.sin(t), z0 + r - r * _m.cos(t)))

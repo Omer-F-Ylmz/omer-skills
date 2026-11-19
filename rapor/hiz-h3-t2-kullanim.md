@@ -29,3 +29,4 @@
 - TUR 17: kravat m3_orta GLB icin `RECALC=1`, EEVEE ornek 9 = 83 s/240 kare; kenarda seffaf serit kusuru var (~60/100).
 - TUR 18: v2v 2K = `python tools/v2v_buyut2k.py <v2v.mp4> <cikti.mp4>` (416x736 -> 1152x2048, 5 sn icin 31 s; toplam v2v+buyutme ~201 s). blender_turntable5.py SOL=0 kenar seridini gidermedi (geometri kaynakli).
 - TUR 19: blender_turntable5.py KENAR=1 (voxel remesh+smooth) m3_orta kenar seridini gidermedi (SOL=0 de gidermedi); kok neden TRELLIS geometrisi, kravatta gy_foto varsayilan.
+- TUR 20: kravat turntable en iyi: EDGE=1 ZERO=1 RECALC=1 KENAR=1 SOL=0 (m3_orta GLB, 240 kare 2K = 81 s); kenar cam seridi mat, ust katman kusuru kalir (~58/100).
