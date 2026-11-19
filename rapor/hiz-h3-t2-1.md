@@ -258,3 +258,8 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - (2) Model adimi profili: GrabCut/maske 1.1-1.6 s; asil maliyet dalga dongusu (`for v in vertices`, Blender adimi 6.5 -> 17 s). foreach_get/foreach_set + numpy: model 7.0-7.8 s, dalgali. Geometri dalgasi korundu (normal haritasina cevirmeye gerek kalmadi).
 - (3) Tek komut dalgali bos makinede: 54.7 s ve 50.1 s (model 7.8/7.0, render 45.5/41.3). Hedef <=60 s dalgali tutuyor. Cikti: rapor/hiz-h3/son/kravat_10s.mp4 (1152x2048, 240 kare, 10.0 sn, ffprobe). Kullanim notu guncellendi.
 - Yargi ~70/100 (kendi, on kareye baktim): desen sureklilik dikisi gitti, kivrim cizgisi gitti; yan karede dalga kenari belirgin, CGI hissi duruyor. YAPILMADI: /simplify, test/CI, hakem (pixeljury/jev).
+
+## TUR 39 (19 Kas)
+- Yan kare duzeltmesi (Desktop notu): (1) WAVEA 0.003 -> 0.001 (foto_video.py varsayilan); yanda yilan kivrim kayboldu. (2) Kenar/yan yuz rengi saf siyahtan (0.012) antrasite (EDGECOL=0.05, blender_turntable5.py) - kok neden: mk karisiminin A girdisi; BKGAIN etkisizdi (arka astar, kenar degil). (3) Sheen/speküler/roughness env ile dusuruldu (SHEENW 0.3, SPECL 0.1, ROUGH 0.75). Yan kare orta bolge medyan lum 92.0 vs on 90.7 (+%1.4, hedef +-%15).
+- Uclu (on/45/yan) kare: rapor/hiz-h3/t39/uclu_e.jpg (tools/uclu_kare.py; hizli tek kare denemesi tools/kare_dene.py). Tek komut bos makinede 52.0 s (model 9.3, render 41.4). mp4: rapor/hiz-h3/son/kravat_10s.mp4 yenilendi.
+- Not: kenar yuzu ~3-4 mm gorunuyor; yan karedeki donus tek kare olcusunde beklenenden az (50 deg sal), neden incelenmedi. YAPILMADI: /simplify, test/CI, hakem (pixeljury/jev). Yargi ~62-65/100 yan kare, yan acida kenar hala belirgin CGI.

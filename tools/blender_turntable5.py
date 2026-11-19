@@ -88,13 +88,13 @@ mrf = nt.nodes.new("ShaderNodeMapRange"); mrf.inputs[1].default_value = 0.35; mr
 mrb = nt.nodes.new("ShaderNodeMapRange"); mrb.inputs[1].default_value = 0.35; mrb.inputs[2].default_value = 0.75
 for m_ in (mrf, mrb): m_.inputs[3].default_value = 0.0; m_.inputs[4].default_value = 1.0
 nt.links.new(neg.outputs[0], mrf.inputs[0]); nt.links.new(sp.outputs[1], mrb.inputs[0])
-mk = nt.nodes.new("ShaderNodeMix"); mk.data_type = "RGBA"; mk.inputs[6].default_value = (0.012, 0.012, 0.014, 1)
+mk = nt.nodes.new("ShaderNodeMix"); mk.data_type = "RGBA"; _ec = float(os.environ.get("EDGECOL", "0.012")); mk.inputs[6].default_value = (_ec, _ec, _ec * 1.15, 1)  # TUR 39: kenar/yan yuz rengi (0.05 ~ antrasit; 0.012 saf siyah gibi)
 if os.environ.get("SIDETEX") == "1": mk.inputs[0].default_value = 1.0  # TUR 24: yan yuzler de on yuz deseni/kumasi (siyah kalin yan yuz giderilir)
 else: nt.links.new(mrf.outputs[0], mk.inputs[0])
 nt.links.new(mx_.outputs[2], mk.inputs[7])
 # arka yuz: koyu astar + ince dokuma
 nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 900.0; nz.inputs["Detail"].default_value = 2.0
-bk = nt.nodes.new("ShaderNodeMix"); bk.data_type = "RGBA"; bk.inputs[6].default_value = (0.018, 0.019, 0.026, 1); bk.inputs[7].default_value = (0.035, 0.036, 0.046, 1)
+bk = nt.nodes.new("ShaderNodeMix"); bk.data_type = "RGBA"; _bg = float(os.environ.get("BKGAIN", "1.0")); bk.inputs[6].default_value = (0.018 * _bg, 0.019 * _bg, 0.026 * _bg, 1); bk.inputs[7].default_value = (0.035 * _bg, 0.036 * _bg, 0.046 * _bg, 1)  # TUR 39: BKGAIN>1 -> arka/kenar koyu antrasit
 nt.links.new(nz.outputs["Fac"], bk.inputs[0])
 mk2 = nt.nodes.new("ShaderNodeMix"); mk2.data_type = "RGBA"
 nt.links.new(mrb.outputs[0], mk2.inputs[0]); nt.links.new(mk.outputs[2], mk2.inputs[6]); nt.links.new(bk.outputs[2], mk2.inputs[7])
@@ -109,8 +109,9 @@ if os.environ.get("WEAVE"):  # TUR 29: CC0 kumas dokuma normal haritasi (ambient
     nt.links.new(wc.outputs["UV"], wm.inputs[0]); nt.links.new(wm.outputs[0], wi.inputs[0])
     wn = nt.nodes.new("ShaderNodeNormalMap"); wn.inputs["Strength"].default_value = float(os.environ.get("WEAVESTR", "0.6"))
     nt.links.new(wi.outputs[0], wn.inputs["Color"]); nt.links.new(wn.outputs[0], bn.inputs["Normal"])
-bsdf.inputs["Roughness"].default_value = 0.68
-for k, v in (("Sheen Weight", 1.0), ("Sheen Roughness", 0.5), ("Specular IOR Level", 0.15)):
+bsdf.inputs["Roughness"].default_value = float(os.environ.get("ROUGH", "0.68"))
+_sw = float(os.environ.get("SHEENW", "1.0")); _sl = float(os.environ.get("SPECL", "0.15"))  # TUR 39: yan acida acik gri kaymasi -> sheen/speküler dusur
+for k, v in (("Sheen Weight", _sw), ("Sheen Roughness", 0.5), ("Specular IOR Level", _sl)):
     if k in bsdf.inputs: bsdf.inputs[k].default_value = v
 if os.environ.get("EDGE") == "1" and not GOLD:  # TUR 20: kenar yuzlerinde (|normal Y| kucuk) mat, sheen/speküler yok -> cam serit
     ed = nt.nodes.new("ShaderNodeMath"); ed.operation = "ADD"
@@ -121,7 +122,8 @@ if os.environ.get("EDGE") == "1" and not GOLD:  # TUR 20: kenar yuzlerinde (|nor
     nt.links.new(inv.outputs[0], rg.inputs[0]); nt.links.new(rg.outputs[0], bsdf.inputs["Roughness"])
     sh = nt.nodes.new("ShaderNodeMath"); sh.operation = "SUBTRACT"; sh.inputs[0].default_value = 1.0
     nt.links.new(inv.outputs[0], sh.inputs[1]); nt.links.new(sh.outputs[0], bsdf.inputs["Sheen Weight"])
-    sp_ = nt.nodes.new("ShaderNodeMath"); sp_.operation = "MULTIPLY"; sp_.inputs[1].default_value = 0.15
+    sp_ = nt.nodes.new("ShaderNodeMath"); sp_.operation = "MULTIPLY"; sp_.inputs[1].default_value = _sl
+    sh.inputs[0].default_value = _sw
     nt.links.new(sh.outputs[0], sp_.inputs[0]); nt.links.new(sp_.outputs[0], bsdf.inputs["Specular IOR Level"])
 if GOLD:
     for k_ in ("Base Color", "Normal"):
