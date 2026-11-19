@@ -26,6 +26,15 @@ ctr, size = (mn + mx) / 2, mx - mn
 for o in objs: o.location -= ctr
 bpy.context.view_layer.update()
 zmin = mn.z - ctr.z  # gercek en alt nokta (zemin buna oturur)
+if os.environ.get("KENAR") == "1" and not (GOLD or USEGLB):  # TUR 19: voxel remesh + smooth, katmanlar/kenar seridi birlesir; UV sonra yansitilir
+    vx = float(os.environ.get("VOX", "0.002")) * size.z
+    for o in objs:
+        bpy.context.view_layer.objects.active = o
+        rm0 = o.modifiers.new("rm0", "REMESH"); rm0.mode = "VOXEL"; rm0.voxel_size = vx
+        bpy.ops.object.modifier_apply(modifier="rm0")
+        sm0 = o.modifiers.new("sm0", "SMOOTH"); sm0.factor = 1.0; sm0.iterations = int(os.environ.get("SMIT", "15"))
+        bpy.ops.object.modifier_apply(modifier="sm0")
+        o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons)); o.data.update()
 if GOLD:  # genis nesne: kadraj/isik en buyuk boyuta gore, yuzeyler yumusak
     size = Vector((max(size),) * 3)
     for o in objs:

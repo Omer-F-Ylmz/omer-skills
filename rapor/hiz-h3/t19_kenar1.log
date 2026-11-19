@@ -1,0 +1,26 @@
+﻿BlenderMCP addon registered
+UniV: Skipping registration in background mode
+BlenderMCP addon unregistered
+13:48:51 | INFO: Data are loaded, start creating Blender stuff
+13:48:51 | INFO: Blender create Mesh node geometry_0
+13:48:51 | INFO: glTF import finished in 0.06s
+blender.exe : C:\Projeler\omer-skills\tools\blender_turntable5.py:47: DeprecationWarning: 'Material.use_nodes' is expec
+ted to be removed in Blender 6.0
+At line:1 char:448
++ ... t=Get-Date; & $b -b -P C:\Projeler\omer-skills\tools\blender_turntabl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Projeler\ome... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  mat = bpy.data.materials.new("kumas"); mat.use_nodes = True
+C:\Projeler\omer-skills\tools\blender_turntable5.py:111: DeprecationWarning: 'World.use_nodes' is expected to be remove
+d in Blender 6.0
+  w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
+C:\Projeler\omer-skills\tools\blender_turntable5.py:141: DeprecationWarning: 'Material.use_nodes' is expected to be rem
+oved in Blender 6.0
+  fm = bpy.data.materials.new("zemin"); fm.use_nodes = True
+00:13.312  render           | Saved: 'C:\Projeler\omer-skills\rapor\hiz-h3\t19\kenar1\k_0120.png'
+TT2_OK
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit
