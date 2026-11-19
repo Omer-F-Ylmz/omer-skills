@@ -224,3 +224,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Olcum (kravat ic seridi, noktalar haric medyan, ust/orta/alt): foto 82/99/84, render 84.3/98.0/83.7 (sapma <%3). tools/bolge_olc.py + tools/isik_tara32.py (tek kare tarama). Kare: rapor/hiz-h3/t32/foto_t31_t32.jpg (foto | t31 | t32).
 - Tek komut 60.4 s (model 10.9, render 47.8, ffmpeg 1.7); onceki 53.0, yuk/ilk-calisma farki olculmedi, neden arastirilmadi.
 - Yargi ~64/100: gradyan duzgun, renk foto ile uyumlu; noktalar hala foto'dan soluk, CGI hissi, ust kenar egikligi duruyor. YAPILMADI: isik_kur('urun') karsilastirma, noktalar, ust kenar, /simplify.
+
+## TUR 33 (19 Kas)
+- Beyaz noktalar: foto p95/p99 170/228, t32 render 154/203 (-9/-11%). Cozum: foto_video.py DOTK=0.4 (tex.png'de v>110 piksellere ek kazanc, zemin degismez). Olcum t33/d4: zemin medyan 95.3 (foto 97.3), p95 172, p99 230, nokta payi %5.14 (foto %5.0) -> +-%10 icinde. Kare: rapor/hiz-h3/t33/foto_t32_t33.jpg (foto | t32 | t33).
+- Ust kenar/sol egiklik: BEND=0 denendi (duz_urun_model.py BEND env), t32 ile ayni -> neden bend degil, kontur (foto kirpimindaki silüet egimi). Duzeltilmedi.
+- Tek komut 49.3 s (model 9.2, render 38.9, ffmpeg 1.2).
+- Yargi ~66/100. YAPILMADI: sol kontur dogrultma, isik_kur('urun') karsilastirma, /simplify.

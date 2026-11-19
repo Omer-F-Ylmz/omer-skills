@@ -129,7 +129,7 @@ if "bpy" in sys.modules or "--build" in sys.argv:
     kur(sys.argv[sys.argv.index("--") + 1:])
 else:
     foto, glb = sys.argv[1], sys.argv[2]
-    th = sys.argv[3] if len(sys.argv) > 3 else "0.008"; bend = sys.argv[4] if len(sys.argv) > 4 else "6"; boy = sys.argv[5] if len(sys.argv) > 5 else "0.5"
+    th = sys.argv[3] if len(sys.argv) > 3 else "0.008"; bend = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BEND", "6"); boy = sys.argv[5] if len(sys.argv) > 5 else "0.5"
     t = time.time(); js = glb + ".kontur.json"
     w, h, pts = maske(foto, glb + ".kontur.png"); json.dump({"w": w, "h": h, "pts": pts, "grid": GRID}, open(js, "w"))
     t1 = time.time() - t
