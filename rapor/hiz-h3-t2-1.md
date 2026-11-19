@@ -152,3 +152,11 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - M2 renk sapmasi (tum kare, 5 fps, 208x368 ortalama RGB, turn_e girdi vs v2v 2K cikti): ref 86.8/90.5/97.5, cikti 86.1/89.8/96.8 -> %0.28 (<%5 TUTTU). SINIR: olcum arka plan agirlikli; kravat bolgesi ayri olculmedi. Gozle: kravat siyah olmasi gerekirken gri-mavi gorunuyor, yani kravat-ici sapma bu sayidan buyuk.
 - M3 kare yargisi (sert): ust kutu kravattan genis, koyu yan yuz gosteriyor, kesit hizasinda basamak var, doku boyali; ~45/100. v2v denoise dugumu yok (hat kilavuz-kosullu), 'denoise 0.3' uygulanamadi.
 - KALAN: kravat-bolgesi renk olcumu (maske ile), ust kutu genisligini kesit genisligine esitle, 2K hat 10 s kisaltma (upscayl-lite 23 s -> daha az kare ya da v2v 12 fps).
+- H3 `v2v_f5` kravat 5sn mp0.3 adim4 416x736: toplam 172s (orn 116s, vae 8s), VRAM 11027 MiB, RAM 26.1 GB, ok
+
+## TUR 23 (19 Kas)
+- M1 ust kutu (blender_turntable5.py, yeni env: TOPTH kalinlik/boy orani, TOPPCT kesit yuzdelik kirpma, TOPOV gomme, TOPBAND, kesit olcusu TOPDIM satiri): kesit x 0.1335 y 0.0399 (boy=1). TOPTH=0.012 kutu cok ince, kesitte basamak; TOPTH=0.025 TOPPCT=0.05 TOPOV=0.02 ile genislik govdeye esit, basamak kucuk (rapor/hiz-h3/t23/a ve b). Tam 240 kare EEVEE 1152x2048 = 76 s (t23/full).
+- M2 v2v_f5 (turn_f = t23 ilk 120 kare 608x1056): 416x736 toplam 172 s (orn 113, vae 8), VRAM 11027 MiB, RAM 26.1 GB, ok. 2K buyutme (v2v_buyut2k.py) 26 s -> hat 172+26 = ~198 s/5 sn (180 s hedefi TUTMADI, 18 s fark; t22'de 190 idi, bu kosuda v2v 8 s yavas).
+- M3 kravat-maskeli renk olcumu (tools/renk_maske_olc.py, 11 kare, girdi vs v2v 2K): ort sapma %0.54, en kotu kare 1 (kanal-max %6.1; ilk kare), diger kareler <=%2.1. Not: girdi renderin kendisi gri (~100 RGB) — gercek kravat siyah; sapma girdiye gore, gercege gore degil.
+- M4 kare 60 yargisi (t23/v2v_k60.png, sert): ust kutu duz serit ama donuste yan yuz KALIN SIYAH (desensiz, EDGE malzemesi) ve kesit basamagi gorunuyor; desen noktalari beyaz tireye donusmus, doku boyali; ~40/100. Eski ~45'ten iyi degil.
+- TUR 23 KALAN: kutunun yan yuzune on yuzle ayni desen/kumas (yan yuzler EDGE mat-siyah, projeksiyon maskesi disinda), kesit gecisini egimle birlestir, 2K hat 180 s alti (v2v mp0.3 adim4 164-172 s tek basina sinirda; 12 fps v2v + frame interpolation denenmedi).

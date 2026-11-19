@@ -50,12 +50,18 @@ if os.environ.get("TOP") == "1" and not (GOLD or USEGLB):  # TUR 21: ust %35 ayr
             bm_.to_mesh(obj_.data); bm_.free()
         # ust parca: kesit hizasindaki alt govde bbox'indan tek duz sert kutu (siluet korunur, katmanlar yok)
         bl = _bm.new(); bl.from_mesh(o.data)
-        ring = [v.co for v in bl.verts if abs(v.co.z - zcut) < 0.03 * size.z] or [v.co for v in bl.verts]
+        ring = [v.co for v in bl.verts if abs(v.co.z - zcut) < float(os.environ.get("TOPBAND", "0.03")) * size.z] or [v.co for v in bl.verts]
         x0, x1 = min(p.x for p in ring), max(p.x for p in ring); y0, y1 = min(p.y for p in ring), max(p.y for p in ring); bl.free()
+        if os.environ.get("TOPPCT"):  # TUR 23: kesit genisligi/kalinligi yuzdelik kirpma (uc noktalar kutuyu sisiriyor)
+            q = float(os.environ["TOPPCT"]); xs = sorted(p.x for p in ring); ys = sorted(p.y for p in ring); k = int(len(xs) * q)
+            x0, x1 = xs[k], xs[-1 - k]; y0, y1 = ys[k], ys[-1 - k]
         zt = mx.z - ctr.z; th = max(y1 - y0, 0.012 * size.z)
+        if os.environ.get("TOPTH"): th = float(os.environ["TOPTH"]) * size.z  # TUR 23: kutu kalinligi (boy orani); alt govde kesit kalinligina esitle
+        print("TOPDIM ring x %.4f y %.4f n %d th %.4f size %s" % (x1 - x0, y1 - y0, len(ring), th, tuple(size)))
         bq = _bm.new(); _bm.ops.create_cube(bq, size=1.0)
-        _bm.ops.scale(bq, vec=(x1 - x0, th, zt - zcut), verts=bq.verts)
-        _bm.ops.translate(bq, vec=((x0 + x1) / 2, (y0 + y1) / 2, (zt + zcut) / 2), verts=bq.verts)
+        ov = float(os.environ.get("TOPOV", "0")) * size.z  # TUR 23: kutu kesitten asagi bu kadar gomulur (basamak kapanir)
+        _bm.ops.scale(bq, vec=(x1 - x0, th, zt - zcut + ov), verts=bq.verts)
+        _bm.ops.translate(bq, vec=((x0 + x1) / 2, (y0 + y1) / 2, (zt + zcut - ov) / 2), verts=bq.verts)
         bq.to_mesh(up.data); bq.free()
         up.data.polygons.foreach_set("use_smooth", [False] * len(up.data.polygons)); up.data.update()
         objs.append(up)
