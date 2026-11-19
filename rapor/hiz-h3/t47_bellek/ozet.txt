@@ -1,0 +1,7 @@
+t2_ac 0.2
+hat 390.9
+flux_bitis_sn(hat basindan) -1
+t2_asamasi_sn -1
+t1_epoch 1795109725
+flux_epoch 0
+son_epoch 1795110116
