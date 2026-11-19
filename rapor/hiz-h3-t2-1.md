@@ -166,3 +166,9 @@ Not: sol VAE 10sn'de yavaÅŸ (vae 129s vs 41s) -> yalnÄ±z 5sn'de kullan.
 - M2 tam 240 kare EEVEE 1152x2048 = 90 s (t24/full; t23'te 76 s, ayni ayar + SIDETEX, sure oynakligi olculdu, hedef <=90 sinirda TUTTU).
 - M3 v2v: Desktop yonu geregi VARSAYILAN TESLIM = yalniz Blender turntable. v2v kravat maskesi histogram eslesmesi YAPILMADI (v2v kilavuz-kosullu, denoise yok); v2v t23'te kravati gri-mavi aciyor, hattan CIKARILDI (varsayilan degil).
 - KALAN: kesit basamagini egimle birlestirme, alt govde sag kenar parlak serit, v2v renk eslemesi (gerekirse).
+
+## TUR 25 (19 Kas)
+- M1 tools/duz_urun_model.py: foto -> GrabCut maske (+ust-sol zemin seridi/sag kenar kesin arka plan, 5 px erode+blur) -> kontur (54 nokta) -> Blender silüet mesh + SUBSURF simple + bend 6 derece + solidify 0.008*boy + bevel -> GLB; doku silüet bbox'ina kirpilir (<glb>.tex.png; UV = bbox, aksi halde foto zemini kenara tasiyor). Model suresi 3.6-7 s bos makinede (bir kosuda 28 s, yuk altinda).
+- M2 render: `set NOCUT=1 ZERO=1 SOL=0 EDGE=1` + blender_turntable5.py (NOCUT=1 yeni: ust %3.5 kesmeyi kapatir) 240 kare 2K = 92 s ve 101 s (iki koþu; hedef <=90 s ucundan kacti).
+- M3 yargi (rapor/hiz-h3/t25/c/k_0150.png, yan yana: t25/karsilastir_t24_t25.jpg): sag foto-zemin seridi gitti, kalin ust kutu/kesit basamagi yok, kenarlar koyu duz, havada degil; kalan: ust dugum bolgesinde fotodaki kivrim izi ve sol kontur basamagi, hacim yok (duz serit). Sert puan ~58/100 (t24 ~50); hedef >=65 TUTMADI. Oneri: varsayilan kravat yolu bu olsun (Desktop yan yana karsilastirip onaylasin).
+- KALAN: ust dugum fotodaki kivrim izi (doku onisleme/inpaint), dugume 2. katman, render 90 s alti (ornek 9->8), hafif kumas bump normal haritasi.

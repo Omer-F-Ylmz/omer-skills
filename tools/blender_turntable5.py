@@ -135,7 +135,7 @@ for o in objs:
     bm = bmesh.new(); bm.from_mesh(me)
     # TUR 11: kirik ust ucu duz kes (bbox/UV sabit kalir, desen kaymaz)
     zc = (mx.z - ctr.z) - 0.035 * size.z
-    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zc), plane_no=(0, 0, 1), clear_outer=True)
+    if os.environ.get("NOCUT") != "1": bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zc), plane_no=(0, 0, 1), clear_outer=True)
     if os.environ.get("RECALC") == "1": bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])  # TUR 16: cam testi, normaller disari
     uv = bm.loops.layers.uv.verify()
     for f in bm.faces:
