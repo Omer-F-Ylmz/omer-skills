@@ -168,7 +168,8 @@ bg = wt.nodes.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value =
 lp = wt.nodes.new("ShaderNodeLightPath"); mix = wt.nodes.new("ShaderNodeMixShader")
 tc = wt.nodes.new("ShaderNodeTexCoord"); sep = wt.nodes.new("ShaderNodeSeparateXYZ")
 ramp = wt.nodes.new("ShaderNodeValToRGB")
-ramp.color_ramp.elements[0].color = (0.045, 0.047, 0.056, 1); ramp.color_ramp.elements[1].color = (0.045, 0.047, 0.056, 1)
+_bl = float(os.environ.get("BGLIFT", "1"))  # TUR 49: kamera isini gorunen fon (kravat kazancina dokunmaz)
+ramp.color_ramp.elements[0].color = (0.045 * _bl, 0.047 * _bl, 0.056 * _bl, 1); ramp.color_ramp.elements[1].color = (0.045 * _bl, 0.047 * _bl, 0.056 * _bl, 1)
 ramp.color_ramp.elements[0].position = 0.35; ramp.color_ramp.elements[1].position = 0.75
 bg2 = wt.nodes.new("ShaderNodeBackground"); out_ = wt.nodes.new("ShaderNodeOutputWorld")
 wt.links.new(tc.outputs["Generated"], sep.inputs[0]); wt.links.new(sep.outputs[2], ramp.inputs[0])
@@ -203,7 +204,7 @@ gr = fn.nodes.new("ShaderNodeValToRGB")
 gr.color_ramp.elements[0].color = (0.13, 0.14, 0.17, 1); gr.color_ramp.elements[1].color = (0.045, 0.047, 0.056, 1)
 fn.links.new(gp.outputs["Window"], gs.inputs[0]); fn.links.new(gs.outputs[1], gm.inputs[0])
 fn.links.new(gm.outputs[0], gr.inputs[0]); fn.links.new(gr.outputs[0], fb.inputs["Emission Color"])
-fb.inputs["Emission Strength"].default_value = 1.0
+fb.inputs["Emission Strength"].default_value = float(os.environ.get("CYCEMIT") or "1")  # TUR 49: gorunen fon (cyclorama gradyan emisyonu) kravat kazancindan bagimsiz; 1 = eski davranis
 fl.data.materials.append(fm)
 # yumusak anahtar isik
 LD = float(os.environ.get("LIGHTD", "1"))  # TUR 31: anahtar isik mesafesi carpani (uzaklasinca dikey gradyan duzlesir, enerji LD^2)

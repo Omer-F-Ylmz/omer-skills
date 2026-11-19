@@ -15,7 +15,7 @@ if dotk > 0:
     tp = glb + ".tex.png"; a = np.asarray(Image.open(tp).convert("RGB"), float)
     Image.fromarray(np.clip(a + dotk * np.maximum(a - 110, 0), 0, 255).astype("uint8")).save(tp)
 t1 = time.time()
-env = dict(dict(EDGECOL="0.15", BKGAIN="2.2", SHEENW="0.3", SPECL="0.1", ROUGH="0.75", NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1", EXPO="0", TEXGAIN="1.0", VGAIN="0.57,0.98,2.09", FLOORK="0.002", WEAVESTR="0.9", WEAVESCALE="14", WEAVE=os.path.expanduser(r"~\Desktop\Claude ile yapılanlar\hiz-h3-t2\doku\Fabric030\Fabric030_1K-JPG_NormalGL.jpg")), **os.environ)  # TUR 29: ambientCG Fabric030 (CC0) dokuma normal  # TUR 28: renk sapmasi <%5 + temas golgesi
+env = dict(dict(CYCEMIT="2", EDGECOL="0.15",BKGAIN="2.2", SHEENW="0.3", SPECL="0.1", ROUGH="0.75", NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1", EXPO="0", TEXGAIN="1.0", VGAIN="0.57,0.98,2.09", FLOORK="0.002", WEAVESTR="0.9", WEAVESCALE="14", WEAVE=os.path.expanduser(r"~\Desktop\Claude ile yapılanlar\hiz-h3-t2\doku\Fabric030\Fabric030_1K-JPG_NormalGL.jpg")), **os.environ)  # TUR 29: ambientCG Fabric030 (CC0) dokuma normal  # TUR 28: renk sapmasi <%5 + temas golgesi
 kare = os.path.join(out, "kare"); os.makedirs(kare, exist_ok=True)
 subprocess.run([BL, "-b", "-P", os.path.join(T, "blender_turntable5.py"), "--", glb, glb + ".tex.png", kare,
                 "240", "50", "1152", "2048", "1", "240", "EEVEE", samp], env=env, check=True, stdout=subprocess.DEVNULL)
