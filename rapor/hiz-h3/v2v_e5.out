@@ -1,0 +1,1 @@
+﻿11-19 14:15	v2v_e5	kravat	5	0.3	4	416x736	124	164	94	113	7	10905	25.4	ok	C:\AI\ComfyUI\output\hiz-h3\v2v_e5_00001_.mp4	C:\Projeler\omer-skills\rapor\hiz-h3\v2v_e5.jpg	--lowvram --disable-pinned-memory --disable-comfy-compiler	v1.file=turn_e.mp4;v3.megapixels=0.3;105:11.vae_name=minimax_h3_sol_vae_fp16.safetensors merge=tools\h3_merge\v2v_int8.json

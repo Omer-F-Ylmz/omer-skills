@@ -35,6 +35,30 @@ if os.environ.get("KENAR") == "1" and not (GOLD or USEGLB):  # TUR 19: voxel rem
         sm0 = o.modifiers.new("sm0", "SMOOTH"); sm0.factor = 1.0; sm0.iterations = int(os.environ.get("SMIT", "15"))
         bpy.ops.object.modifier_apply(modifier="sm0")
         o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons)); o.data.update()
+if os.environ.get("TOP") == "1" and not (GOLD or USEGLB):  # TUR 21: ust %35 ayri kopya, buyuk voxel remesh+smooth (ust uste paneller tek katman); alt kisim aynen
+    import bmesh as _bm
+    zcut = (mx.z - ctr.z) - float(os.environ.get("TOPF", "0.35")) * size.z
+    tv = float(os.environ.get("TOPV", "0.012")) * size.z
+    for o in list(objs):
+        up = o.copy(); up.data = o.data.copy(); bpy.context.scene.collection.objects.link(up)
+        for obj_, keep_out in ((o, True), (up, False)):  # o: z<zcut+tampon kalir; up: z>zcut kalir
+            bm_ = _bm.new(); bm_.from_mesh(obj_.data)
+            if keep_out:
+                _bm.ops.bisect_plane(bm_, geom=bm_.verts[:] + bm_.edges[:] + bm_.faces[:], plane_co=(0, 0, zcut), plane_no=(0, 0, 1), clear_outer=True)
+            else:
+                _bm.ops.bisect_plane(bm_, geom=bm_.verts[:] + bm_.edges[:] + bm_.faces[:], plane_co=(0, 0, zcut), plane_no=(0, 0, 1), clear_inner=True)
+            bm_.to_mesh(obj_.data); bm_.free()
+        # ust parca: kesit hizasindaki alt govde bbox'indan tek duz sert kutu (siluet korunur, katmanlar yok)
+        bl = _bm.new(); bl.from_mesh(o.data)
+        ring = [v.co for v in bl.verts if abs(v.co.z - zcut) < 0.03 * size.z] or [v.co for v in bl.verts]
+        x0, x1 = min(p.x for p in ring), max(p.x for p in ring); y0, y1 = min(p.y for p in ring), max(p.y for p in ring); bl.free()
+        zt = mx.z - ctr.z; th = max(y1 - y0, 0.012 * size.z)
+        bq = _bm.new(); _bm.ops.create_cube(bq, size=1.0)
+        _bm.ops.scale(bq, vec=(x1 - x0, th, zt - zcut), verts=bq.verts)
+        _bm.ops.translate(bq, vec=((x0 + x1) / 2, (y0 + y1) / 2, (zt + zcut) / 2), verts=bq.verts)
+        bq.to_mesh(up.data); bq.free()
+        up.data.polygons.foreach_set("use_smooth", [False] * len(up.data.polygons)); up.data.update()
+        objs.append(up)
 if GOLD:  # genis nesne: kadraj/isik en buyuk boyuta gore, yuzeyler yumusak
     size = Vector((max(size),) * 3)
     for o in objs:

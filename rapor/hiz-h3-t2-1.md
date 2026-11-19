@@ -140,3 +140,10 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 ## TUR 20 (19 Kas)
 - M1 m3_orta kenar seridi: blender_turntable5.py EDGE=1 (kenar yuzlerinde roughness 0.98, sheen/speküler 0; ek ZERO=1 zemin en alt noktaya) + RECALC=1 KENAR=1 SOL=0. Cam gibi parlak serit buyuk olcude mat/koyu oldu (rapor/hiz-h3/t20/edge1/k_0120.png); ust uc ust uste panel katmanlari (geometri) DURUYOR, ~58/100. Tam 240 kare EEVEE 1152x2048 = 81 s (hedef <=90 TUTTU), rapor/hiz-h3/t20/full (240 png). Komut: EDGE=1 ZERO=1 RECALC=1 KENAR=1 SOL=0 blender -b -P tools/blender_turntable5.py -- <glb> <foto> <cikis> 240 50 1152 2048 1 240 EEVEE 9
 - TUR 20 KALAN (kosulmadi): v2v denoise 0.3 yeni kilavuzla, altin render 96->90 s, altin mentese/plaka delikleri, renk sapmasi olcumu. m3_orta varsayilan YAPILMADI (katman kusuru), gy_foto kalir.
+- H3 `v2v_e5` kravat 5sn mp0.3 adim4 416x736: toplam 164s (orn 113s, vae 7s), VRAM 10905 MiB, RAM 25.4 GB, ok
+
+## TUR 21 (19 Kas)
+- M1 ust %35 yeniden insa: blender_turntable5.py TOP=1 (ust parca silinir, kesit hizasindaki govde bbox'indan tek duz kutu; TRELLIS ust uste 3 panel gitti). Voxel remesh (TOPV 0.004/0.007/0.012) acik yuzeyde parcayi yok etti, vazgecildi. Tam 240 kare EEVEE 1152x2048 = 74 s (hedef <=90 TUTTU), rapor/hiz-h3/t21/final. k_0120 baktim: ust tek duz serit, katman yok; kalan: kesit hizasinda kucuk basamak (alt govdedeki TRELLIS kivrimi) ve kenarda hafif parlak serit; ~62/100 (onceki 58).
+- M2 v2v yeni kilavuzla (turn_e = t21 ilk 120 kare 608x1056): v2v_e5 mp0.3 adim4 416x736 toplam 164 s (orn 113, vae 7), VRAM 10905 MiB, RAM 25.4 GB, ok. Kontak rapor/hiz-h3/v2v_e5.jpg: sekil kilitli, ust duz, ~55/100 (kenar cercevesi azaldi, hala CGI, ust kutu koyu yan yuz gosteriyor). Not: hat kilavuz-kosullu (MiniMaxH3AddGuide), denoise dugumu YOK; 'denoise 0.3' uygulanamadi. Renk sapmasi (kilavuz k60 vs v2v k60, govde ort. RGB): +1.7/+0.8/+1.6 % (hedef <%5 TUTTU); fotografa gore olculmedi.
+- M3 2K buyutme zinciri tur 18'de olculdu (upscayl 31 s; hat 164+31 = ~195 s/5 sn). v2v_e5 icin yeniden calistirilmadi.
+- m3_orta kravat varsayilani YAPILMADI (gy_foto kalir): alt govde kivrimi + kenar serit duruyor.
