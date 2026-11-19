@@ -51,21 +51,40 @@ def maske(foto, dbg):
     x0_, x1_, ya, yb = int(np.floor(X.min())), int(np.ceil(X.max())), int(np.floor(Y.min())), int(np.ceil(Y.max()))
     pad = cv2.copyMakeBorder(im, 0, ext, 0, 0, cv2.BORDER_REFLECT_101) if ext else im  # uc dokusu: son satirlarin aynasi
     ky = int(float(os.environ.get("KNOTY", "0.335")) * h)  # duğüm katlama cizgisi: ustu, cizginin altindaki dokunun aynasiyla degisir (devamli desen, kivrim izi yok)
-    if ky > 0 and os.environ.get("TEXFIX", "2") == "2":  # TEXFIX=2: ayna cizgisini nokta satirlari arasindaki bosluga kaydir, g=0 gercek yansima, bulaniklik yok
+    TF = os.environ.get("TEXFIX", "3")
+    if ky > 0 and TF in ("2", "3"):  # TEXFIX=2: ayna cizgisini nokta satirlari arasindaki bosluga kaydir, g=0 gercek yansima, bulaniklik yok
         gr_ = cv2.cvtColor(pad, cv2.COLOR_BGR2GRAY) if pad.ndim == 3 else pad
         cnt = np.convolve((gr_[:, int(Lf[-1]):int(Rf[-1])] > 180).sum(1).astype(float), np.ones(5) / 5, "same")
         cand = np.arange(max(8, ky - 30), min(ky + 30, len(cnt) // 2))
         rm = np.convolve(gr_[:, int(Lf[-1]):int(Rf[-1])].mean(1), np.ones(5) / 5, "same")  # fotodaki koyu katlama cizgisi (rm dusuk) ayna satiri olmasin
         ok = cand[rm[cand] >= 0.95 * np.median(rm[cand])]
-        ky = int((ok if len(ok) else cand)[np.argmin(cnt[ok if len(ok) else cand])]); print("TEXFIX=2 ayna satiri", ky)
-        pad = pad.copy(); pad[:ky] = pad[ky:2 * ky][::-1]
-    elif ky > 0 and os.environ.get("TEXFIX", "2") == "1":
+        ky = int((ok if len(ok) else cand)[np.argmin(cnt[ok if len(ok) else cand])]); print("TEXFIX=%s ayna satiri" % TF, ky)
+        pad = pad.copy()
+        if TF == "3":  # TUR 38: ayna yerine periyodik kopya; nokta kafesinin vektoru (dy,dx) otokorelasyondan, n-kat tepe / n ile alt-piksel; her satir ozgun dokudan tek ornekleme (bulaniklik birikmez)
+            from numpy.fft import rfft2, irfft2, fftshift
+            rr = (gr_[ky + 20:ky + 470, int(w * .3):int(w * .8)] > 180).astype(np.float32); rr -= rr.mean()
+            ac = fftshift(irfft2(abs(rfft2(rr, s=(rr.shape[0] * 2, rr.shape[1] * 2))) ** 2)); cy, cx = ac.shape[0] // 2, ac.shape[1] // 2
+            _, dy1, dx1 = max((ac[cy + a, cx + b], a, b) for a in range(10, 80) for b in range(-40, 41)); dy, dx = float(dy1), float(dx1)
+            nn = max(1, min(6, (rr.shape[0] - 40) // (2 * dy1)))
+            ex, ey = nn * dx, nn * dy
+            pk = max((ac[cy + int(round(ey)) + a, cx + int(round(ex)) + b], a, b) for a in range(-4, 5) for b in range(-4, 5))
+            a_, b_ = pk[1], pk[2]; yy0, xx0 = cy + int(round(ey)) + a_, cx + int(round(ex)) + b_
+            def sub(m1, c0, p1): d = m1 - 2 * c0 + p1; return 0.0 if d == 0 else 0.5 * (m1 - p1) / d
+            dy = (int(round(ey)) + a_ + sub(ac[yy0 - 1, xx0], ac[yy0, xx0], ac[yy0 + 1, xx0])) / nn
+            dx = (int(round(ex)) + b_ + sub(ac[yy0, xx0 - 1], ac[yy0, xx0], ac[yy0, xx0 + 1])) / nn
+            print("TEXFIX=3 kafes vektoru dy %.2f dx %.2f (n=%d)" % (dy, dx, nn))
+            Ww = pad.shape[1]; yy = np.arange(ky, dtype=np.float32); m0 = np.maximum(np.ceil((ky - yy) / dy), 1)
+            def sm(k):  # k. kafes adimi kaydirmasiyla ornekle
+                mm = m0 + k; return cv2.remap(pad, np.arange(Ww, dtype=np.float32)[None, :] + (mm * dx).astype(np.float32)[:, None], (yy + mm * dy).astype(np.float32)[:, None].repeat(Ww, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
+            pad[:ky] = np.median(np.stack([sm(0), sm(1), sm(2)]), 0).astype(np.uint8)  # 3 adim medyan: foto katlama cizgisi (her adimda 6 px kayar) silinir, kafes noktalari ust uste kalir
+        else: pad[:ky] = pad[ky:2 * ky][::-1]
+    elif ky > 0 and TF == "1":
         g = 14; src_ = pad[ky + g:ky + g + ky].copy()
         if len(src_) == ky: pad = pad.copy(); pad[:ky] = src_[::-1]; pad[ky - 3:ky + g] = cv2.GaussianBlur(pad[ky - 3:ky + g], (1, 5), 0)
     global UVW; UVW = 0
     if sim:  # doku: her satir foto merkez hattina hizali, sabit olcek (desen gerilmez); UV x = (x - satir merkezi)/UVW
         UVW = int(round(wb)) + 4; ysr = np.arange(ya, yb + 1, dtype=np.float32)
-        yq = np.where(ysr < ky, 2 * ky - 1 - ysr, ysr) if ky > 0 else ysr  # ayna bolgesi (y<ky): icerik asagidan aynalandi, merkez de oradan alinir (sag kenar zemin serit tasmasi)
+        yq = np.where(ysr < ky, 2 * ky - 1 - ysr, ysr) if ky > 0 and TF != "3" else ysr  # ayna bolgesi (y<ky): icerik asagidan aynalandi, merkez de oradan alinir (sag kenar zemin serit tasmasi)
         mx_ = (np.interp(yq, rows, Cph)[:, None] + (np.arange(UVW) - (UVW - 1) / 2)[None, :]).astype(np.float32)
         tex = cv2.remap(pad, mx_, np.repeat(ysr[:, None], UVW, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
         cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), tex)
@@ -128,8 +147,9 @@ def kur(arg):  # Blender icinde
             v.co.y += bul * max(-1.0, min(1.0, v.normal.y * 3)) * max(q, 0) ** 0.7  # on/arka yuz normal isaretiyle (bend y'yi kaydirir)
     wa = float(os.environ.get("WAVEA", "0")) * boy  # TUR 35: kumas kivrimi, boyuna cok dusuk genlikli dalga (y yonu), on/arka birlikte
     if wa > 0:
-        zs = [v.co.z for v in o.data.vertices]; lam = 0.18 * boy; hw_ = (max(v.co.x for v in o.data.vertices) - min(v.co.x for v in o.data.vertices)) / 2 or 1
-        for v in o.data.vertices: v.co.y += wa * math.sin(2 * math.pi * (v.co.z - min(zs)) / lam + 1.2 * v.co.x / hw_)
+        import numpy as np; me1 = o.data; n1 = len(me1.vertices); co = np.empty(n1 * 3, np.float32); me1.vertices.foreach_get("co", co); co = co.reshape(-1, 3)
+        lam = 0.18 * boy; hw_ = (co[:, 0].max() - co[:, 0].min()) / 2 or 1  # TUR 38: foreach_get/set (Python dongusu 10 s tutuyordu)
+        co[:, 1] += wa * np.sin(2 * np.pi * (co[:, 2] - co[:, 2].min()) / lam + 1.2 * co[:, 0] / hw_); me1.vertices.foreach_set("co", co.ravel()); me1.update()
     # UV: x->u, z->v silüet bbox'ina gore (turntable5 projeksiyonuyla ayni)
     me = o.data; bm = bmesh.new(); bm.from_mesh(me)
     mn = Vector((min(v.co.x for v in bm.verts), 0, min(v.co.z for v in bm.verts))); mx = Vector((max(v.co.x for v in bm.verts), 0, max(v.co.z for v in bm.verts)))

@@ -252,3 +252,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Bos makinede (GPU %0) tek komut, 3 kosu: WAVEA=0.003 71.3 s ve 64.8 s | WAVEA=0 58.9 s. Render her uc kosuda ayni (44-47 s); fark MODEL adiminda (dalga 17-25 s, dalgasiz 13 s). Dalga ~6-12 s ekliyor, hedef <=60 s yalniz WAVEA=0 ile tutuyor. Dalga gorsel olarak yan karede kenar dalgasi veriyor, on karede ince.
 - isik_kur('urun') karsilastirma tur 36'da yapildi (renk kotu, varsayilan degismedi).
 - Yargi ~68/100. YAPILMADI: dalgayi normal haritasina cevirme, /simplify, test/CI.
+
+## TUR 38 (19 Kas)
+- (1) Ayna dikisi: TEXFIX=3 (duz_urun_model.py). Mirror yerine nokta kafesinin periyodik kopyasi; kafes vektoru otokorelasyondan (dy 27.73, dx -6.46, n=6 tepe/n ile alt-piksel). Kafes kaymasi fotodaki dikey katlama cizgisini ustte egik cizgiye cevirdi -> 3 kafes adimi medyani cizgiyi sildi. on kare: rapor/hiz-h3/t38/b_on_yan.jpg (sol on, sag yan); t37|t38 karsilastirma rapor/hiz-h3/t38/on_t37_t38.jpg, doku tex_t37_t38.jpg.
+- (2) Model adimi profili: GrabCut/maske 1.1-1.6 s; asil maliyet dalga dongusu (`for v in vertices`, Blender adimi 6.5 -> 17 s). foreach_get/foreach_set + numpy: model 7.0-7.8 s, dalgali. Geometri dalgasi korundu (normal haritasina cevirmeye gerek kalmadi).
+- (3) Tek komut dalgali bos makinede: 54.7 s ve 50.1 s (model 7.8/7.0, render 45.5/41.3). Hedef <=60 s dalgali tutuyor. Cikti: rapor/hiz-h3/son/kravat_10s.mp4 (1152x2048, 240 kare, 10.0 sn, ffprobe). Kullanim notu guncellendi.
+- Yargi ~70/100 (kendi, on kareye baktim): desen sureklilik dikisi gitti, kivrim cizgisi gitti; yan karede dalga kenari belirgin, CGI hissi duruyor. YAPILMADI: /simplify, test/CI, hakem (pixeljury/jev).
