@@ -1,3 +1,15 @@
+# H3 + TRELLIS.2 kullanim (RTX 4070 Ti 12 GB; 19 Kas olcumleri)
+
+## VARSAYILAN YOLLAR
+1. **Kravat / yassi urun -> 10 sn 2K video (TEK KOMUT, ~52 s, bos makinede):**
+   `python tools\foto_video.py <foto.png> <cikis_klasoru>` -> `<cikis>\turntable.mp4` (1152x2048, 240 kare, 24 fps).
+   Varsayilanlar (kodda, foto_video.py): SIMETRIK=1 WAVEA=0.001 EDGECOL=0.15 (tur 40; 0.05 ince kalkiyordu) SHEENW=0.3 SPECL=0.1 ROUGH=0.75 TEXFIX=3 DOTK=0.4 DEDUP=1 EEVEE ornek 4.
+   Ornek cikti: `rapor\hiz-h3\son\kravat_10s.mp4`. Kalite: Desktop ~65/100 (tur 41); bagimsiz hakem OLCULEMEDI (ucretsiz kota 429).
+2. **Altin / metal -> video (T2 + Blender):** GLB `C:\AI\ComfyUI-T2\output\hiz-t2\<ad>_Textured_*.glb`; render `set ALTIN=1 DEDUP=2 VOX=0.003 SMIT=50` + `blender -b -P tools\blender_turntable5.py -- <glb> <foto> <cikis> 240 50 1152 2048 1 240 EEVEE 12` = **58 s** (DEDUP=1 128 s). Kalite ~68/100. (Tam komut dizisi: asagida 'Gecmis' TUR 42 satiri.)
+3. **Yazi -> 3D (FLUX.2 klein -> TRELLIS.2):** `python tools\t42_yazi3d_olc.py` (ornek metin icinde) ya da `python tools\gorsel_yazi_3d.py yalniz "<metin>" --ad <ad> --t2 "--sicak --cascade 1024 --adim 5 --texadim 5 --texsize 2048 --faces 40000"`.
+   Sure: **565 s** (t2_ac 103 s ayri + hat 462 s: FLUX 40 s, T2 328 s). Hedef 240 s **TUTMADI**; 3 olcumde T2 328/376/412 s, neden olculemedi (tur 16'daki 220 s tekrarlanmadi). Sunucuyu acik tut; tepe RAM 27.8 GB (32 GB'ta %87).
+
+## Gecmis (eski notlar, kronolojik)
 ﻿# H3 + TRELLIS.2 kullanim (RTX 4070 Ti 12 GB, 19 Kas olcumleri)
 
 ## H3 video (608x1056, turbo 4 adim)
@@ -42,3 +54,4 @@ Kravat turntable (m3_orta GLB, guncel, 19 Kas tur 21): `set EDGE=1 ZERO=1 RECALC
 - TUR 37 KRAVAT VARSAYILAN YOL (duz_urun_model + foto_video): python tools/foto_video.py <foto.png> <cikis_klasoru> -> model + 240 kare 2K (DEDUP, EEVEE ornek 4) + NVENC mp4, 10 sn. Varsayilanlar SIMETRIK=1 WAVEA=0.003 DOTK=0.4 EDGE=1 ZERO=1. Bos makinede 65-71 s (model 17-25, render 45); dalgasiz (WAVEA=0) 59 s. Dalga yalniz model adimini uzatiyor.
 
 - TUR 38 KRAVAT TEK KOMUT (guncel): `python tools/foto_video.py <foto.png> <cikis_klasoru>` -> 1152x2048, 240 kare, 10 sn mp4. Varsayilanlar: SIMETRIK=1 WAVEA=0.003 TEXFIX=3 (periyodik nokta kafesi, ayna yok) DOTK=0.4 EDGE=1 ZERO=1 EEVEE ornek 4. Bos makinede 50-55 s (model 7-8, render 41-46, ffmpeg ~1.5). Dalga artik model adimini uzatmiyor (Python dongusu numpy'a cevrildi). Ornek cikti: rapor/hiz-h3/son/kravat_10s.mp4. Kapatma: TEXFIX=2 (eski ayna), WAVEA=0.
+- TUR 42 ALTIN RENDER: DEDUP=2 (benzersiz 121 kare animasyon modunda 2 aralik + kopya): `set ALTIN=1 DEDUP=2 VOX=0.003 SMIT=50` + blender komutu ... 1 240 EEVEE 12 = 58 s (DEDUP=1 128 s). Yazi->3D tam hat (FLUX+T2) 462 s sicak, hedef 240 s tutmadi.
