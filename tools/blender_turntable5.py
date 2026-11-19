@@ -1,0 +1,188 @@
+"""TUR 9 turntable (kamera sabit, nesne doner; solidify+bevel+bump, arka yuz astar). Ek arg: [motor EEVEE|CYCLES] [ornek]
+TUR 8 turntable: TRELLIS GLB geometri + foto UV projeksiyonu (desen birebir), studyo HDRI + yansimali zemin, +-sal derece salinim.
+Kullanim: blender -b -P blender_turntable2.py -- <glb> <foto_crop.png> <cikis_klasor> [kare=240] [sal_derece=50] [W=1152] [H=2048] [kare_ilk=1] [kare_son=n]
+"""
+import bpy, sys, math, os
+from mathutils import Vector
+a = sys.argv[sys.argv.index("--") + 1:]
+glb, tex, out = a[0], a[1], a[2]
+n = int(a[3]) if len(a) > 3 else 240
+sal = float(a[4]) if len(a) > 4 else 50.0
+W = int(a[5]) if len(a) > 5 else 1152
+H = int(a[6]) if len(a) > 6 else 2048
+f0 = int(a[7]) if len(a) > 7 else 1
+f1 = int(a[8]) if len(a) > 8 else n
+ENG = a[9] if len(a) > 9 else "EEVEE"
+SAMP = int(a[10]) if len(a) > 10 else 24
+GOLD = os.environ.get("ALTIN") == "1"  # TUR 12: duz PBR altin (metallic=1), kesme/solidify yok, guclu HDRI yansimasi
+USEGLB = os.environ.get("USEGLB") == "1"
+os.makedirs(out, exist_ok=True)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=glb)
+objs = [o for o in bpy.context.scene.objects if o.type == "MESH"]
+pts = [o.matrix_world @ Vector(c) for o in objs for c in o.bound_box]
+mn = Vector((min(p[i] for p in pts) for i in range(3))); mx = Vector((max(p[i] for p in pts) for i in range(3)))
+ctr, size = (mn + mx) / 2, mx - mn
+for o in objs: o.location -= ctr
+bpy.context.view_layer.update()
+zmin = mn.z - ctr.z  # gercek en alt nokta (zemin buna oturur)
+if GOLD:  # genis nesne: kadraj/isik en buyuk boyuta gore, yuzeyler yumusak
+    size = Vector((max(size),) * 3)
+    for o in objs:
+        o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons)); o.data.update()
+        vox = float(os.environ.get("VOX", "0.003"))  # TUR 14: voxel remesh (delik/ters normal kapanir) + smooth
+        rm = o.modifiers.new("rm", "REMESH"); rm.mode = "VOXEL"; rm.voxel_size = vox * size.z; rm.use_smooth_shade = True
+        sm_ = o.modifiers.new("sm", "SMOOTH"); sm_.factor = 1.0; sm_.iterations = int(os.environ.get("SMIT", "25"))
+# foto UV (x -> u, z -> v), bbox'a gore
+img = bpy.data.images.load(tex)
+mat = bpy.data.materials.new("kumas"); mat.use_nodes = True
+nt = mat.node_tree; bsdf = nt.nodes["Principled BSDF"]
+tn = nt.nodes.new("ShaderNodeTexImage"); tn.image = img
+mx_ = nt.nodes.new("ShaderNodeMix"); mx_.data_type = "RGBA"; mx_.blend_type = "MULTIPLY"
+mx_.inputs[0].default_value = 1.0; mx_.inputs[7].default_value = (1.0, 1.0, 1.0, 1)
+nt.links.new(tn.outputs[0], mx_.inputs[6])
+geo = nt.nodes.new("ShaderNodeTexCoord"); sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+nt.links.new(geo.outputs["Normal"], sp.inputs[0])
+neg = nt.nodes.new("ShaderNodeMath"); neg.operation = "MULTIPLY"; neg.inputs[1].default_value = -1.0
+nt.links.new(sp.outputs[1], neg.inputs[0])
+mrf = nt.nodes.new("ShaderNodeMapRange"); mrf.inputs[1].default_value = 0.35; mrf.inputs[2].default_value = 0.75
+mrb = nt.nodes.new("ShaderNodeMapRange"); mrb.inputs[1].default_value = 0.35; mrb.inputs[2].default_value = 0.75
+for m_ in (mrf, mrb): m_.inputs[3].default_value = 0.0; m_.inputs[4].default_value = 1.0
+nt.links.new(neg.outputs[0], mrf.inputs[0]); nt.links.new(sp.outputs[1], mrb.inputs[0])
+mk = nt.nodes.new("ShaderNodeMix"); mk.data_type = "RGBA"; mk.inputs[6].default_value = (0.012, 0.012, 0.014, 1)
+nt.links.new(mrf.outputs[0], mk.inputs[0]); nt.links.new(mx_.outputs[2], mk.inputs[7])
+# arka yuz: koyu astar + ince dokuma
+nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 900.0; nz.inputs["Detail"].default_value = 2.0
+bk = nt.nodes.new("ShaderNodeMix"); bk.data_type = "RGBA"; bk.inputs[6].default_value = (0.018, 0.019, 0.026, 1); bk.inputs[7].default_value = (0.035, 0.036, 0.046, 1)
+nt.links.new(nz.outputs["Fac"], bk.inputs[0])
+mk2 = nt.nodes.new("ShaderNodeMix"); mk2.data_type = "RGBA"
+nt.links.new(mrb.outputs[0], mk2.inputs[0]); nt.links.new(mk.outputs[2], mk2.inputs[6]); nt.links.new(bk.outputs[2], mk2.inputs[7])
+nt.links.new(mk2.outputs[2], bsdf.inputs["Base Color"])
+# kumas bump: foto parlakligi + ince dokuma
+bn = nt.nodes.new("ShaderNodeBump"); bn.inputs["Strength"].default_value = 0.35; bn.inputs["Distance"].default_value = 0.002
+nt.links.new(tn.outputs[0], bn.inputs["Height"]); nt.links.new(bn.outputs[0], bsdf.inputs["Normal"])
+bsdf.inputs["Roughness"].default_value = 0.68
+for k, v in (("Sheen Weight", 1.0), ("Sheen Roughness", 0.5), ("Specular IOR Level", 0.15)):
+    if k in bsdf.inputs: bsdf.inputs[k].default_value = v
+if GOLD:
+    for k_ in ("Base Color", "Normal"):
+        for l_ in list(bsdf.inputs[k_].links): nt.links.remove(l_)
+    bsdf.inputs["Base Color"].default_value = (1.0, 0.77, 0.34, 1)
+    bsdf.inputs["Metallic"].default_value = 1.0; bsdf.inputs["Roughness"].default_value = 0.22
+    bsdf.inputs["Sheen Weight"].default_value = 0.0; bsdf.inputs["Specular IOR Level"].default_value = 0.5
+import bmesh
+for o in objs:
+    me = o.data
+    if USEGLB:  # TUR 13: GLB'nin kendi 4096 dokusu, projeksiyon/solidify yok
+        for m_ in o.data.materials:
+            bs_ = m_.node_tree.nodes.get("Principled BSDF")
+            if bs_: bs_.inputs["Roughness"].default_value = 0.65; bs_.inputs["Metallic"].default_value = 0.0
+        continue
+    o.data.materials.clear(); o.data.materials.append(mat)
+    if GOLD: continue
+    bm = bmesh.new(); bm.from_mesh(me)
+    # TUR 11: kirik ust ucu duz kes (bbox/UV sabit kalir, desen kaymaz)
+    zc = (mx.z - ctr.z) - 0.035 * size.z
+    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zc), plane_no=(0, 0, 1), clear_outer=True)
+    if os.environ.get("RECALC") == "1": bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])  # TUR 16: cam testi, normaller disari
+    uv = bm.loops.layers.uv.verify()
+    for f in bm.faces:
+        for l in f.loops:
+            p = l.vert.co
+            l[uv].uv = ((p.x - (mn.x - ctr.x)) / size.x, (p.z - (mn.z - ctr.z)) / size.z)
+    bm.to_mesh(me); bm.free()
+for o in ([] if (GOLD or USEGLB) else objs):
+    sm = o.modifiers.new("sol", "SOLIDIFY"); sm.thickness = 0.012 * size.z; sm.offset = 0.0; sm.use_rim = True
+    bv = o.modifiers.new("bev", "BEVEL"); bv.width = 0.003 * size.z; bv.segments = 2; bv.limit_method = "ANGLE"
+# turntable: nesneler pivot'a bagli, kamera sabit
+pivot = bpy.data.objects.new("pivot", None); bpy.context.scene.collection.objects.link(pivot)
+for o in objs: o.parent = pivot
+sc = bpy.context.scene
+# stüdyo: HDRI aydinlatma + gradyan arka plan + yansimali koyu zemin
+w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
+wt = w.node_tree; wt.nodes.clear()
+env = wt.nodes.new("ShaderNodeTexEnvironment")
+env.image = bpy.data.images.load(os.path.join(os.path.dirname(bpy.app.binary_path), "5.2", "datafiles", "studiolights", "world", "studio.exr"))
+bg = wt.nodes.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value = 3.0 if GOLD else 0.25
+lp = wt.nodes.new("ShaderNodeLightPath"); mix = wt.nodes.new("ShaderNodeMixShader")
+tc = wt.nodes.new("ShaderNodeTexCoord"); sep = wt.nodes.new("ShaderNodeSeparateXYZ")
+ramp = wt.nodes.new("ShaderNodeValToRGB")
+ramp.color_ramp.elements[0].color = (0.045, 0.047, 0.056, 1); ramp.color_ramp.elements[1].color = (0.045, 0.047, 0.056, 1)
+ramp.color_ramp.elements[0].position = 0.35; ramp.color_ramp.elements[1].position = 0.75
+bg2 = wt.nodes.new("ShaderNodeBackground"); out_ = wt.nodes.new("ShaderNodeOutputWorld")
+wt.links.new(tc.outputs["Generated"], sep.inputs[0]); wt.links.new(sep.outputs[2], ramp.inputs[0])
+wt.links.new(ramp.outputs[0], bg2.inputs[0]); wt.links.new(env.outputs[0], bg.inputs[0])
+wt.links.new(lp.outputs["Is Camera Ray"], mix.inputs[0]); wt.links.new(bg.outputs[0], mix.inputs[1]); wt.links.new(bg2.outputs[0], mix.inputs[2])
+wt.links.new(mix.outputs[0], out_.inputs[0])
+# cyclorama (seamless fon)
+import math as _m
+Z = size.z; z0 = (zmin - 0.002 * Z) if GOLD else (-size.z / 2 - 0.02 * size.z); r = 2.5 * Z
+prof = [(-10 * Z, z0), (3 * Z - r, z0)]
+for k in range(1, 13):
+    t = _m.pi / 2 * k / 12; prof.append((3 * Z - r + r * _m.sin(t), z0 + r - r * _m.cos(t)))
+prof.append((3 * Z, z0 + r + 12 * Z))
+vs, fs = [], []
+for (y, z) in prof:
+    vs += [(-60 * Z, y, z), (60 * Z, y, z)]
+for q in range(len(prof) - 1):
+    a_ = 2 * q; fs.append((a_, a_ + 1, a_ + 3, a_ + 2))
+me = bpy.data.meshes.new("cyc"); me.from_pydata(vs, [], fs); me.update()
+fl = bpy.data.objects.new("cyc", me); sc.collection.objects.link(fl)
+for p_ in me.polygons: p_.use_smooth = True
+fm = bpy.data.materials.new("zemin"); fm.use_nodes = True
+fb = fm.node_tree.nodes["Principled BSDF"]; fb.inputs["Base Color"].default_value = (0.03, 0.03, 0.035, 1); fb.inputs["Roughness"].default_value = 0.8
+if GOLD: fb.inputs["Base Color"].default_value = (0.008, 0.008, 0.01, 1)
+fb.inputs["Specular IOR Level"].default_value = 0.05
+# dikey gradyan: dunya Z'sine bagli (zemin-duvar gecisinde sureklilik, ek cizgisi yok)
+fn = fm.node_tree
+gp = fn.nodes.new("ShaderNodeTexCoord"); gs = fn.nodes.new("ShaderNodeSeparateXYZ")
+gm = fn.nodes.new("ShaderNodeMapRange"); gm.interpolation_type = "SMOOTHSTEP"; gm.inputs[1].default_value = 0.0; gm.inputs[2].default_value = 1.0
+gm.inputs[3].default_value = 0.0; gm.inputs[4].default_value = 1.0; gm.clamp = True
+gr = fn.nodes.new("ShaderNodeValToRGB")
+gr.color_ramp.elements[0].color = (0.13, 0.14, 0.17, 1); gr.color_ramp.elements[1].color = (0.045, 0.047, 0.056, 1)
+fn.links.new(gp.outputs["Window"], gs.inputs[0]); fn.links.new(gs.outputs[1], gm.inputs[0])
+fn.links.new(gm.outputs[0], gr.inputs[0]); fn.links.new(gr.outputs[0], fb.inputs["Emission Color"])
+fb.inputs["Emission Strength"].default_value = 1.0
+fl.data.materials.append(fm)
+# yumusak anahtar isik
+bpy.ops.object.light_add(type="SPOT", location=(size.z * 0.8, -size.z * 1.0, size.z * 0.6)); L = bpy.context.object
+L.data.energy = 90 * (size.z ** 2); L.data.spot_size = math.radians(55); L.data.spot_blend = 1.0; L.data.shadow_soft_size = size.z * 0.12
+L.rotation_euler = (Vector((0, 0, 0)) - L.location).to_track_quat("-Z", "Y").to_euler()
+bpy.ops.object.light_add(type="SPOT", location=(-size.z * 0.9, size.z * 1.2, size.z * 0.5)); RL = bpy.context.object
+RL.data.energy = 120 * (size.z ** 2); RL.data.spot_size = math.radians(45); RL.data.spot_blend = 1.0; RL.data.shadow_soft_size = size.z * 0.6
+RL.data.color = (0.8, 0.9, 1.0)
+RL.rotation_euler = (Vector((0, 0, 0)) - RL.location).to_track_quat("-Z", "Y").to_euler()
+if GOLD:  # softbox: ust + iki yan, govdeye yansiyacak cevre
+    for loc_, en_, sz_ in (((0, -0.3 * Z, 1.4 * Z), 400, 1.2 * Z), ((1.3 * Z, -0.8 * Z, 0.3 * Z), 250, 0.9 * Z), ((-1.3 * Z, -0.8 * Z, 0.3 * Z), 250, 0.9 * Z)):
+        bpy.ops.object.light_add(type="AREA", location=loc_); A = bpy.context.object
+        A.data.energy = 0.3 * en_ * Z * Z; A.data.size = sz_
+        A.rotation_euler = (Vector((0, 0, 0)) - A.location).to_track_quat("-Z", "Y").to_euler()
+# kamera
+cam =bpy.data.objects.new("c", bpy.data.cameras.new("c")); sc.collection.objects.link(cam); sc.camera = cam
+cam.data.lens = 32 if GOLD else 85; cam.data.sensor_width = 36
+R = size.z; dist = R * (2.3 if GOLD else 2.9)
+sc.render.resolution_x, sc.render.resolution_y = W, H
+sc.render.image_settings.file_format = "PNG"; sc.render.filepath = os.path.join(out, "k_")
+if ENG == "CYCLES":
+    sc.render.engine = "CYCLES"; sc.cycles.samples = SAMP; sc.cycles.use_adaptive_sampling = True; sc.cycles.use_denoising = True
+    try:
+        sc.cycles.denoiser = "OPENIMAGEDENOISE"
+        pr = bpy.context.preferences.addons["cycles"].preferences; pr.compute_device_type = "OPTIX"; pr.get_devices()
+        for d in pr.devices: d.use = True
+        sc.cycles.device = "GPU"
+    except Exception as e: print("cycles gpu?", e)
+else:
+    sc.render.engine = "BLENDER_EEVEE"
+    try:
+        sc.eevee.use_raytracing = True; sc.eevee.taa_render_samples = SAMP
+    except Exception as e: print("eevee?", e)
+sc.view_settings.view_transform = "Standard"
+sc.frame_start, sc.frame_end = f0, f1
+cam.location = (0, -dist, dist * 0.12)
+cam.rotation_euler = (Vector((0, 0, -size.z * 0.02)) - cam.location).to_track_quat("-Z", "Y").to_euler()
+for f in range(1, n + 1):
+    t = math.sin(2 * math.pi * (f - 1) / n)
+    pivot.rotation_euler = (0, 0, math.radians(sal) * t)
+    pivot.keyframe_insert("rotation_euler", frame=f)
+bpy.ops.render.render(animation=True)
+print("TT2_OK")

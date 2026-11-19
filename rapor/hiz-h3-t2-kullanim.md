@@ -1,0 +1,29 @@
+﻿# H3 + TRELLIS.2 kullanim (RTX 4070 Ti 12 GB, 19 Kas olcumleri)
+
+## H3 video (608x1056, turbo 4 adim)
+- Ayar: tools/h3_onayar.json (INT8 attention + sol VAE, `--lowvram --disable-pinned-memory --disable-comfy-compiler`).
+- 5 sn: ~187 s (taban 224 s), kalite ayni. Calistir: `C:\AI\ComfyUI\.venv\Scripts\python.exe tools\olc_h3.py --ad ad --sn 5 --merge tools/h3_merge/int8attn.json --patch 105:11.vae_name=minimax_h3_sol_vae_fp16.safetensors`
+- 10 sn: tek parca ilk 4 karede sekil bozuluyor; iki 5 sn parca zinciri (`rapor/hiz-h3/zincir10.sh`) ek yerinde sicramasiz, ~376 s. Duz kravat U seklinde katlaniyor, dugum olusmuyor (kabul siniri).
+- 2K ve 2 dk hedefi TUTMADI: 10 sn en iyi ~376 s; buyutme (SeedVR2 647 s) ustune biner.
+
+## Blender turntable (en bozulmasiz 10 sn yolu)
+- Ayar: tools/blender_onayar.json. TRELLIS GLB -> `blender_turntable4.py` EEVEE: 10 sn 1152x2048 = ~90 s (H3'ten hizli, sekil %100 sabit).
+- Gerceklik icin ustune H3 v2v (v2v_int8.json): 5 sn 270 s, renk sapmasi <%0.3, kazanc az; 180 s hedefi tutmadi.
+
+## TRELLIS.2 (3D)
+- Ayar: tools/t2_onayar.json. Kalite = cascade1536 + doku 4096 + adim 8 (~95-100k ucgen, 4096 doku).
+- Soguk 350-400 s; sicak sunucuda art arda 222-247 s (`--sicak`, 3 is dusmeden gecti).
+- Girdi: orijinal foto ver. RMBG + gri zemin iyilestirmedi. Fotodaki isik dokuya gomuluyor (acik seritler/leke).
+- Tek tik hat: `python tools/gorsel_yazi_3d.py <gorsel> ["metin"]` | `... yalniz "metin"` (FLUX.2 klein -> T2). 3 yol da calisti: gorsel 352 s, gorsel+kirmizi cizgili 400 s, yalniz yazi 603 s (tepe VRAM 11.2 GB, baska is acma).
+- M3 varsayilan (`t2_onayar.json` m3_orta): cascade1536 + doku4096 + adim6 + texadim6 + 60k yuz = sicak 83 s (hedef 150 s tuttu), ~55/100.
+- M4 altin kol dugmesi: 694 s (hedef 240 s TUTMADI; sekil adimi 432 s, VRAM 11.7 GB), renk soluk krem ~35/100; PBR/HDRI duzeltmesi tur 12'de.
+- `tools/blender_turntable5.py`: ust uc + golge duzeltmeli turntable (tam 240 kare EEVEE 1152x2048 = 96 s; ALTIN=1 ortam degiskeni duz PBR altin modu (metallic, HDRI, lens 32)).
+- Bilinen kalite: kirmizi cizgili modelde arka yuz duz kirmizi + dugum ustunde mor leke; yalniz-yazi kol dugmesi form dogru, renk soluk krem.
+
+## Ã–mer onayi gereken
+- Yok (2 GB ustu indirme yapilmadi). FastH3/TaoMate 3-4 adim LoRA ve Pixal3D denenmedi.
+
+- blender_turntable5.py ek modlar: ALTIN=1 (zemin en alt noktaya oturur, softbox, smooth; 240 kare 132 s) · USEGLB=1 (GLB'nin kendi dokusu; kravatta renk morlasiyor, onerilmez).
+- TUR 16: altin T2 = cascade1024+tex4096+adim6/6+60k sicak sunucu 220 s (cascade1536 596 s); altin render ornek 9 = 96 s. Kravat m3_orta GLB icin RECALC=1 ortam degiskeni (cam sorunu cozer).
+- TUR 17: v2v hizli = `olc_h3.py --ad x --sn 5 --mp 0.3 --adim 4 --merge tools/h3_merge/v2v_int8.json --patch v1.file=<kilavuz.mp4> --patch v3.megapixels=0.3 --patch 105:11.vae_name=minimax_h3_sol_vae_fp16.safetensors --args "--lowvram --disable-pinned-memory --disable-comfy-compiler"` = 170 s/5 sn, 416x736 (608x1056: 270 s). T2 sicak sunucu acikken v2v kosma (RAM).
+- TUR 17: kravat m3_orta GLB icin `RECALC=1`, EEVEE ornek 9 = 83 s/240 kare; kenarda seffaf serit kusuru var (~60/100).
