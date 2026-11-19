@@ -89,7 +89,9 @@ mrb = nt.nodes.new("ShaderNodeMapRange"); mrb.inputs[1].default_value = 0.35; mr
 for m_ in (mrf, mrb): m_.inputs[3].default_value = 0.0; m_.inputs[4].default_value = 1.0
 nt.links.new(neg.outputs[0], mrf.inputs[0]); nt.links.new(sp.outputs[1], mrb.inputs[0])
 mk = nt.nodes.new("ShaderNodeMix"); mk.data_type = "RGBA"; mk.inputs[6].default_value = (0.012, 0.012, 0.014, 1)
-nt.links.new(mrf.outputs[0], mk.inputs[0]); nt.links.new(mx_.outputs[2], mk.inputs[7])
+if os.environ.get("SIDETEX") == "1": mk.inputs[0].default_value = 1.0  # TUR 24: yan yuzler de on yuz deseni/kumasi (siyah kalin yan yuz giderilir)
+else: nt.links.new(mrf.outputs[0], mk.inputs[0])
+nt.links.new(mx_.outputs[2], mk.inputs[7])
 # arka yuz: koyu astar + ince dokuma
 nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 900.0; nz.inputs["Detail"].default_value = 2.0
 bk = nt.nodes.new("ShaderNodeMix"); bk.data_type = "RGBA"; bk.inputs[6].default_value = (0.018, 0.019, 0.026, 1); bk.inputs[7].default_value = (0.035, 0.036, 0.046, 1)

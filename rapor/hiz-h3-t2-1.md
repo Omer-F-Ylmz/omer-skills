@@ -160,3 +160,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - M3 kravat-maskeli renk olcumu (tools/renk_maske_olc.py, 11 kare, girdi vs v2v 2K): ort sapma %0.54, en kotu kare 1 (kanal-max %6.1; ilk kare), diger kareler <=%2.1. Not: girdi renderin kendisi gri (~100 RGB) — gercek kravat siyah; sapma girdiye gore, gercege gore degil.
 - M4 kare 60 yargisi (t23/v2v_k60.png, sert): ust kutu duz serit ama donuste yan yuz KALIN SIYAH (desensiz, EDGE malzemesi) ve kesit basamagi gorunuyor; desen noktalari beyaz tireye donusmus, doku boyali; ~40/100. Eski ~45'ten iyi degil.
 - TUR 23 KALAN: kutunun yan yuzune on yuzle ayni desen/kumas (yan yuzler EDGE mat-siyah, projeksiyon maskesi disinda), kesit gecisini egimle birlestir, 2K hat 180 s alti (v2v mp0.3 adim4 164-172 s tek basina sinirda; 12 fps v2v + frame interpolation denenmedi).
+
+## TUR 24 (19 Kas)
+- M1 ust kutu yan yuzu: blender_turntable5.py SIDETEX=1 (yan yuzler on yuz desen/kumasini alir; kalin siyah yan yuz gitti). Kare 150 (rapor/hiz-h3/t24/b/k_0150.png): ust kutu desenli, kesit basamagi hala gorunuyor, alt govdede sag kenarda acik parlak serit var; ~50/100 (t23: ~40). Not: ilk denemede yanlis doku (gy_foto.png tam foto) kullandim; dogru doku rapor/hiz-h3/kravat_crop.png.
+- M2 tam 240 kare EEVEE 1152x2048 = 90 s (t24/full; t23'te 76 s, ayni ayar + SIDETEX, sure oynakligi olculdu, hedef <=90 sinirda TUTTU).
+- M3 v2v: Desktop yonu geregi VARSAYILAN TESLIM = yalniz Blender turntable. v2v kravat maskesi histogram eslesmesi YAPILMADI (v2v kilavuz-kosullu, denoise yok); v2v t23'te kravati gri-mavi aciyor, hattan CIKARILDI (varsayilan degil).
+- KALAN: kesit basamagini egimle birlestirme, alt govde sag kenar parlak serit, v2v renk eslemesi (gerekirse).
