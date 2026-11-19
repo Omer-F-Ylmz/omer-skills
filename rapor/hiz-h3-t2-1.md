@@ -235,3 +235,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Sol/ust kenar egikligi: EDGEDEG=1 (dogrusal kenar uydurma) denendi, k_0060 karesinde t33 ile gorsel fark yok (rapor/hiz-h3/t34/foto_t33_t34.jpg). Egim fotodaki silüetin kendisi (kirpim); kontur kodu degistirilmedi, EDGEDEG env zaten var.
 - Tek komut 71.9 s (model 23.8, render 46.6, ffmpeg 1.4); model adimi onceki 9 s'nin 2.6 kati, yuk/ilk-calisma farki olculmedi.
 - Yargi ~66/100 (degismedi). YAPILMADI: isik_kur('urun') karsilastirma, kaynak fotoyu duzeltme (yeni kirpim gerekir), /simplify, test/CI.
+
+## TUR 35 (19 Kas)
+- SIMETRIK=1 (duz_urun_model.py): foto merkez hatti (deg-2 fit) + alt genislik (son %10 medyan), ust = %85 (TOPW), kenarlar merkeze gore ayna, genislik dogrusal; doku her satirda foto merkezine hizali, sabit olcek (UVW), UV x = satir merkezine gore -> desen gerilmiyor. Sol-ust sisme ve ~%33 kirilma gitti (rapor/hiz-h3/t35/on_foto_t33_t35.jpg: foto | t33 | t35).
+- WAVEA=0.003 (boy x 0.003 = 1.5 mm, lam 0.18 boy): boyuna kumas dalgasi; on karede ince, yan karede kenar dalgali (rapor/hiz-h3/t35b/t35_t35b.jpg). foto_video.py ikisini varsayilan acti (SIMETRIK=0 WAVEA=0 ile kapanir).
+- Tek komut: t35 48.2 s (model 8.4, render 38.8), t35b 71.6 s (model 16.9, render 53.6; dalga ile mi yuk mu ayrilmadi).
+- Yargi ~68/100: siluet duzgun, desen olcegi korunuyor; ust sag kenarda kucuk koyu yaka/serit, CGI hissi duruyor. YAPILMADI: isik_kur('urun') karsilastirma, /simplify, test/CI.

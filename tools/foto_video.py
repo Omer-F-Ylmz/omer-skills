@@ -8,7 +8,7 @@ samp = sys.argv[3] if len(sys.argv) > 3 else "4"
 os.makedirs(out, exist_ok=True)
 glb = os.path.join(out, "duz.glb")
 t0 = time.time()
-subprocess.run([sys.executable, os.path.join(T, "duz_urun_model.py"), foto, glb], check=True)
+subprocess.run([sys.executable, os.path.join(T, "duz_urun_model.py"), foto, glb], check=True, env={**dict(SIMETRIK="1", WAVEA="0.003"), **os.environ})  # TUR 35: simetrik siluet + kumas dalgasi (kapatmak: SIMETRIK=0 WAVEA=0)
 dotk = float(os.environ.get("DOTK", "0.4"))  # TUR 33: beyaz nokta solgunlugu; parlak piksellere (v>110) ek kazanc, zemin degismez
 if dotk > 0:
     import numpy as np; from PIL import Image

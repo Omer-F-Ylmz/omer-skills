@@ -34,6 +34,11 @@ def maske(foto, dbg):
         from scipy.ndimage import median_filter
         v = median_filter(v, 41, mode="nearest"); return np.polyval(np.polyfit(rows, v, deg), rows)
     Lf, Rf = np.clip(fit(L), 0, w - 1), np.clip(fit(R), 0, w - 1)
+    sim = os.environ.get("SIMETRIK", "0") == "1"  # TUR 35: merkez hatti + ust/alt genislik; kenarlar merkeze gore ayna, genislik ustten alta dogrusal
+    if sim:
+        Cph = (Lf + Rf) / 2; Cc = np.polyval(np.polyfit(rows, Cph, int(os.environ.get("CDEG", "2"))), rows)
+        nb = max(5, len(rows) // 10); wb = float(np.median((Rf - Lf)[-nb:])); wt = wb * float(os.environ.get("TOPW", "0.85"))
+        Wd = wt + (wb - wt) * (rows - rows[0]) / max(1, rows[-1] - rows[0]); Lf, Rf = Cc - Wd / 2, Cc + Wd / 2
     tip = float(os.environ.get("TIP", "0.75"))  # uc uzunlugu / genislik; 0 = duz kesik
     step = max(1, len(rows) // 40); idx = list(range(0, len(rows), step)) + [len(rows) - 1]
     left = [(Lf[i], rows[i]) for i in idx]; right = [(Rf[i], rows[i]) for i in idx]
@@ -57,7 +62,13 @@ def maske(foto, dbg):
     elif ky > 0 and os.environ.get("TEXFIX", "2") == "1":
         g = 14; src_ = pad[ky + g:ky + g + ky].copy()
         if len(src_) == ky: pad = pad.copy(); pad[:ky] = src_[::-1]; pad[ky - 3:ky + g] = cv2.GaussianBlur(pad[ky - 3:ky + g], (1, 5), 0)
-    cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), pad[ya:yb + 1, max(0, x0_):x1_ + 1])  # UV = silüet bbox -> doku da bbox'a kirpilir
+    global UVW; UVW = 0
+    if sim:  # doku: her satir foto merkez hattina hizali, sabit olcek (desen gerilmez); UV x = (x - satir merkezi)/UVW
+        UVW = int(round(wb)) + 4; ysr = np.arange(ya, yb + 1, dtype=np.float32)
+        mx_ = (np.interp(ysr, rows, Cph)[:, None] + (np.arange(UVW) - (UVW - 1) / 2)[None, :]).astype(np.float32)
+        tex = cv2.remap(pad, mx_, np.repeat(ysr[:, None], UVW, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
+        cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), tex)
+    else: cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), pad[ya:yb + 1, max(0, x0_):x1_ + 1])  # UV = silüet bbox -> doku da bbox'a kirpilir
     c = np.round(pts).astype(int)
     ov = pad.copy(); cv2.polylines(ov, [c.reshape(-1, 1, 2)], True, (0, 255, 0), 2); cv2.imwrite(dbg, ov)
     gy = np.linspace(rows[0], y1 + ext, int(os.environ.get("GROWS", "240")))
@@ -114,13 +125,20 @@ def kur(arg):  # Blender icinde
         for v in me0.vertices:
             q = 1 - ((v.co.x - xm) / hw) ** 2
             v.co.y += bul * max(-1.0, min(1.0, v.normal.y * 3)) * max(q, 0) ** 0.7  # on/arka yuz normal isaretiyle (bend y'yi kaydirir)
+    wa = float(os.environ.get("WAVEA", "0")) * boy  # TUR 35: kumas kivrimi, boyuna cok dusuk genlikli dalga (y yonu), on/arka birlikte
+    if wa > 0:
+        zs = [v.co.z for v in o.data.vertices]; lam = 0.18 * boy; hw_ = (max(v.co.x for v in o.data.vertices) - min(v.co.x for v in o.data.vertices)) / 2 or 1
+        for v in o.data.vertices: v.co.y += wa * math.sin(2 * math.pi * (v.co.z - min(zs)) / lam + 1.2 * v.co.x / hw_)
     # UV: x->u, z->v silüet bbox'ina gore (turntable5 projeksiyonuyla ayni)
     me = o.data; bm = bmesh.new(); bm.from_mesh(me)
     mn = Vector((min(v.co.x for v in bm.verts), 0, min(v.co.z for v in bm.verts))); mx = Vector((max(v.co.x for v in bm.verts), 0, max(v.co.z for v in bm.verts)))
-    uv = bm.loops.layers.uv.verify()
+    uv = bm.loops.layers.uv.verify(); uvw = js.get("uvw", 0)
+    if uvw: import numpy as np; Gy = [g[0] for g in js["grid"]]; Gc = [(g[1] + g[2]) / 2 for g in js["grid"]]
     for fc in bm.faces:
         for l in fc.loops:
-            p = l.vert.co; l[uv].uv = ((p.x - mn.x) / (mx.x - mn.x), (p.z - mn.z) / (mx.z - mn.z))
+            p = l.vert.co; vv = (p.z - mn.z) / (mx.z - mn.z)
+            if uvw: yp = y0 + (1 - vv) * (y1 - y0); cxp = float(np.interp(yp, Gy, Gc)); l[uv].uv = (0.5 + (p.x / s + (x0 + x1) / 2 - cxp) / uvw, vv)
+            else: l[uv].uv = ((p.x - mn.x) / (mx.x - mn.x), vv)
     bm.to_mesh(me); bm.free()
     bpy.ops.export_scene.gltf(filepath=out, export_format="GLB", use_selection=False)
     print("TRIS", len(me.polygons), "BBOX", [round(v, 4) for v in o.dimensions])
@@ -131,7 +149,7 @@ else:
     foto, glb = sys.argv[1], sys.argv[2]
     th = sys.argv[3] if len(sys.argv) > 3 else "0.008"; bend = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BEND", "6"); boy = sys.argv[5] if len(sys.argv) > 5 else "0.5"
     t = time.time(); js = glb + ".kontur.json"
-    w, h, pts = maske(foto, glb + ".kontur.png"); json.dump({"w": w, "h": h, "pts": pts, "grid": GRID}, open(js, "w"))
+    w, h, pts = maske(foto, glb + ".kontur.png"); json.dump({"w": w, "h": h, "pts": pts, "grid": GRID, "uvw": UVW}, open(js, "w"))
     t1 = time.time() - t
     r = subprocess.run([BLENDER, "-b", "-P", os.path.abspath(__file__), "--", js, glb, th, bend, boy, "--build"], capture_output=True, text=True, timeout=300, env=dict(os.environ))
     print([l for l in r.stdout.splitlines() if l.startswith("TRIS")], r.returncode, r.stderr[-300:])
