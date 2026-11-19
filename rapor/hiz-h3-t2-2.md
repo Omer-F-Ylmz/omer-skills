@@ -12,3 +12,7 @@
 - Altin: t42_altin2/k_0120 Desktop gozu ~68/100; render sure 58.4 s DEDUP=2 (DEDUP=1 128.6 s); kare farki max 1-2/255 (bazi kenar karelerde 6-15/255, EEVEE gurultusu).
 - Yazi->3D ipuclari: cascade1024 + 40k yuz uygulandi (T2 328 s); denenmedi: girdide nesneyi kadrajin %85'ine kirpma (yazi girdisinde FLUX ciktisi), T2 --lowvram/--reserve-vram. Tepe VRAM 6.7-7.3 GB (12 GB'in altinda) -> VRAM tavani hipotezi bu olcumde DOGRULANMADI; RAM tepe 27.8 GB (%87) olasi aday, ama olculmedi.
 - Kullanim notu: rapor/hiz-h3-t2-kullanim.md yeniden yazildi (VARSAYILAN YOLLAR + Gecmis).
+
+## TUR 45
+- Yazi->3D kadraj kirpma (--kirp 0.85, tools/gorsel_yazi_3d.py + tools/t45_yazi3d_kirp.py): T2 340 s (onceki 328/376/412), hat 502 s (FLUX 57 s; onceki 462), t2_ac 97 s, toplam 599 s. Kazanc YOK; hedef 240 s TUTMADI. GLB: C:\AI\ComfyUI-T2\output\hiz-t2\t45_altin_kirp_Textured_00001_.glb.
+- Denenmedi: T2 --lowvram (VRAM tepe 6.7-7.3 GB, tavan hipotezi zaten dogrulanmadi; makinede ~55 python sureci, RAM %76 bostayken). DUR: dort olcum 328-412 s bandinda, neden olculemedi; sonraki adim yuksuz makinede tek olcum + RAM izleme.
