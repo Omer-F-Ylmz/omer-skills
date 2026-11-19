@@ -102,6 +102,13 @@ nt.links.new(mk2.outputs[2], bsdf.inputs["Base Color"])
 # kumas bump: foto parlakligi + ince dokuma
 bn = nt.nodes.new("ShaderNodeBump"); bn.inputs["Strength"].default_value = 0.35; bn.inputs["Distance"].default_value = 0.002
 nt.links.new(tn.outputs[0], bn.inputs["Height"]); nt.links.new(bn.outputs[0], bsdf.inputs["Normal"])
+if os.environ.get("WEAVE"):  # TUR 29: CC0 kumas dokuma normal haritasi (ambientCG), UV'de tekrarli; foto-bump'in altina zincirlenir
+    wi = nt.nodes.new("ShaderNodeTexImage"); wi.image = bpy.data.images.load(os.environ["WEAVE"]); wi.image.colorspace_settings.name = "Non-Color"
+    wc = nt.nodes.new("ShaderNodeTexCoord"); wm = nt.nodes.new("ShaderNodeMapping"); _ws = float(os.environ.get("WEAVESCALE", "14"))
+    wm.inputs["Scale"].default_value = (_ws, _ws * 2.0, _ws)
+    nt.links.new(wc.outputs["UV"], wm.inputs[0]); nt.links.new(wm.outputs[0], wi.inputs[0])
+    wn = nt.nodes.new("ShaderNodeNormalMap"); wn.inputs["Strength"].default_value = float(os.environ.get("WEAVESTR", "0.6"))
+    nt.links.new(wi.outputs[0], wn.inputs["Color"]); nt.links.new(wn.outputs[0], bn.inputs["Normal"])
 bsdf.inputs["Roughness"].default_value = 0.68
 for k, v in (("Sheen Weight", 1.0), ("Sheen Roughness", 0.5), ("Specular IOR Level", 0.15)):
     if k in bsdf.inputs: bsdf.inputs[k].default_value = v

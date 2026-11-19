@@ -200,3 +200,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - HIZ bos makinede (nvidia-smi %0, 577 MiB, baska GPU sureci yok; yalniz Windows kabugu): tek komut foto_video.py ornek 4 = model 5.3 s + render 47.2 s + ffmpeg 1.9 s = 54.4 s (<=60 s HEDEF TUTTU; ilk kosu 81.8 s: model 30.9 s soguk onbellek). Yuk altinda 123 s idi.
 - Yargi ~58-60/100: renk/golge/ufuk tamam; kalan CGI hissi (kumas dokuma normal haritasi yok, yalniz foto-luminans bump), ust kenar hafif egik. >=65 henuz degil.
 - YAPILMADI: k3 CC0 kumas normal (varlik_indir), isik_kur('urun') karsilastirma, RIFE / 576x1024+upscayl / 2 surec (hiz hedefi zaten tuttu), /simplify.
+
+## TUR 29 (19 Kas)
+- k3 yapildi: ambientCG Fabric030 (CC0, 1K NormalGL; Desktop\Claude ile yapilanlar\hiz-h3-t2\doku) -> blender_turntable5.py WEAVE/WEAVESCALE/WEAVESTR (UV'de tekrarli normal map, foto-bump'a zincirli). foto_video.py varsayilan: WEAVESTR=0.9, WEAVESCALE=14, TEXGAIN 2.7->3.0 (dokuma normal kareyi koyulastirdi: sapma %5.62 -> TEXGAIN 3.0 ile %3.86).
+- Olcum (varsayilan, tek komut, bos makine nvidia-smi %0/577 MiB): model 5.2 + render 37.4 + ffmpeg 0.8 = 43.5 s. Renk sapmasi %3.86 (<%5). Kare: rapor/hiz-h3/t29/zoom_t28_w2.jpg (sol t28, sag dokumali).
+- Yargi ~60/100: dokuma hafif ince/duzenli, fark kucuk; nokta p95 146 -> 131 (benekler biraz soldu). Kalan: kivrim cizgisinde (TEXFIX aynalama yeri) soluk yatay dikis izi, CGI hissi tam gitmedi. >=65 DEGIL.
+- YAPILMADI: isik_kur('urun') karsilastirma, RIFE/upscayl/2 surec (hiz hedefi zaten tutuyor), /simplify.

@@ -10,7 +10,7 @@ glb = os.path.join(out, "duz.glb")
 t0 = time.time()
 subprocess.run([sys.executable, os.path.join(T, "duz_urun_model.py"), foto, glb], check=True)
 t1 = time.time()
-env = dict(os.environ, NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1", EXPO="0.4", TEXGAIN="2.7", FLOORK="0.002")  # TUR 28: renk sapmasi <%5 + temas golgesi
+env = dict(dict(NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1", EXPO="0.4", TEXGAIN="3.0", FLOORK="0.002", WEAVESTR="0.9", WEAVESCALE="14", WEAVE=os.path.expanduser(r"~\Desktop\Claude ile yapılanlar\hiz-h3-t2\doku\Fabric030\Fabric030_1K-JPG_NormalGL.jpg")), **os.environ)  # TUR 29: ambientCG Fabric030 (CC0) dokuma normal  # TUR 28: renk sapmasi <%5 + temas golgesi
 kare = os.path.join(out, "kare"); os.makedirs(kare, exist_ok=True)
 subprocess.run([BL, "-b", "-P", os.path.join(T, "blender_turntable5.py"), "--", glb, glb + ".tex.png", kare,
                 "240", "50", "1152", "2048", "1", "240", "EEVEE", samp], env=env, check=True, stdout=subprocess.DEVNULL)
