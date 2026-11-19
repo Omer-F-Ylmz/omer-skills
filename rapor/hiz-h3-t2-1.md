@@ -230,3 +230,8 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Ust kenar/sol egiklik: BEND=0 denendi (duz_urun_model.py BEND env), t32 ile ayni -> neden bend degil, kontur (foto kirpimindaki silüet egimi). Duzeltilmedi.
 - Tek komut 49.3 s (model 9.2, render 38.9, ffmpeg 1.2).
 - Yargi ~66/100. YAPILMADI: sol kontur dogrultma, isik_kur('urun') karsilastirma, /simplify.
+
+## TUR 34 (19 Kas)
+- Sol/ust kenar egikligi: EDGEDEG=1 (dogrusal kenar uydurma) denendi, k_0060 karesinde t33 ile gorsel fark yok (rapor/hiz-h3/t34/foto_t33_t34.jpg). Egim fotodaki silüetin kendisi (kirpim); kontur kodu degistirilmedi, EDGEDEG env zaten var.
+- Tek komut 71.9 s (model 23.8, render 46.6, ffmpeg 1.4); model adimi onceki 9 s'nin 2.6 kati, yuk/ilk-calisma farki olculmedi.
+- Yargi ~66/100 (degismedi). YAPILMADI: isik_kur('urun') karsilastirma, kaynak fotoyu duzeltme (yeni kirpim gerekir), /simplify, test/CI.
