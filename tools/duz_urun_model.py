@@ -46,7 +46,15 @@ def maske(foto, dbg):
     x0_, x1_, ya, yb = int(np.floor(X.min())), int(np.ceil(X.max())), int(np.floor(Y.min())), int(np.ceil(Y.max()))
     pad = cv2.copyMakeBorder(im, 0, ext, 0, 0, cv2.BORDER_REFLECT_101) if ext else im  # uc dokusu: son satirlarin aynasi
     ky = int(float(os.environ.get("KNOTY", "0.335")) * h)  # duğüm katlama cizgisi: ustu, cizginin altindaki dokunun aynasiyla degisir (devamli desen, kivrim izi yok)
-    if ky > 0 and os.environ.get("TEXFIX", "1") == "1":
+    if ky > 0 and os.environ.get("TEXFIX", "2") == "2":  # TEXFIX=2: ayna cizgisini nokta satirlari arasindaki bosluga kaydir, g=0 gercek yansima, bulaniklik yok
+        gr_ = cv2.cvtColor(pad, cv2.COLOR_BGR2GRAY) if pad.ndim == 3 else pad
+        cnt = np.convolve((gr_[:, int(Lf[-1]):int(Rf[-1])] > 180).sum(1).astype(float), np.ones(5) / 5, "same")
+        cand = np.arange(max(8, ky - 30), min(ky + 30, len(cnt) // 2))
+        rm = np.convolve(gr_[:, int(Lf[-1]):int(Rf[-1])].mean(1), np.ones(5) / 5, "same")  # fotodaki koyu katlama cizgisi (rm dusuk) ayna satiri olmasin
+        ok = cand[rm[cand] >= 0.95 * np.median(rm[cand])]
+        ky = int((ok if len(ok) else cand)[np.argmin(cnt[ok if len(ok) else cand])]); print("TEXFIX=2 ayna satiri", ky)
+        pad = pad.copy(); pad[:ky] = pad[ky:2 * ky][::-1]
+    elif ky > 0 and os.environ.get("TEXFIX", "2") == "1":
         g = 14; src_ = pad[ky + g:ky + g + ky].copy()
         if len(src_) == ky: pad = pad.copy(); pad[:ky] = src_[::-1]; pad[ky - 3:ky + g] = cv2.GaussianBlur(pad[ky - 3:ky + g], (1, 5), 0)
     cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), pad[ya:yb + 1, max(0, x0_):x1_ + 1])  # UV = silüet bbox -> doku da bbox'a kirpilir

@@ -206,3 +206,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Olcum (varsayilan, tek komut, bos makine nvidia-smi %0/577 MiB): model 5.2 + render 37.4 + ffmpeg 0.8 = 43.5 s. Renk sapmasi %3.86 (<%5). Kare: rapor/hiz-h3/t29/zoom_t28_w2.jpg (sol t28, sag dokumali).
 - Yargi ~60/100: dokuma hafif ince/duzenli, fark kucuk; nokta p95 146 -> 131 (benekler biraz soldu). Kalan: kivrim cizgisinde (TEXFIX aynalama yeri) soluk yatay dikis izi, CGI hissi tam gitmedi. >=65 DEGIL.
 - YAPILMADI: isik_kur('urun') karsilastirma, RIFE/upscayl/2 surec (hiz hedefi zaten tutuyor), /simplify.
+
+## TUR 30 (19 Kas)
+- Dikis izi giderildi: duz_urun_model.py TEXFIX=2 (varsayilan): ayna cizgisi nokta satirlari arasi bosluga kayar, g=0 gercek yansima, bulaniklik yok; fotodaki koyu katlama satiri ayna satiri secilmez (ilk denemede koyu cizgi cikti, rm filtresiyle duzeldi). Once/sonra: rapor/hiz-h3/t30/t29_vs_t30.jpg (sag: iz yok).
+- Olcum bos makine: tek komut 46.7 s (model 5.7 + render 40.0 + ffmpeg 0.9). Renk sapmasi %2.31 (<%5); nokta p95 foto 158 / kare 124 (t29: 131 -> daha soluk, TEXGAIN yeniden ayar adayi).
+- Yargi ~62/100: iz yok, renk/golge/ufuk tamam; kalan CGI hissi, beyaz noktalar foto'dan soluk. >=65 DEGIL.
+- YAPILMADI: isik_kur('urun') karsilastirma, RIFE/upscayl/2 surec, /simplify.
