@@ -182,7 +182,7 @@ me = bpy.data.meshes.new("cyc"); me.from_pydata(vs, [], fs); me.update()
 fl = bpy.data.objects.new("cyc", me); sc.collection.objects.link(fl)
 for p_ in me.polygons: p_.use_smooth = True
 fm = bpy.data.materials.new("zemin"); fm.use_nodes = True
-fb = fm.node_tree.nodes["Principled BSDF"]; fb.inputs["Base Color"].default_value = (0.03, 0.03, 0.035, 1); fb.inputs["Roughness"].default_value = 0.8
+fb = fm.node_tree.nodes["Principled BSDF"]; _fk = float(os.environ.get("FLOORK", "0.01")); fb.inputs["Base Color"].default_value = (_fk, _fk, _fk * 1.15, 1); fb.inputs["Roughness"].default_value = 0.8  # FLOORK: zemin yansima/aydinlanma payi (ufuk cizgisi testi)
 if GOLD: fb.inputs["Base Color"].default_value = (0.008, 0.008, 0.01, 1)
 fb.inputs["Specular IOR Level"].default_value = 0.05
 # dikey gradyan: dunya Z'sine bagli (zemin-duvar gecisinde sureklilik, ek cizgisi yok)

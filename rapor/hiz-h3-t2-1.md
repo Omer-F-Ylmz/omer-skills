@@ -177,3 +177,16 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Desktop t25 yargisi ~45/100: KRAVATIN SIVRI V UCU YOK (alt duz kesik) = en buyuk kusur; sol kontur basamagi; zemin-duvar ufuk cizgisi gorunuyor; hacim yok. Hiz isinden ONCE bunlar.
 - Blender skill araclari: /blender-oturum + /blender-uretim; bpy_kontrol, isik_kur('urun'), varlik_indir (CC0 kumas normal), blender_dogrula --glb, blender_gorunum, gpu_kilit.
 - TUR 26: DEDUP=1 render 55-77 s (eski 92-101), foto_video.py tek komut 82 s (ornek 9), ornek 4 ~64 s render; kalite ayni (t26/s4_vs_s9_k150.jpg). Kalan: (b) RIFE ara-doldurma, (c) 576x1024+upscayl, (d) 2 surec, kalite hedefi >=65 tutmadi (~58).
+
+## DESKTOP YONU 16:04 (TUR 27 bunu oku — json 'TUR 27+ NOTU' tur basladiktan 1 dk sonra eklendi)
+- KOK NEDEN: rapor/hiz-h3/kravat_crop.png'nin kendisi alttan kesik, fotoda sivri uc YOK. Once C:\AI\_t2 orijinal fotoda uc var mi bak; yoksa duz_urun_model.py UC=1 ile simetrik V uc (~90-100 derece, yukseklik ~ genislik*0.5), desen alttan kesintisiz devam. Sonra ufuk cizgisi + 2-3 mm hacim. Hiz sonra.
+
+## TUR 26b (19 Kas, kalite)
+- Kok neden V ucu: kravat_crop.png fotodan KESIK (alt kenar kadraj siniri), foto'da uc yok; maske/epsilon degil. duz_urun_model.py TIP=0.75 (uc boyu/genislik) alt kenara sivri V ekler, doku ucta son satirlarin aynasi.
+- Kontur: satir bazli sol/sag kenar, medyan(41)+polinom(deg 3) -> basamak/tirtik gitti; kontur yerine duzgun satir x sutun izgara (GROWS=240, GCOLS=16) -> triangulasyon capraz kirisigi gitti. Siluet IoU (fit vs GrabCut maske, uc haric) = 0.979 (>=0.95).
+- Hacim: BULGE=0.005 (orta hat 2.5 mm sisme, kenar 0), normal isaretiyle (ilk denemede y isareti bend'den bozuldu, siyah serit; duzeltildi).
+- Dugum katlama izi: TEXFIX=1, KNOTY=0.335: doku ust %33.5 bolumu cizgi altindaki dokunun aynasi (kivrim cizgisi gitti, desen devamli).
+- Ufuk cizgisi: kok neden aydinlanan zemin ile duvar parlaklik basamagi; blender_turntable5.py FLOORK (zemin taban rengi) varsayilan 0.03 -> 0.01 (t26/floork.jpg), ufuk gorunmuyor, hafif golge kaliyor.
+- Tek komut (foto_video.py ornek 4): model 40.8 s (makine yuklu; bos makinede 8 s), render 71.2 s, ffmpeg 11.2 s = 123 s. 60 s hedefi TUTMADI (yuk altinda). Kare: rapor/hiz-h3/t26/tek3_kontak.jpg, q6_k150.jpg.
+- Sert puan ~55-60/100 (V uc, duzgun kontur, hacim, ufuk, dugum izi duzeldi; kalan: desen kare 1'de gri-soluk (isik), kumas bump yok, CGI hissi). >=65 henuz DEGIL. Hiz maddeleri (RIFE, 576x1024+upscayl, 2 surec) yapilmadi.
+- /simplify commit oncesi calistirilmadi (kucuk betik degisikligi).
