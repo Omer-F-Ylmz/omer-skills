@@ -1,0 +1,25 @@
+"""TEK KOMUT: foto -> duz urun GLB (duz_urun_model.py) -> 240 kare 2K turntable (DEDUP=1) -> mp4 (10 sn, 24 fps).
+Kullanim: python tools/foto_video.py <foto.png> <cikis_klasoru> [ornek=4]"""
+import os, subprocess, sys, time
+T = os.path.dirname(os.path.abspath(__file__))
+BL = r"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe"
+foto, out = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
+samp = sys.argv[3] if len(sys.argv) > 3 else "4"
+os.makedirs(out, exist_ok=True)
+glb = os.path.join(out, "duz.glb")
+t0 = time.time()
+subprocess.run([sys.executable, os.path.join(T, "duz_urun_model.py"), foto, glb], check=True)
+t1 = time.time()
+env = dict(os.environ, NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1")
+kare = os.path.join(out, "kare"); os.makedirs(kare, exist_ok=True)
+subprocess.run([BL, "-b", "-P", os.path.join(T, "blender_turntable5.py"), "--", glb, glb + ".tex.png", kare,
+                "240", "50", "1152", "2048", "1", "240", "EEVEE", samp], env=env, check=True, stdout=subprocess.DEVNULL)
+t2 = time.time()
+mp4 = os.path.join(out, "turntable.mp4")
+ff = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", os.path.join(kare, "k_%04d.png")]
+try:  # NVENC 2.6 s, libx264 17 s
+    subprocess.run(ff + ["-c:v", "h264_nvenc", "-preset", "p4", "-cq", "18", "-pix_fmt", "yuv420p", mp4], check=True, env=env, timeout=300)
+except subprocess.CalledProcessError:
+    subprocess.run(ff + ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", mp4], check=True, env=env, timeout=300)
+t3 = time.time()
+print(f"model {t1-t0:.1f}s render {t2-t1:.1f}s ffmpeg {t3-t2:.1f}s TOPLAM {t3-t0:.1f}s -> {mp4}")

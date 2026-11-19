@@ -236,5 +236,15 @@ for f in range(1, n + 1):
     t = math.sin(2 * math.pi * (f - 1) / n)
     pivot.rotation_euler = (0, 0, math.radians(sal) * t)
     pivot.keyframe_insert("rotation_euler", frame=f)
-bpy.ops.render.render(animation=True)
+if os.environ.get("DEDUP") == "1":  # TUR 26: ayni aci = ayni kare; benzersiz acilari bir kez render et, kalanlari kopyala
+    import shutil
+    seen = {}
+    for f in range(f0, f1 + 1):
+        key = round(math.sin(2 * math.pi * (f - 1) / n), 9) + 0.0
+        dst = os.path.join(out, "k_%04d.png" % f)
+        if key in seen: shutil.copyfile(seen[key], dst); continue
+        sc.frame_set(f); sc.render.filepath = dst[:-4]; bpy.ops.render.render(write_still=True); seen[key] = dst
+    print("DEDUP unique", len(seen), "of", f1 - f0 + 1)
+else:
+    bpy.ops.render.render(animation=True)
 print("TT2_OK")
