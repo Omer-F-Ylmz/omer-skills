@@ -65,7 +65,8 @@ def maske(foto, dbg):
     global UVW; UVW = 0
     if sim:  # doku: her satir foto merkez hattina hizali, sabit olcek (desen gerilmez); UV x = (x - satir merkezi)/UVW
         UVW = int(round(wb)) + 4; ysr = np.arange(ya, yb + 1, dtype=np.float32)
-        mx_ = (np.interp(ysr, rows, Cph)[:, None] + (np.arange(UVW) - (UVW - 1) / 2)[None, :]).astype(np.float32)
+        yq = np.where(ysr < ky, 2 * ky - 1 - ysr, ysr) if ky > 0 else ysr  # ayna bolgesi (y<ky): icerik asagidan aynalandi, merkez de oradan alinir (sag kenar zemin serit tasmasi)
+        mx_ = (np.interp(yq, rows, Cph)[:, None] + (np.arange(UVW) - (UVW - 1) / 2)[None, :]).astype(np.float32)
         tex = cv2.remap(pad, mx_, np.repeat(ysr[:, None], UVW, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
         cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), tex)
     else: cv2.imwrite(dbg.replace(".kontur.png", ".tex.png"), pad[ya:yb + 1, max(0, x0_):x1_ + 1])  # UV = silüet bbox -> doku da bbox'a kirpilir

@@ -1,0 +1,3 @@
+a_wave 71.3s exit=0 | ['model 25.3s render 44.6s ffmpeg 1.3s TOPLAM 71.2s -> C:\\Projeler\\omer-skills\\rapor\\hiz-h3\\t37\\a_wave\\turntable.mp4']
+b_wave0 58.9s exit=0 | ['model 13.3s render 44.3s ffmpeg 1.1s TOPLAM 58.7s -> C:\\Projeler\\omer-skills\\rapor\\hiz-h3\\t37\\b_wave0\\turntable.mp4']
+a2_wave 64.8s exit=0 | ['model 17.2s render 46.5s ffmpeg 1.1s TOPLAM 64.7s -> C:\\Projeler\\omer-skills\\rapor\\hiz-h3\\t37\\a2_wave\\turntable.mp4']

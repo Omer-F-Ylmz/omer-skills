@@ -246,3 +246,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - ISIKKUR=1 (blender_turntable5.py): el ayari spotlar yerine isik_kur.kur('urun') uc nokta alan isigi. k_0060 foto | taban | isik_kur: rapor/hiz-h3/t36/foto_taban_isikkur.jpg. isik_kur sicak/kahverengi renk kaymasi (K=5000), foto notr antrasit -> taban daha yakin; kumas hissi biraz daha iyi ama renk kotu. Varsayilan DEGISMEDI (ISIKKUR kapali).
 - Sure (tek olcum, tekrar yok): taban 79.1 s, WAVEA=0 59.2 s, ISIKKUR 70.3 s. Dalga ~20 s eklemis gorunuyor, tek kosudan fazla kanit yok.
 - Yargi ~68/100 (degismedi). YAPILMADI: ust sag koyu yaka/serit, /simplify, test/CI.
+
+## TUR 37 (19 Kas)
+- Ust sag koyu serit KOK NEDEN: doku ayna bolgesinde (y<ky) icerik asagidan aynalaniyor ama ornekleme merkezi eski satirdan aliniyordu -> sag kenarda foto zemini tasiyordu. duz_urun_model.py: yq=2*ky-1-y ile merkez de aynalandi. On kare k_0001 ust bolge temiz (rapor/hiz-h3/t37/ust_on.jpg).
+- Bos makinede (GPU %0) tek komut, 3 kosu: WAVEA=0.003 71.3 s ve 64.8 s | WAVEA=0 58.9 s. Render her uc kosuda ayni (44-47 s); fark MODEL adiminda (dalga 17-25 s, dalgasiz 13 s). Dalga ~6-12 s ekliyor, hedef <=60 s yalniz WAVEA=0 ile tutuyor. Dalga gorsel olarak yan karede kenar dalgasi veriyor, on karede ince.
+- isik_kur('urun') karsilastirma tur 36'da yapildi (renk kotu, varsayilan degismedi).
+- Yargi ~68/100. YAPILMADI: dalgayi normal haritasina cevirme, /simplify, test/CI.
