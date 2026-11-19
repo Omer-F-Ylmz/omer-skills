@@ -10,7 +10,7 @@ glb = os.path.join(out, "duz.glb")
 t0 = time.time()
 subprocess.run([sys.executable, os.path.join(T, "duz_urun_model.py"), foto, glb], check=True)
 t1 = time.time()
-env = dict(os.environ, NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1")
+env = dict(os.environ, NOCUT="1", ZERO="1", SOL="0", EDGE="1", DEDUP="1", EXPO="0.4", TEXGAIN="2.7", FLOORK="0.002")  # TUR 28: renk sapmasi <%5 + temas golgesi
 kare = os.path.join(out, "kare"); os.makedirs(kare, exist_ok=True)
 subprocess.run([BL, "-b", "-P", os.path.join(T, "blender_turntable5.py"), "--", glb, glb + ".tex.png", kare,
                 "240", "50", "1152", "2048", "1", "240", "EEVEE", samp], env=env, check=True, stdout=subprocess.DEVNULL)

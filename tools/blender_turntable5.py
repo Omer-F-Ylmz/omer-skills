@@ -229,6 +229,20 @@ else:
         sc.eevee.use_raytracing = True; sc.eevee.taa_render_samples = SAMP
     except Exception as e: print("eevee?", e)
 sc.view_settings.view_transform = "Standard"
+sc.view_settings.exposure = float(os.environ.get("EXPO", "0"))  # TUR 28: foto renk/parlaklik eslemesi
+_tg = float(os.environ.get("TEXGAIN", "1")); mx_.inputs[7].default_value = (_tg, _tg, _tg, 1)
+if os.environ.get("CONTACT", "1") == "1" and not GOLD:  # TUR 28: uc altinda yumusak temas golgesi (radyal gradyan, zemine dogru)
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, z0 + 0.0005 * Z)); cs = bpy.context.object
+    cs.scale = (0.14 * Z, 0.14 * Z, 1); cm = bpy.data.materials.new("temas"); cm.use_nodes = True; cm.surface_render_method = "BLENDED"; cn = cm.node_tree
+    for n_ in list(cn.nodes): cn.nodes.remove(n_)
+    tc_ = cn.nodes.new("ShaderNodeTexCoord"); gr_ = cn.nodes.new("ShaderNodeTexGradient"); gr_.gradient_type = "SPHERICAL"
+    mp_ = cn.nodes.new("ShaderNodeMapping"); mp_.inputs["Location"].default_value = (-0.5, -0.5, 0); cr_ = cn.nodes.new("ShaderNodeValToRGB")
+    cr_.color_ramp.elements[0].position = 0.5; cr_.color_ramp.elements[0].color = (1, 1, 1, 1); cr_.color_ramp.elements[1].position = 1.0; cr_.color_ramp.elements[1].color = (0.35, 0.35, 0.35, 1)
+    em_ = cn.nodes.new("ShaderNodeEmission"); em_.inputs["Color"].default_value = (0, 0, 0, 1)
+    tr_ = cn.nodes.new("ShaderNodeBsdfTransparent"); mxs = cn.nodes.new("ShaderNodeMixShader"); ou_ = cn.nodes.new("ShaderNodeOutputMaterial")
+    cn.links.new(tc_.outputs["UV"], mp_.inputs[0]); cn.links.new(mp_.outputs[0], gr_.inputs[0]); cn.links.new(gr_.outputs["Fac"], cr_.inputs[0])
+    cn.links.new(cr_.outputs[0], mxs.inputs[0]); cn.links.new(em_.outputs[0], mxs.inputs[1]); cn.links.new(tr_.outputs[0], mxs.inputs[2]); cn.links.new(mxs.outputs[0], ou_.inputs[0])
+    cs.data.materials.append(cm)
 sc.frame_start, sc.frame_end = f0, f1
 cam.location = (0, -dist, dist * 0.12)
 cam.rotation_euler = (Vector((0, 0, -size.z * 0.02)) - cam.location).to_track_quat("-Z", "Y").to_euler()

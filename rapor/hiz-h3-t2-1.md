@@ -181,6 +181,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 ## DESKTOP YONU 16:04 (TUR 27 bunu oku — json 'TUR 27+ NOTU' tur basladiktan 1 dk sonra eklendi)
 - KOK NEDEN: rapor/hiz-h3/kravat_crop.png'nin kendisi alttan kesik, fotoda sivri uc YOK. Once C:\AI\_t2 orijinal fotoda uc var mi bak; yoksa duz_urun_model.py UC=1 ile simetrik V uc (~90-100 derece, yukseklik ~ genislik*0.5), desen alttan kesintisiz devam. Sonra ufuk cizgisi + 2-3 mm hacim. Hiz sonra.
 
+## DESKTOP YONU 16:25 (TUR 28)
+- t26/q6_k150 baktim: V uc VAR, kontur temiz, ufuk cizgisi YOK (iyi) -> ~55/100. Kalan: kravat havada duruyor gibi (uc altinda temas golgesi yok, z=0 ve AO/kontak golgesi kontrol), ust kenar duz kesik ve hafif sola egik, desen gri-soluk, kumas dokusu yok (CGI). oto-devam 16:21'de json bozuk oldugu icin cokmustu; Desktop duzeltti ve elle kuyruga aldi.
+
 ## TUR 26b (19 Kas, kalite)
 - Kok neden V ucu: kravat_crop.png fotodan KESIK (alt kenar kadraj siniri), foto'da uc yok; maske/epsilon degil. duz_urun_model.py TIP=0.75 (uc boyu/genislik) alt kenara sivri V ekler, doku ucta son satirlarin aynasi.
 - Kontur: satir bazli sol/sag kenar, medyan(41)+polinom(deg 3) -> basamak/tirtik gitti; kontur yerine duzgun satir x sutun izgara (GROWS=240, GCOLS=16) -> triangulasyon capraz kirisigi gitti. Siluet IoU (fit vs GrabCut maske, uc haric) = 0.979 (>=0.95).
@@ -190,3 +193,10 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Tek komut (foto_video.py ornek 4): model 40.8 s (makine yuklu; bos makinede 8 s), render 71.2 s, ffmpeg 11.2 s = 123 s. 60 s hedefi TUTMADI (yuk altinda). Kare: rapor/hiz-h3/t26/tek3_kontak.jpg, q6_k150.jpg.
 - Sert puan ~55-60/100 (V uc, duzgun kontur, hacim, ufuk, dugum izi duzeldi; kalan: desen kare 1'de gri-soluk (isik), kumas bump yok, CGI hissi). >=65 henuz DEGIL. Hiz maddeleri (RIFE, 576x1024+upscayl, 2 surec) yapilmadi.
 - /simplify commit oncesi calistirilmadi (kucuk betik degisikligi).
+
+## TUR 28 (19 Kas)
+- q6_k150 sert puan ~50/100: kravat havada (temas golgesi yok), renk %30 koyu (foto 94 vs kare 65, nokta p95 158 vs 102) = gri-soluk.
+- Duzeltme (blender_turntable5.py EXPO/TEXGAIN/CONTACT, foto_video.py varsayilan EXPO=0.4 TEXGAIN=2.7 FLOORK=0.002; tools/renk_sapma.py yeni): 2K karede kravat bolgesi renk sapmasi %30.5 -> %3.9 (<%5 tuttu); uc altinda yumusak temas golgesi (BLENDED radyal), ufuk cizgisi yok. Once/sonra: rapor/hiz-h3/t28/t26_vs_t28_k150.jpg (t28 kare tam 2K h2.7/k_0150.png).
+- HIZ bos makinede (nvidia-smi %0, 577 MiB, baska GPU sureci yok; yalniz Windows kabugu): tek komut foto_video.py ornek 4 = model 5.3 s + render 47.2 s + ffmpeg 1.9 s = 54.4 s (<=60 s HEDEF TUTTU; ilk kosu 81.8 s: model 30.9 s soguk onbellek). Yuk altinda 123 s idi.
+- Yargi ~58-60/100: renk/golge/ufuk tamam; kalan CGI hissi (kumas dokuma normal haritasi yok, yalniz foto-luminans bump), ust kenar hafif egik. >=65 henuz degil.
+- YAPILMADI: k3 CC0 kumas normal (varlik_indir), isik_kur('urun') karsilastirma, RIFE / 576x1024+upscayl / 2 surec (hiz hedefi zaten tuttu), /simplify.
