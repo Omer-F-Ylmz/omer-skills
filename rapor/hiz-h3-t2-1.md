@@ -241,3 +241,8 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - WAVEA=0.003 (boy x 0.003 = 1.5 mm, lam 0.18 boy): boyuna kumas dalgasi; on karede ince, yan karede kenar dalgali (rapor/hiz-h3/t35b/t35_t35b.jpg). foto_video.py ikisini varsayilan acti (SIMETRIK=0 WAVEA=0 ile kapanir).
 - Tek komut: t35 48.2 s (model 8.4, render 38.8), t35b 71.6 s (model 16.9, render 53.6; dalga ile mi yuk mu ayrilmadi).
 - Yargi ~68/100: siluet duzgun, desen olcegi korunuyor; ust sag kenarda kucuk koyu yaka/serit, CGI hissi duruyor. YAPILMADI: isik_kur('urun') karsilastirma, /simplify, test/CI.
+
+## TUR 36 (19 Kas)
+- ISIKKUR=1 (blender_turntable5.py): el ayari spotlar yerine isik_kur.kur('urun') uc nokta alan isigi. k_0060 foto | taban | isik_kur: rapor/hiz-h3/t36/foto_taban_isikkur.jpg. isik_kur sicak/kahverengi renk kaymasi (K=5000), foto notr antrasit -> taban daha yakin; kumas hissi biraz daha iyi ama renk kotu. Varsayilan DEGISMEDI (ISIKKUR kapali).
+- Sure (tek olcum, tekrar yok): taban 79.1 s, WAVEA=0 59.2 s, ISIKKUR 70.3 s. Dalga ~20 s eklemis gorunuyor, tek kosudan fazla kanit yok.
+- Yargi ~68/100 (degismedi). YAPILMADI: ust sag koyu yaka/serit, /simplify, test/CI.

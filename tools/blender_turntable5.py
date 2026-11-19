@@ -212,6 +212,10 @@ bpy.ops.object.light_add(type="SPOT", location=(-size.z * 0.9, size.z * 1.2, siz
 RL.data.energy = 120 * (size.z ** 2); RL.data.spot_size = math.radians(45); RL.data.spot_blend = 1.0; RL.data.shadow_soft_size = size.z * 0.6
 RL.data.color = (0.8, 0.9, 1.0)
 RL.rotation_euler = (Vector((0, 0, 0)) - RL.location).to_track_quat("-Z", "Y").to_euler()
+if os.environ.get("ISIKKUR") == "1" and not GOLD:  # TUR 36: el ayari spotlar yerine isik_kur('urun') uc nokta alan isigi (karsilastirma)
+    bpy.data.objects.remove(L); bpy.data.objects.remove(RL)
+    sys.path.insert(0, r"C:\Projeler\omer-skills\skills\blender-uretim\references"); import isik_kur
+    isik_kur.kur("urun", boyut_m=size.z)
 if GOLD:  # softbox: ust + iki yan, govdeye yansiyacak cevre
     for loc_, en_, sz_ in (((0, -0.3 * Z, 1.4 * Z), 400, 1.2 * Z), ((1.3 * Z, -0.8 * Z, 0.3 * Z), 250, 0.9 * Z), ((-1.3 * Z, -0.8 * Z, 0.3 * Z), 250, 0.9 * Z)):
         bpy.ops.object.light_add(type="AREA", location=loc_); A = bpy.context.object

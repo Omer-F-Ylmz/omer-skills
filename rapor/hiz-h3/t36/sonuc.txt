@@ -1,0 +1,3 @@
+a_taban 79,1s exit=0
+b_wave0 59,2s exit=0
+c_isikkur 70,3s exit=0
