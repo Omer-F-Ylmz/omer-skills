@@ -91,7 +91,7 @@ for o in objs:
             p = l.vert.co
             l[uv].uv = ((p.x - (mn.x - ctr.x)) / size.x, (p.z - (mn.z - ctr.z)) / size.z)
     bm.to_mesh(me); bm.free()
-for o in ([] if (GOLD or USEGLB) else objs):
+for o in ([] if (GOLD or USEGLB or os.environ.get("SOL") == "0") else objs):  # TUR 18: SOL=0 -> solidify/bevel yok (m3_orta kenar seridi testi)
     sm = o.modifiers.new("sol", "SOLIDIFY"); sm.thickness = 0.012 * size.z; sm.offset = 0.0; sm.use_rim = True
     bv = o.modifiers.new("bev", "BEVEL"); bv.width = 0.003 * size.z; bv.segments = 2; bv.limit_method = "ANGLE"
 # turntable: nesneler pivot'a bagli, kamera sabit

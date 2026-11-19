@@ -27,3 +27,4 @@
 - TUR 16: altin T2 = cascade1024+tex4096+adim6/6+60k sicak sunucu 220 s (cascade1536 596 s); altin render ornek 9 = 96 s. Kravat m3_orta GLB icin RECALC=1 ortam degiskeni (cam sorunu cozer).
 - TUR 17: v2v hizli = `olc_h3.py --ad x --sn 5 --mp 0.3 --adim 4 --merge tools/h3_merge/v2v_int8.json --patch v1.file=<kilavuz.mp4> --patch v3.megapixels=0.3 --patch 105:11.vae_name=minimax_h3_sol_vae_fp16.safetensors --args "--lowvram --disable-pinned-memory --disable-comfy-compiler"` = 170 s/5 sn, 416x736 (608x1056: 270 s). T2 sicak sunucu acikken v2v kosma (RAM).
 - TUR 17: kravat m3_orta GLB icin `RECALC=1`, EEVEE ornek 9 = 83 s/240 kare; kenarda seffaf serit kusuru var (~60/100).
+- TUR 18: v2v 2K = `python tools/v2v_buyut2k.py <v2v.mp4> <cikti.mp4>` (416x736 -> 1152x2048, 5 sn icin 31 s; toplam v2v+buyutme ~201 s). blender_turntable5.py SOL=0 kenar seridini gidermedi (geometri kaynakli).
