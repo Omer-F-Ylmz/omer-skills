@@ -263,3 +263,8 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Yan kare duzeltmesi (Desktop notu): (1) WAVEA 0.003 -> 0.001 (foto_video.py varsayilan); yanda yilan kivrim kayboldu. (2) Kenar/yan yuz rengi saf siyahtan (0.012) antrasite (EDGECOL=0.05, blender_turntable5.py) - kok neden: mk karisiminin A girdisi; BKGAIN etkisizdi (arka astar, kenar degil). (3) Sheen/speküler/roughness env ile dusuruldu (SHEENW 0.3, SPECL 0.1, ROUGH 0.75). Yan kare orta bolge medyan lum 92.0 vs on 90.7 (+%1.4, hedef +-%15).
 - Uclu (on/45/yan) kare: rapor/hiz-h3/t39/uclu_e.jpg (tools/uclu_kare.py; hizli tek kare denemesi tools/kare_dene.py). Tek komut bos makinede 52.0 s (model 9.3, render 41.4). mp4: rapor/hiz-h3/son/kravat_10s.mp4 yenilendi.
 - Not: kenar yuzu ~3-4 mm gorunuyor; yan karedeki donus tek kare olcusunde beklenenden az (50 deg sal), neden incelenmedi. YAPILMADI: /simplify, test/CI, hakem (pixeljury/jev). Yargi ~62-65/100 yan kare, yan acida kenar hala belirgin CGI.
+
+## TUR 40 (19 Kas)
+- Kenar bandi: EDGECOL 0.05 -> 0.15 (foto_video.py + kare_dene.py varsayilan). Olcum (kare 61, y=1000): kenar lum 0.05 ile ~20-30 (kumas ~90, yani kapkara), 0.15 ile ~57, 0.35 ile ~107 (kumastan acik, fazla). Uclu kare: rapor/hiz-h3/t40/ec0.15/uclu.jpg, ec0.35/uclu.jpg. 0.15 koyu antrasit, siyah degil.
+- Tek komut: model 13.6 + render 49.7 + ffmpeg 1.3 = 64.5 s (t39'da 52.0). Makine yuku/GPU baska surec kontrol EDILMEDI -> hedef <=60 s bu kosuda tutmadi, neden olculmedi. mp4: rapor/hiz-h3/son/kravat_10s.mp4 (ignore'da) yenilendi.
+- YAPILMADI: yan karedeki donus az (50 deg sal) nedeni, /simplify, test/CI, hakem (pixeljury/jev). Yargi ~65/100 yan kare.
