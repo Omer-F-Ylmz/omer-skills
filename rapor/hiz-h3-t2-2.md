@@ -25,4 +25,11 @@
 ## TUR SONU OZET (19 Kas, tur 47)
 - Varsayilan yollar: Kravat `tools\foto_video.py` tek komut ~52 s; Altin render DEDUP=2 58 s; Yazi->3D `tools\gorsel_yazi_3d.py yalniz "<metin>" --kirp 0.85 --t2 "--sicak --cascade 1024 --adim 5 --texadim 5 --texsize 2048 --faces 40000"`: T2 290-303 s, hat 391-453 s, t2_ac ayri ~100 s. Detay: rapor/hiz-h3-t2-kullanim.md.
 - Puanlar: Desktop gozu kravat ~65, altin ~68; bagimsiz hakem (gemini-3.1-flash-lite) kravat 35, altin 40 (tek kucuk model).
-- Kalan: yazi->3D 240 s tutmadi; Pages/sec izni yok; ikinci bagimsiz hakem (Gemini 3.7/3.8-flash 503, 2.5-flash 404); test/CI kosulmadi; commit YAPILMADI (auto mode PowerShell cagrisini dogrulayamadi).
+- Kalan: yazi->3D 240 s tutmadi; Pages/sec izni yok; ikinci bagimsiz hakem (Gemini 3.7/3.8-flash 503, 2.5-flash 404); test/CI kosulmadi; commit ATILDI: d410f83f (tur 47; onceki "YAPILMADI" notu eskiydi).
+
+## TUR 48 (PROMPT-1) - kismi, 21:xx
+- (1) foto_video.py BT.709: yeni mp4 bt709/tv etiketli, 3.16->3.71 Mbps, MAE R 1.60->0.93 (BT.709 zorlu cozum); kravat zemini medyan fark eski ve yeni -1/-1/0 => bu kravatta olculebilir renk kaymasi YOKTU. Sure model 62.8 + render 50.4 + ffmpeg 1.8 = 114.9 s (model adimi yuk altinda 62.8 s). tools/t48_renk_olc.py. Kare: rapor/hiz-h3/t48_a.
+- (2) VIEW A/B (tools/t48_view_ab.py, rapor/hiz-h3/t48_b, t48_c, t48_d): kravat on/yan zemin Standard 81/102, AgX 78/101, Khronos 58/86 (foto 91). Kirpma>=250: Standard yan %1.15, AgX 0. Khronos on kareyi %34 karartiyor, on/yan oran sorunu (yan +25%) degismiyor -> kravatta Standard KALDI. Altin: Khronos+EXPO 0.3 daha doygun (Standard soluk sampanya) -> altin modunda varsayilan oldu (blender_turntable5.py). Altin render suresi yeniden OLCULMEDI.
+- (3) Kumas/kenar (tools/t48_kumas_ab.py, rapor/hiz-h3/t48_e): bevel 0.006/4 seg, WEAVESTR 0.3, ROUGH 0.45, SHEENW 0.5 gozle ayirt edilmiyor; hakem gemini-3.1-flash-lite b=35, d=35 (a 503) -> +10 hedefi TUTMADI. Hakem kusuru: kenar tirtiklanmasi; EEVEE 4 vs 16 ornek kenar bandi AYNI => neden AA degil, kenar yuzu UV/geometri (dikey serit). Varsayilan degismedi; BEVW/BEVSEG env'i duz_urun_model.py'ye eklendi (varsayilan eski).
+- (4) Yazi->3D --kirp 0.75 + FLUX base A/B: YAPILMADI (baglam siniri). (5) kullanim notu / Obsidian ders: YAPILMADI.
+- Sonraki gercek adim: kenar bandi dikey seritlenmesi (kenar yuzu UV), sonra (4).

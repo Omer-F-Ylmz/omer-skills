@@ -136,7 +136,7 @@ def kur(arg):  # Blender icinde
     sub = o.modifiers.new("sub", "SUBSURF"); sub.subdivision_type = "SIMPLE"; sub.levels = 0 if "grid" in js else 4; sub.render_levels = sub.levels
     bd = o.modifiers.new("bend", "SIMPLE_DEFORM"); bd.deform_method = "BEND"; bd.deform_axis = "X"; bd.angle = math.radians(bend)
     so = o.modifiers.new("sol", "SOLIDIFY"); so.thickness = th * boy; so.offset = 0.0; so.use_rim = True
-    bv = o.modifiers.new("bev", "BEVEL"); bv.width = 0.002 * boy; bv.segments = 2; bv.limit_method = "ANGLE"
+    bv = o.modifiers.new("bev", "BEVEL"); bv.width = float(os.environ.get("BEVW", "0.002")) * boy; bv.segments = int(os.environ.get("BEVSEG", "2")); bv.limit_method = "ANGLE"
     bpy.ops.object.convert(target="MESH")
     for p_ in o.data.polygons: p_.use_smooth = True
     bul = float(os.environ.get("BULGE", "0.005")) * boy  # hacim: orta hat boyunca sisme, kenarlarda 0

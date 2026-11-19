@@ -247,8 +247,9 @@ else:
     try:
         sc.eevee.use_raytracing = True; sc.eevee.taa_render_samples = SAMP
     except Exception as e: print("eevee?", e)
-sc.view_settings.view_transform = "Standard"
-sc.view_settings.exposure = float(os.environ.get("EXPO", "0"))  # TUR 28: foto renk/parlaklik eslemesi
+sc.view_settings.view_transform = os.environ.get("VIEW", "Khronos PBR Neutral" if GOLD else "Standard")  # TUR 48: altinda Khronos daha doygun (Standard soluk sampanya); kravatta AgX/Khronos kazanc vermedi ->  Standard; PROMPT-1: A/B "Khronos PBR Neutral" (urun rengi sadik, parlak noktada sert kirpma yok) / "AgX"
+if os.environ.get("LOOK"): sc.view_settings.look = os.environ["LOOK"]
+sc.view_settings.exposure = float(os.environ.get("EXPO", "0.3" if GOLD else "0"))  # TUR 28: foto renk/parlaklik eslemesi
 _tg = float(os.environ.get("TEXGAIN", "1")); mx_.inputs[7].default_value = (_tg, _tg, _tg, 1)
 if os.environ.get("VGAIN"):  # TUR 32: ust,orta,alt dogrusal kazanc (UV V uzerinden) -> isik dusumunu telafi, foto bolgesel parlakligi
     _vg = [float(x) for x in os.environ["VGAIN"].split(",")]
@@ -285,6 +286,18 @@ if os.environ.get("DEDUP") == "1":  # TUR 26: ayni aci = ayni kare; benzersiz ac
         if key in seen: shutil.copyfile(seen[key], dst); continue
         sc.frame_set(f); sc.render.filepath = dst[:-4]; bpy.ops.render.render(write_still=True); seen[key] = dst
     print("DEDUP unique", len(seen), "of", f1 - f0 + 1)
+elif os.environ.get("DEDUP") == "2" and f0 == 1 and f1 == n and n % 4 == 0:  # animasyon modu 2 surekli aralik: k=0..n/4 ve k=n/2+1..3n/4, kalani kopya
+    import shutil
+    q = n // 4; fn = lambda k: os.path.join(out, "k_%04d.png" % (k + 1))
+    for a_, b_ in ((1, q + 1), (n // 2 + 2, 3 * n // 4 + 1)):
+        sc.frame_start, sc.frame_end = a_, b_; bpy.ops.render.render(animation=True)
+    for k in range(n):
+        if q < k < n // 2: src = n // 2 - k
+        elif k == n // 2: src = 0
+        elif k > 3 * n // 4: src = 3 * n // 2 - k
+        else: continue
+        shutil.copyfile(fn(src), fn(k))
+    print("DEDUP2 done")
 else:
     bpy.ops.render.render(animation=True)
 print("TT2_OK")

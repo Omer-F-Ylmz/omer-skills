@@ -15,9 +15,14 @@ PYT = r"C:\AI\venv-t2\Scripts\python.exe"
 T2IN = r"C:\AI\ComfyUI-T2\input"
 PORT = 8188
 U = f"http://127.0.0.1:{PORT}"
-ON = ("a single complete object centered on a plain solid light grey seamless background, "
-      "three-quarter view from slightly above, entire object fully in frame, soft even studio lighting, "
-      "sharp fine surface detail, no text, no shadow on the background, no other objects. ")
+# PROMPT-1: klein distilled CFG=1 -> negatif istem tamamen atilir; "no X" yazmak X'i cagirir. Hepsi olumlu, ozne once.
+ON = ("Studio product photograph for 3D reconstruction. The object stands alone, centered, "
+      "occupying about three quarters of the frame with clear margin on every side, seen in three-quarter view from slightly above. "
+      "Clean uniform light grey seamless backdrop, evenly lit and spotless. Large soft diffused key light with gentle fill, "
+      "neutral 5500K white balance, true-to-life accurate colors, balanced exposure with detail in highlights and shadows, "
+      "shadowless backdrop with only a faint soft contact shadow under the object. Tack-sharp focus across the whole object, crisp clean edges, "
+      "fine physically accurate surface texture and material detail, smooth clean geometry, plain unmarked surfaces. "
+      "Shot on a 100mm macro lens at f/11, high resolution.")
 
 
 def api(yol, veri=None, t=30):
@@ -127,7 +132,7 @@ def main():
     if ref and not metin:
         hedef = ref
     else:
-        istem = (f"Edit the object in the reference image as follows, keep it a single complete object: {metin}. " if ref else "") + ON + ("" if ref else metin)
+        istem = (f"Edit the object in the reference image: {metin}. Keep its shape, proportions, colors and materials identical everywhere else. " if ref else f"{metin}. ") + ON
         hedef = flux(istem, a.ad, a.seed, ref)
     dst = os.path.join(T2IN, a.ad + ".png")
     from PIL import Image

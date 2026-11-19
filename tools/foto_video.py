@@ -21,10 +21,12 @@ subprocess.run([BL, "-b", "-P", os.path.join(T, "blender_turntable5.py"), "--", 
                 "240", "50", "1152", "2048", "1", "240", "EEVEE", samp], env=env, check=True, stdout=subprocess.DEVNULL)
 t2 = time.time()
 mp4 = os.path.join(out, "turntable.mp4")
-ff = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", os.path.join(kare, "k_%04d.png")]
-try:  # NVENC 2.6 s, libx264 17 s
-    subprocess.run(ff + ["-c:v", "h264_nvenc", "-preset", "p4", "-cq", "18", "-pix_fmt", "yuv420p", mp4], check=True, env=env, timeout=300)
+ff = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", "24", "-i", os.path.join(kare, "k_%04d.png"),
+      "-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int,format=yuv420p",
+      "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-movflags", "+faststart"]  # PROMPT-1: RGB->YUV BT.601 varsayilan + etiketsiz = oynaticida renk kaymasi
+try:  # NVENC 2.6 s, libx264 17 s; -b:v 0 olmadan -cq bit hizi tavanina takilir (2K'da bloklanma)
+    subprocess.run(ff + ["-c:v", "h264_nvenc", "-preset", "p5", "-tune", "hq", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-spatial-aq", "1", "-temporal-aq", "1", "-bf", "3", mp4], check=True, env=env, timeout=300)
 except subprocess.CalledProcessError:
-    subprocess.run(ff + ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", mp4], check=True, env=env, timeout=300)
+    subprocess.run(ff + ["-c:v", "libx264", "-preset", "slow", "-tune", "film", "-crf", "18", mp4], check=True, env=env, timeout=300)
 t3 = time.time()
 print(f"model {t1-t0:.1f}s render {t2-t1:.1f}s ffmpeg {t3-t2:.1f}s TOPLAM {t3-t0:.1f}s -> {mp4}")
