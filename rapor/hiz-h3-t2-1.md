@@ -218,3 +218,9 @@ Not: sol VAE 10sn'de yavaş (vae 129s vs 41s) -> yalnız 5sn'de kullan.
 - Duzeltme: foto_video.py EXPO=0, TEXGAIN=1.0. Yeni render 94/94/63 -> ort. sapma %-4.2 (hedef <%10 tuttu), ama bolgesel: ust +16%, alt -28% (anahtar isik dikey gradyani; LIGHTD 2.5/4 degistirmedi, FILL dolgu isigi cok hassas/yararsiz, varsayilan kapali). Kare: rapor/hiz-h3/t31/foto_t30_t31.jpg.
 - Tek komut 53.0 s (model 9.7, render 42.0, ffmpeg 1.2). Yeni env: LIGHTD, FILL (varsayilan etkisiz).
 - Kalan: dikey parlaklik gradyani (alt koyu), noktalar fotodan soluk, isik_kur('urun') karsilastirmasi, ust kenar egikligi, uc alti temas golgesi. Yapilmadi: /simplify.
+
+## TUR 32 (19 Kas)
+- Kok neden bolgesel gradyan: dokunun kendisi (duz.glb.tex.png ust/orta/alt 99/98/77) + isik dusumu; anahtar isik yuksekligi (LIGHTH 0/-0.3), koni (LIGHTS 55-120, LIGHTB) ve mesafe (LIGHTD) etkisiz (alt 64-75 kaldi). Cozum: UV V uzerinden ust/orta/alt dogrusal kazanc rampasi (VGAIN="0.57,0.98,2.09", foto_video.py varsayilan; iterasyonla 3 olcum).
+- Olcum (kravat ic seridi, noktalar haric medyan, ust/orta/alt): foto 82/99/84, render 84.3/98.0/83.7 (sapma <%3). tools/bolge_olc.py + tools/isik_tara32.py (tek kare tarama). Kare: rapor/hiz-h3/t32/foto_t31_t32.jpg (foto | t31 | t32).
+- Tek komut 60.4 s (model 10.9, render 47.8, ffmpeg 1.7); onceki 53.0, yuk/ilk-calisma farki olculmedi, neden arastirilmadi.
+- Yargi ~64/100: gradyan duzgun, renk foto ile uyumlu; noktalar hala foto'dan soluk, CGI hissi, ust kenar egikligi duruyor. YAPILMADI: isik_kur('urun') karsilastirma, noktalar, ust kenar, /simplify.

@@ -205,8 +205,8 @@ fb.inputs["Emission Strength"].default_value = 1.0
 fl.data.materials.append(fm)
 # yumusak anahtar isik
 LD = float(os.environ.get("LIGHTD", "1"))  # TUR 31: anahtar isik mesafesi carpani (uzaklasinca dikey gradyan duzlesir, enerji LD^2)
-bpy.ops.object.light_add(type="SPOT", location=(size.z * 0.8 * LD, -size.z * 1.0 * LD, size.z * 0.6 * LD)); L = bpy.context.object
-L.data.energy = 90 * (size.z ** 2) * LD * LD; L.data.spot_size = math.radians(55); L.data.spot_blend = 1.0; L.data.shadow_soft_size = size.z * 0.12
+bpy.ops.object.light_add(type="SPOT", location=(size.z * 0.8 * LD, -size.z * 1.0 * LD, size.z * float(os.environ.get("LIGHTH", "0.6")) * LD)); L = bpy.context.object  # TUR 32: anahtar isik yuksekligi (alt koyulugu)
+L.data.energy = 90 * (size.z ** 2) * LD * LD; L.data.spot_size = math.radians(float(os.environ.get("LIGHTS", "55"))); L.data.spot_blend = float(os.environ.get("LIGHTB", "1.0")); L.data.shadow_soft_size = size.z * 0.12
 L.rotation_euler = (Vector((0, 0, 0)) - L.location).to_track_quat("-Z", "Y").to_euler()
 bpy.ops.object.light_add(type="SPOT", location=(-size.z * 0.9, size.z * 1.2, size.z * 0.5)); RL = bpy.context.object
 RL.data.energy = 120 * (size.z ** 2); RL.data.spot_size = math.radians(45); RL.data.spot_blend = 1.0; RL.data.shadow_soft_size = size.z * 0.6
@@ -244,6 +244,13 @@ else:
 sc.view_settings.view_transform = "Standard"
 sc.view_settings.exposure = float(os.environ.get("EXPO", "0"))  # TUR 28: foto renk/parlaklik eslemesi
 _tg = float(os.environ.get("TEXGAIN", "1")); mx_.inputs[7].default_value = (_tg, _tg, _tg, 1)
+if os.environ.get("VGAIN"):  # TUR 32: ust,orta,alt dogrusal kazanc (UV V uzerinden) -> isik dusumunu telafi, foto bolgesel parlakligi
+    _vg = [float(x) for x in os.environ["VGAIN"].split(",")]
+    vc = nt.nodes.new("ShaderNodeTexCoord"); vs = nt.nodes.new("ShaderNodeSeparateXYZ"); vr = nt.nodes.new("ShaderNodeValToRGB")
+    vr.color_ramp.elements[0].position = 0.0; vr.color_ramp.elements[0].color = (_vg[2] * _tg,) * 3 + (1,)
+    vr.color_ramp.elements[1].position = 1.0; vr.color_ramp.elements[1].color = (_vg[0] * _tg,) * 3 + (1,)
+    ve = vr.color_ramp.elements.new(0.5); ve.color = (_vg[1] * _tg,) * 3 + (1,)
+    nt.links.new(vc.outputs["UV"], vs.inputs[0]); nt.links.new(vs.outputs[1], vr.inputs[0]); nt.links.new(vr.outputs[0], mx_.inputs[7])
 if os.environ.get("CONTACT", "1") == "1" and not GOLD:  # TUR 28: uc altinda yumusak temas golgesi (radyal gradyan, zemine dogru)
     bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, z0 + 0.0005 * Z)); cs = bpy.context.object
     cs.scale = (0.14 * Z, 0.14 * Z, 1); cm = bpy.data.materials.new("temas"); cm.use_nodes = True; cm.surface_render_method = "BLENDED"; cn = cm.node_tree
