@@ -41,4 +41,5 @@ Kaynak: IG reel DgSeWFpNI_H (28 Kas 2026). Üç parça: `marketing-skills@market
 ## Kurulum durumu
 - marketing-skills 2.14.29 (commit 2bf95ed) kurulu.
 - agent-reach skill'i `~/.claude/skills/agent-reach`; twitter-cli + OpenCLI kurulu.
-- Reddit/Instagram/LinkedIn/Facebook için: Chrome'a OpenCLI uzantısı + o sitelerde giriş. X için: `agent-reach configure twitter-cookies`.
+- X: cookie girildi (28 Kas), `TWITTER_AUTH_TOKEN`/`TWITTER_CT0` kullanıcı ortamında. Çalışan: `twitter -c user-posts <hesap> --max N`, `twitter -c user <hesap>`, `twitter -c tweet <id>`, `twitter -c feed`. BOZUK: `twitter search` (0.8.5, HTTP 404, ClientTransaction) — X araması için Exa (`site:x.com <sorgu>`) ya da hedef hesapların `user-posts`'u kullanılır; twitter-cli yeni sürüm çıkınca `pipx upgrade twitter-cli` + search tekrar denenir.
+- Reddit/Instagram/LinkedIn/Facebook için: Chrome'a OpenCLI uzantısı + o sitelerde giriş.
