@@ -1898,3 +1898,5 @@
 - tur 740 (00:10 yerel): eklenti kodu değişmedi (test/teslim_by gerekmedi); iş betikleri yuz_harman740, kumasesik740, rig740. Skill: anime-karakter-yontem. Opus 1 (5c5 köprü KABUL 37/34, $0.74). MODEL h7_a11g1 + e2e21/e2e25 + Yunli. 2.1 tohum 3 oturumlar arası belirlenimli · 5b goz12k (burun lekesi gitti, ağız uzadı) · 3.3 genel eşik RET, kumaşa ayrı eşik gerek · 5c5 aday KABUL.
 
 - tur 741 (00:31 yerel): eklenti kodu değişmedi; iş betikleri kumasesik741 (kuyrukta), rig741t (teşhis), don_kopru741 (kuyrukta), tak_bl.py sivri uç. Skill: zanaat. Opus 1 (5b goz12k KABUL 43/40). MODEL h7_a11g1 + e2e25 + Yunli. Ömer StarRail oynuyor → GPU işleri kapıda bekliyor. 2.1 kol60 kök nedeni (el ağırlığı etek köşesine sızıyor) · 3.3 ofset anlamı bulundu · 5b goz12k KABUL · 5c5 sivri uç kuyrukta.
+
+- tur 742 (02:12 yerel, Ömer 'devam'): eklenti kodu denendi ve GERİ ALINDI (etek_kol_ayir ölçümü kötüleştirdi; eklenti git temiz, suite/teslim_by gerekmedi). Skill: verification-loop. Opus 0. MODEL e2e25 + goz12k. Ömer StarRail'de, GPU işleri kapıda. 2.1 karışımın kaynağı yumuşatma · 5b çapak 71 px konumlandı.
