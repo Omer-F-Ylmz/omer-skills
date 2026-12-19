@@ -1890,3 +1890,5 @@
 - tur 736 (22:00 yerel): eklenti kodu değişmedi; iş betikleri yuz_harman736, tenaci736, yunli_cel736, rig736, tak_bl.py (TAK_KOPRU_KENAR). Skill: anime-karakter-yontem. Opus 1 (5b goz12h KABUL 37/29, $0.75). MODEL h7_a11g1 + e2e21 + Yunli a11g1. 5b yüz harmanı (Ömer şikâyeti) · 3.3 güneş z .5 dengeli · 5c5 altın kenar aday · 2.1 rig rastgeleliği UniRig örneklemesinde bulundu · 1.3 baldır hacmi cel'de.
 
 - tur 737 (22:35 yerel): eklenti kodu değişmedi; üçüncü taraf ComfyUI-UniRig iki dosyada tohum yaması (yedekli). Skill: verification-loop (+anime-karakter-yontem tur736'dan açık). Opus 1 (5b goz12i KABUL 41/34, $0.74). MODEL h7_a11g1 + e2e21/e2e25 + Yunli. 5b yüz lekesi kaynağı bulundu ve giderildi · 2.1 tohum yamaları · 5c5 uzun şerit · 3.3 yırtmaç saçağı bulundu.
+
+- tur 738 (23:05 yerel): EKLENTİ 4478138 (cel varsayılan güneş z .5; test kırmızı-önce, suite 773, teslim_by 6/6 PASS). Skill: zanaat. Opus 1 (3.3 güneş z .5 KABUL 38/35, $0.72). MODEL h7_a11g1 + e2e21/e2e25 + nb3e. 2.1 rig belirlenimli oldu (poz60 tohum 0'da ISSUE) · 5b goz12j · 5c5 çentik kapandı (boşluk 5) · 1.3 z .5 teslime taşındı.
