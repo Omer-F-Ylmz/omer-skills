@@ -1894,3 +1894,5 @@
 - tur 738 (23:05 yerel): EKLENTİ 4478138 (cel varsayılan güneş z .5; test kırmızı-önce, suite 773, teslim_by 6/6 PASS). Skill: zanaat. Opus 1 (3.3 güneş z .5 KABUL 38/35, $0.72). MODEL h7_a11g1 + e2e21/e2e25 + nb3e. 2.1 rig belirlenimli oldu (poz60 tohum 0'da ISSUE) · 5b goz12j · 5c5 çentik kapandı (boşluk 5) · 1.3 z .5 teslime taşındı.
 
 - tur 739 (23:35 yerel): EKLENTİ (rig: MIA girdi önbelleği kırıldı, t2z_nonce; test kırmızı-önce, suite 774, teslim_by 6/6 PASS) + UniRig tohum ortam değişkeni. Skill: verification-loop. Opus 1 (5b goz12j KABUL 43/41, $0.74). MODEL h7_a11g1 + e2e21/e2e25 + Yunli. 2.1 önbellek hatası bulundu (önceki rig 'belirlenim' sonuçları önbellekmiş) · 1.3 Yunli varsayılanla doğrulandı · 3.3 elbise gölge payı ölçüldü.
+
+- tur 740 (00:25 yerel): eklenti kodu değişmedi (test/teslim_by gerekmedi); iş betikleri yuz_harman740, kumasesik740, rig740. Skill: anime-karakter-yontem. Opus 1 (5c5 köprü KABUL 37/34, $0.74). MODEL h7_a11g1 + e2e21/e2e25 + Yunli. 2.1 tohum 3 oturumlar arası belirlenimli · 5b goz12k (burun lekesi gitti, ağız uzadı) · 3.3 genel eşik RET, kumaşa ayrı eşik gerek · 5c5 aday KABUL.
