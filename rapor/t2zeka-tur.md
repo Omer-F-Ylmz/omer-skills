@@ -1882,3 +1882,5 @@
 - tur 732 (20:20 yerel; Ömer 20:04 'devam' ile döngü sürdü): eklenti kodu değişmedi. Skill: anime-karakter-yontem (tur731'den açık). Opus 1 (5c5 kopru726 KABUL 34/31, $0.88, --strict-mcp-config ile ilk MCP'siz Opus). MODEL h7 + Yunli/Chisa/Neuvillette a11g1. 1.3 üç karakterde aday · 2.1 e2e25 yeniden başladı · 3.3 betik hazır, GPU bekliyor.
 
 - tur 733 (20:45 yerel): eklenti kodu değişmedi; iş betiği tak_bl.py (TAK_KOK_INCE/UZUN). Skill: zanaat. Opus 1 (1.3 üç karakter KABUL, $0.87). MODEL h7 + Chisa/Neuvillette/Yunli a11g1 + nb3e. 1.3 üç teslim yenilendi (6/6 karakter ölçüde geçiyor) · 2.1 e2e25 bitti, rig 91.1→20.3 s · 3.3 ofset .10 aday · 5c5 i0.5 aday · 5b goz12e RET.
+
+- tur 734 (21:20 yerel): EKLENTİ 7b09a14 (ten_esik_ofset varsayılan .10) + 0a6777a (zincir_tamam düzeltmesi; gerçek teslim_by ISSUE→PASS), suite 772. Skill: zanaat (tur733'ten açık), anime-karakter-yontem. Opus 1 (3.3 ofset .10 KABUL 33/30, $0.72). MODEL h7_a11g1 + Yunli + nb3e. 2.1 rig ISSUE nedeni ağ farkı (poz60 kol) · 5c5 i0.6 aday · 1.3 ada734 RET.
