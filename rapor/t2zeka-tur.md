@@ -1904,3 +1904,5 @@
 - tur 743 (02:36 yerel): eklenti kodu değişmedi; iş betikleri yuz_harman742 (goz12l), rig743 (ayar taraması). Skill: anime-karakter-yontem. Opus 0. MODEL h7_a11g1 + e2e25/e2e21. Ömer ZZZ'de → GPU işleri kapıda. 2.1 uye_yumusat 20 e2e25 kol60 4→1 · 5b göz çapağı 71→13 px.
 
 - tur 744 (04:00 yerel, elektrik kesintisinden sonra Ömer 'devam'): kesintide kuyruk işleri ölmüştü, yeniden başlatıldı. Eklenti kodu değişmedi. Skill: zanaat. Opus 1 (5b goz12l KABUL 44/43, engelleyici ten tonu). MODEL h7_a11g1 + e2e25/e2e21. 2.1 uye_yumusat 240 iki modelde poz60 PASS · 3.3 ten sabit kumaş eşiği doğrulandı · 5c5 sivri uç çentiği geri getirdi.
+
+- tur 745 (04:29 yerel): EKLENTİ eea5510 (rig varsayılanı uye_yumusat 240; kırmızı-önce test, ruff, suite 775, teslim_by 6/6 PASS). Skill: verification-loop. Opus 1 (5b goz12m KABUL 46/44, ten engelleyicisi kalktı). MODEL h7_a11g1 + e2e25/e2e21. 2.1 iki model poz60 PASS varsayılanda · 5b yüz–gövde ton eşlendi · 5c5 aday .6/.75.
