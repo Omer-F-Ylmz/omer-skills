@@ -1924,3 +1924,5 @@
 - tur 753 (08:02 yerel): eklenti kodu değişmedi (tak_bl.py iş betiği, eklenti dışı); iş betikleri yuz_yan753 (goz12s aday), don_kopru753 (hacim), etek Opus. Skill: zanaat. Opus 1 (3.3 RET 31). Temizlik: yok.
 
 - tur 754 (08:27 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl754 (yakınsamıyor → yöntem değişikliği), don_kopru754 (RET). Skill: zanaat. Opus 1 (5b goz12s 51 zayıf KABUL). Temizlik: pid 19564.
+
+- tur 755 (08:51 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl755 (AO bake yöntemi, aday), yuz_leke755 (goz12t aday), kopru Opus. Skill: zanaat. Opus 1 (5c5 44 zayıf KABUL). Temizlik: yok.
