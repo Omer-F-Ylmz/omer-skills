@@ -1942,3 +1942,5 @@
 - tur 762 (12:13 yerel): eklenti kodu değişmedi; 3.3 etek762 KABUL (Opus 39), 5b goz12ya aday (yüz L 89.0→87.3), 5c5 takma cel render 90/-60 (teslimdeki bulanık süs yerine temiz broş). Skill: anthropic-skills:design-auditor çağrıldı; web tasarım sistemi denetimi olduğu için 3B işe uygulanacak adımı yoktu. Opus 1 (3.3). Temizlik: embed_daemon yoktu.
 
 - tur 763 (12:39 yerel): eklenti kodu değişmedi; 5b goz12ya KABUL (Opus 55), 3.3 etek763 aday (bacak arası yeşil px 3447→0), 5c5 silüet IoU 0.92–0.95, tak konturu %6–12 ince. Skill: anthropic-skills:zanaat. Opus 1 (5b). Temizlik: embed_daemon.js (PID 3284) durduruldu.
+
+- tur 764 (13:03 yerel): eklenti kodu değişmedi; 3.3 etek764 KABUL (Opus 42), 5b 90° beyazlık albedoda yok (ten 87.0/8.3), goz12yb tutulmadı, 5c5 tam vücut fark kadrajla karışık (sabit kamera ile yeniden). Skill: anthropic-skills:anime-karakter-yontem. Opus 1 (3.3). Temizlik: embed_daemon yoktu.
