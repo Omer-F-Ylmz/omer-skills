@@ -2015,3 +2015,10 @@
 - İş4: tur779b (Opus 5.5) E3 duman 5 CUBLAS_STATUS_INTERNAL_ERROR ile çöktü (VRAM 11.9/12.3 GB); GPU 2.3 GB'a inince duman 6 başlatıldı: d0 0.1327, adım ~12 sn, VRAM yine 11.8 GB (a11 tepe 6.2 GB) — fazla bellek kaynağı sonraki tur ölçülecek (torch.cuda.max_memory_allocated)
 - skill: anthropic-skills:zanaat (aday kapısı: hedef ölçü + diğer ölçüler + görünüş)
 - PUSH YOK
+
+## tur780 (Opus 5.5)
+- 5c4: tur780 (Opus 5.5 + Opus eleştirmen) altin779b KAYNAK 48 / ADAY 49 KABUL → bassusu teslim.glb yazıldı (yedek teslim_onceki_tur780 1ecae39da1, yeni f439770d8c); kalan (Opus): tüy dış konturu kesik gri (L<30 sürekli 2-3 px olmalı), ön lotus iç gri çizikler (L 50-70 → 0.7 bastırma, iç ton ~200/175/135), arka iç tüy altın bandı kopuk
+- 4.2: tur780 (Opus 5.5) E3 duman 6 GEÇTİ: çıkış 0, doğrulama 0.1327→0.12804 (30)→0.12733 (60), iyileşme %4.05, tepe 8763 MiB (<9.5 GB kabul); adım ~13 sn (a11 ~3.4 sn) — hız sorunu sonraki adım; tam koşu (4000 adım) bu hızla ~14 saat → önce hız
+- 5f2: tur780 DeskDive yalnız-izleme vekili (araclar\deskdive\izle_proxy.py): yalnız desktop_observe + session_status açık, desktop_act/overlay reddediliyor (test: araçlar ['desktop_observe','session_status'], act → -32601); --headless; CC user config + Desktop config'e deskdive-izle olarak eklendi (yedek claude_desktop_config.json.bak-deskdive); Ömer 21:20 isteği
+- skill: anthropic-skills:built-in-browser değil; anthropic-skills:computer-use (ekran erişim kuralları: izleme yalnız observe, kontrol yok)
+- PUSH YOK
