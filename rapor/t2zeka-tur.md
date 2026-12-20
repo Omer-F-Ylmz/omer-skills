@@ -2028,3 +2028,12 @@
 - 4.2: tur781 (Opus 5.5) E3 TAM koşu başladı (lora\e3_tam_kos.py → C:\AI\veri\lora\e3tam, 4000 adım, birikim 8, tek kosinüs, doğrulama 500 adımda, sabır 4, devam destekli; Genshin açılırsa durur); hız ~12 sn/adım (a11 geçmiş logunda da 3.4-29 sn/adım arası değişken, GPU paylaşımına bağlı) → ~13 saat
 - skill: anthropic-skills:anime-karakter-yontem (düz renk blok ilkesi: kuşak tek turuncu + boyanmış gölge)
 - PUSH YOK
+
+## tur782 (Opus 5.5)
+- 5c4: tur782 (Opus 5.5) lotus782 (altın bölgesi içi gri çizik L 50-70 kroma<12 → 200/175/135 yönüne 0.7; 12669 texel) gri px 0/180/90 3002/3670/442→2812/3636/358, Göz 7.5035→7.5047, kapı düşmedi; görsel: lotus iç çizgileri L<50 koyu tasarım çizgisi, fark gözle seçilmiyor → aday değil, glb silindi; sıradaki: tüy dış konturu
+- 3.3: tur782 (Opus 5.5) etek771b'yi h7 teslime bağlama kapısı: zincir kökü h7_a11g1\teslim.glb (6f04dda806) → etek750…771b; goz_kos h7 çizimleriyle: teslim Göz 8.7508 düşen [] · etek771b Göz 10.4352 düşen [delta_e, hepsi, sinif_bolge] → BAĞLANMADI (kapı gevşetilmez); etek zinciri albedo Göz'de teslimden kötü — kök neden (cel render ile kabul, albedo kapısı hiç koşulmamış) sonraki tur
+- 1.2: tur782 3.3 ile aynı: etek771b h7 kapısından geçmedi (delta_e, sinif_bolge), teslim değişmedi
+- 4.2: tur782 E3 tam koşu sürüyor: 22:13'te adım ~125 (ara kayıt), ~12 sn/adım
+- skill: anthropic-skills:debugging-and-error-recovery (etek zinciri kapı düşüşü kök neden adımı)
+- Opus bu tur kullanılmadı (aday yok)
+- PUSH YOK
