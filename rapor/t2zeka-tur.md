@@ -1984,3 +1984,13 @@
 - 5e: tur777 md5 bassusu 29815257c7 (5c4 kasıtlı), yunli b485aec369 (1.3 kasıtlı)
 - skill: anthropic-skills:verification-loop
 - PUSH YOK
+
+## tur778a (Opus 5.5, Ömer 20:01 'hepsini hallet + izleme araçları')
+- 5c4: tur778a (Opus 5.5 + Opus eleştirmen $0.78) tuy777 KAYNAK 45 / ADAY 48 KABUL → bassusu teslim.glb yazıldı (yedek teslim_onceki_tur778 29815257c7, yeni 1ecae39da1); tuy778 (tüy kenar gri bant, L>=55 6px) gri px 3002/3670/442→466/465/50 ama delta_e kapısı düştü → RET, glb silindi; sırada: tüy iç çizgisi (rgb 150/158/170, 2px), altın lotus taraması, kontur 6-8px
+- 1.3: tur778a (Opus 5.5) yunli778 RET (önlük soğuk beyazını bacak tonuna kaydırdı, glb silindi); yunli778b aday: sınıf ayrı (önlük soğuk beyaz+açık teal leke / etek mavi, bacak b*>=5 dokunulmaz) L std 4 açı önlük 4.62/7.60/7.98/4.40→1.64/2.72/2.84/1.58, etek 6.22/6.74/6.72/6.67→2.20/2.39/2.39/2.35; Göz 8.6798→8.4100, yeni kapı düşmedi; görsel: önlük teal lekeler büyük ölçüde gitti, etek düzleşti, alt aqua şerit korundu; Opus sonraki tur
+- 5b: tur778a göz bekçisi (Gemini 3.8/3.6 Flash) sınavında goz12yg RET'ini doğru yakaladı (kakül lekesi)
+- 5f2: tur778a ekran izleme araştırması: DeskDive 0.4.1 indirildi (SHA256 eşleşti, araclar\deskdive), self-check auto mod tarafından engellendi, MCP kaydı yapılmadı
+- 2.2: tur778a göz bekçisi (hiz\goz_bekci.py) yazıldı: kolaj → Gemini Flash sabit soru → RET/GECER; sınav 6 eski aday sürüyor (şimdilik goz12yg OK, etek771 KAÇIRDI, altin776 OK); kapı değil, ön eleme adayı
+- sıradaki: yunli778b Opus; bekçi sınav sonucu (hiz\bekci_sinav2.log); tüy iç çizgi; etek771b h7 bağlama; 5c5 hilal; E3 planı
+- skill: anthropic-skills:eval-harness
+- PUSH YOK
