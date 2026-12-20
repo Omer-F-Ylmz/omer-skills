@@ -1918,3 +1918,5 @@
 - tur 750 (06:46 yerel): eklenti kodu değişmedi; iş betikleri sac_ayir_bl750 (RET), etek_duz_bl750/750b (A RET, B kısmi), don_kopru750, yüz ton ölçümü. Skill: zanaat. Opus bu tur yok. Ders: goz_cekirdek.albedo_render açısı derece. Temizlik: pid 22304.
 
 - tur 751 (07:12 yerel): eklenti kodu değişmedi; iş betikleri yuz_harman751 (goz12q KABUL), etek_duz_bl751 (kısmi), don_kopru751 (5 hücre). Skill: zanaat. Opus 1 (5b 50). 2.1 Ömer kararına bırakıldı.
+
+- tur 752 (07:37 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl752 (kısmi), yuz_yan752 (goz12r RET), sac_bant_bl749 taban ölçüsü. Skill: zanaat. Opus 1 (5c5 42 zayıf KABUL). Temizlik: pid 31528.
