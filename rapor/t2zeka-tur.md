@@ -1914,3 +1914,5 @@
 - tur 748 (05:52 yerel): eklenti kodu değişmedi; iş betikleri sac_tas_bl748 (RET), yuz_harman748 (goz12p), etek leke ölçüsü. Skill: zanaat. Opus 1 (5c5 KABUL 41/37). MODEL h7_a11g1 + e2e25/e2e21. 2.1 saç ağırlık taşıma ağı yırttı (saç kola kenarla bağlı) · 5b çene bandı yumuşadı · 3.3 etek leke tabanı ölçüldü.
 
 - tur 749 (06:16 yerel): eklenti kodu değişmedi; iş betikleri sac_bant_bl749 (RET), etek_duz_bl749 (RET), don_kopru749. Skill: zanaat. Opus 1 (5b goz12p 49 zayıf KABUL). Arka iş dersi: fastsh içinden arka_baslat süreçleri kapanınca ölüyor, cc-kopru komut ile başlatılmalı. Temizlik: pid 38776.
+
+- tur 750 (06:46 yerel): eklenti kodu değişmedi; iş betikleri sac_ayir_bl750 (RET), etek_duz_bl750/750b (A RET, B kısmi), don_kopru750, yüz ton ölçümü. Skill: zanaat. Opus bu tur yok. Ders: goz_cekirdek.albedo_render açısı derece. Temizlik: pid 22304.
