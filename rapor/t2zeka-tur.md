@@ -2022,3 +2022,9 @@
 - 5f2: tur780 DeskDive yalnız-izleme vekili (araclar\deskdive\izle_proxy.py): yalnız desktop_observe + session_status açık, desktop_act/overlay reddediliyor (test: araçlar ['desktop_observe','session_status'], act → -32601); --headless; CC user config + Desktop config'e deskdive-izle olarak eklendi (yedek claude_desktop_config.json.bak-deskdive); Ömer 21:20 isteği
 - skill: anthropic-skills:built-in-browser değil; anthropic-skills:computer-use (ekran erişim kuralları: izleme yalnız observe, kontrol yok)
 - PUSH YOK
+
+## tur781 (Opus 5.5)
+- 1.3: tur781 (Opus 5.5 + Opus eleştirmen) yunli781 (turuncu kuşak: kapalı ton dışı adalar turuncu medyana 219/64/19, turuncu L sapma K=0.55) ada px 45/135/225/315 1591/2257/2044/1520→1128/1107/1074/1077, turuncu L std 11.1/10.5/10.4/11.2→5.8/5.5/5.5/5.8, Göz 8.41→8.214; Opus KAYNAK 33 / ADAY 36 KABUL → teslim (yedek teslim_onceki_tur781 18c4fbb1d0, yeni 9817cdb73d); kalan: 45/315 alt panel uçlarında küçük pembe adalar, göğüs önünde gökkuşağı leke (kroma −%70), ön beyaz etek paneli L std→4, arka turuncu panellerde referans camgöbeği bulut motifi yok
+- 4.2: tur781 (Opus 5.5) E3 TAM koşu başladı (lora\e3_tam_kos.py → C:\AI\veri\lora\e3tam, 4000 adım, birikim 8, tek kosinüs, doğrulama 500 adımda, sabır 4, devam destekli; Genshin açılırsa durur); hız ~12 sn/adım (a11 geçmiş logunda da 3.4-29 sn/adım arası değişken, GPU paylaşımına bağlı) → ~13 saat
+- skill: anthropic-skills:anime-karakter-yontem (düz renk blok ilkesi: kuşak tek turuncu + boyanmış gölge)
+- PUSH YOK
