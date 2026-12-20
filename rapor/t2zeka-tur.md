@@ -1932,3 +1932,5 @@
 - tur 757 (09:42 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl757 (kısmi), yuz_bant757 (goz12v KABUL 52), tak_bl.py TAK_GLB çıkışı + don_kopru757. Skill: zanaat. Opus 1 (5b). Temizlik: yok.
 
 - tur 758 (10:09 yerel): eklenti kodu değişmedi; iş betikleri cel/tak_cel758 (takma cel render + zincirde yuz_normal hatası bulundu), cel/etek_duz_bl758 + etek_olc758 (kısmi), gem/yuz_gec758 (goz12w KABUL 53). Skill: anime-karakter-yontem. Opus 1 (5b). Temizlik: embed_daemon.js (PID 32708) durduruldu.
+
+- tur 759 (10:41 yerel): eklenti kodu değişmedi; 5c5 kök neden (yuz_ayir çok parçalı glb'de parcalar[0]), 5b goz12x RET (varsayım ölçümle yanlış), 3.3 etek759 kısmi (kırıntılar r4 ölçütüne girmiyor). Skill: engineering:debug. Opus 0 (5b'de ölçüm hipotezi çürüttüğü için eleştirmene gerek kalmadı). Temizlik: embed_daemon.js (PID 33600) durduruldu.
