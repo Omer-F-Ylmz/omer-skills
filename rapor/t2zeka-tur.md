@@ -1916,3 +1916,5 @@
 - tur 749 (06:16 yerel): eklenti kodu değişmedi; iş betikleri sac_bant_bl749 (RET), etek_duz_bl749 (RET), don_kopru749. Skill: zanaat. Opus 1 (5b goz12p 49 zayıf KABUL). Arka iş dersi: fastsh içinden arka_baslat süreçleri kapanınca ölüyor, cc-kopru komut ile başlatılmalı. Temizlik: pid 38776.
 
 - tur 750 (06:46 yerel): eklenti kodu değişmedi; iş betikleri sac_ayir_bl750 (RET), etek_duz_bl750/750b (A RET, B kısmi), don_kopru750, yüz ton ölçümü. Skill: zanaat. Opus bu tur yok. Ders: goz_cekirdek.albedo_render açısı derece. Temizlik: pid 22304.
+
+- tur 751 (07:12 yerel): eklenti kodu değişmedi; iş betikleri yuz_harman751 (goz12q KABUL), etek_duz_bl751 (kısmi), don_kopru751 (5 hücre). Skill: zanaat. Opus 1 (5b 50). 2.1 Ömer kararına bırakıldı.
