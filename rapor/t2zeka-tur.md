@@ -1970,3 +1970,17 @@
 - tur 775 (18:52-19:15 yerel): eklenti kodu değişmedi. RAM 4.2 GiB (kapı 8) → j774/prof774 bekliyor. albedo_render CPU raster olduğu görüldü (RAM kapısı gerektirmeyen ölçüler yapılabilir). 1.3 Yunli baldır lekesi yunli775 adayı: leke px 5808/4712/5424/6359 → 3/13/16/13, gözle temiz. 2.1b maske v5 RET (kuşağı yuttu), v4 kalır. 5f2 hair-groom okundu, yol kararına uygulandı. Boş geçen: 5b, 5c4, 5c5, İş4. Skill: anthropic-skills:ai-3d-varlik-hatti (§1 saç ayrı görsel). Opus 0.
 
 - tur 776 (19:19-19:55 yerel): eklenti kodu değişmedi. Ömer 19:24 'RAM'i bahane etme' → kendi j774/prof774 bekleyen süreçlerim durduruldu; etek770 ve onarım profili CPU'da kapısız koşuldu (albedo_render/goz_kos CPU). 5c4 altin776b Göz 8.5415→7.5918, Opus 42→45 KABUL, teslime yazıldı. 3.3/1.2 etek770 mavi px 2931/710/1029→240/116/88. İş4 L1b 23 çift bootstrap GA95 [−.00277,−.00081]: a11 LoRA geometride anlamlı iyi. 1.3 yunli775 Göz yeni kapı düşürmedi. 2.1 onarım 54 s (tek sıcak nokta yok). RET: 5b goz12yg (kakülü boyadı), 5c5 tak776 (taşınacak bileşen yok). Skill: anthropic-skills:verification-loop. Opus 1 (5c4).
+
+## tur777 (Opus 5.5)
+- 1.2: tur777 (Opus 5.5) etek771 RET (kuşağı beyazlattı, glb silindi); etek771b aday: render -60 koyu teal kırık 2068→96, kuşak teal 28720→28704 korundu; albedo ten yanı koyu px -60/0/60 285/21/32→38/21/32
+- 3.3: tur777 (Opus 5.5) etek771b en iyi etek adayı; görsel: -60 kırıklar gitti, kuşak sağlam; h7 teslime bağlama sırada
+- 1.3: tur777 (Opus 5.5 + Opus eleştirmen $0.78) yunli775 KAYNAK 29 / ADAY 31 KABUL → hsr_yunli_a11g1\teslim.glb yazıldı (yedek teslim_onceki_tur777 f931de2859, yeni b485aec369); kalan: etek/önlük suluboya leke ±25 L, bacak tonu 225/215/215 + iç bacak -12 L cel gölge
+- 5c4: tur777 (Opus 5.5) tuy777 aday: tüy yerel sapma 0/180/90 0.74/0.80/1.28→0.28/0.32/0.54, Göz 7.5918→7.4793, kapı düşmedi; görsel: tarama çoğu gitti, dış gri kontur kaldı; Opus tur778
+- 5b: tur777 (Opus 5.5) goz12yh segformer Face içi yeşil-krem sızıntı -20/0/20 = 0/0/0 px (Face px 6/176/14) → düzeltilecek sızıntı ölçülmedi, glb silindi; goz12ya kalır
+- 5f2: tur777 (Opus 5.5) cloth-sim SKILL.md okundu (PIN/COL/STIFF grupları → cloth → pre-roll → shape key bake); hatta uygulama sırada; 6 skill kaldı
+- 5c5: tur777 adım yok bu tur (hilal bölgesel ICP tur778 ilk iş)
+- 2.1: tur777 maske v4 kalır; ön-sol tutam kısıtı tur778
+- 2.2: tur777 onar_dongu 54.0 s (prof776); goz_kos iç döngü Rust profili tur778
+- 5e: tur777 md5 bassusu 29815257c7 (5c4 kasıtlı), yunli b485aec369 (1.3 kasıtlı)
+- skill: anthropic-skills:verification-loop
+- PUSH YOK
