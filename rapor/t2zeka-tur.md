@@ -2056,3 +2056,6 @@
 - skill: anthropic-skills:anime-karakter-yontem (düz renk blok + boyanmış gölge; tur783'te çağrıldı, bu turda uygulandı)
 - Opus: 1 (3.3 etek784c, 0.95 $)
 - eklenti kodu değişmedi; PUSH YOK
+- 1.3 (tur784 devamı): tur784 (Opus 5.5) göğüs sol gökkuşağı şeridi: yunli784 = ön görüş izdüşümü, çizimde beyaz (L>78, kroma<12) olan yerde kromalı (>18) model pikselinin teksellerine çizim beyazı 224/216/212 (kutu x440-490 y235-400 /1024) → kutu kromalı px 3596→2237, Göz 8.214→8.1747, düşen kapılar aynı [hepsi, koyu_cizgi] (teslimde de düşük, önceden var); yunli784b (yüz bazlı UV üçgeni boyama, 78 yüz) 2607 px, Göz 8.1777 → elendi; görsel: şeridin sağ yarısı temizlendi, sol yarı (x440-460) çizimde turuncu pelerin sınırına denk geliyor, dokunulmadı; yunli784 aday, Opus sonraki turlara
+- skill: anthropic-skills:verification-loop (tur kapanışı doğrulama)
+- temizlik: embed_daemon/threejs artığı 0
