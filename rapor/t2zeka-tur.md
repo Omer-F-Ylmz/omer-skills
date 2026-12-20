@@ -2000,3 +2000,12 @@
 - 2.2: tur778b göz bekçisi sınavı: goz12yg OK, etek771 KAÇIRDI (GECER dedi), altin776 OK, altin776b YANLIŞ RET, yunli775 OK → eşik (6/6) tutmadı, hatta ön eleme olarak GİRMEDİ; yalnız bilgi amaçlı
 - skill: anthropic-skills:eval-harness (bekçi sınavı)
 - PUSH YOK
+
+## tur779 (Opus 5.5; Ömer 20:35 'iyice düşün + DeskDive Rust mı + hepsini hallet')
+- 1.3: tur779 (Opus 5.5 + Opus eleştirmen $0.76) yunli778b KAYNAK 31 / ADAY 33 KABUL → hsr_yunli_a11g1\teslim.glb yazıldı (yedek teslim_onceki_tur779 b485aec369, yeni 18c4fbb1d0); kalan (Opus): etek 135/225 beyaz adalar ΔL+40 + ızgara gürültüsü (3 px medyan), turuncu kuşakta pembe/camgöbeği adalar (ton ±10°, L std 15→8), etek kıvrım gölgesi ΔL 5→10-12, eksik desen (etek altın motif, önlük alev)
+- 5c4: tur779 (Opus 5.5) tuy778b (3 px, L>=60 kroma<8) gri px 3002/3670/442→1586/1786/199 ama yine delta_e kapısı düştü → RET, glb silindi; sonuç: tüy kenar gri bandı çizime yakın (Göz bunu istiyor), Opus kusur 1 ölçüyle çelişiyor → kenar bandı bırakıldı; sırada iç çizgi + altın lotus taraması
+- 2.2: tur779 E3 bellek engeli kodla çözüldü (sistem ayarına dokunmadan): model meta aygıtta kurulup safetensors doğrudan GPU'ya assign=True ile yüklendi — eksik anahtar 0, meta kalan 0, d0 0.1327 (a11 ile birebir) → 1455 hatası yok
+- İş4: tur779 (Opus 5.5) E3 duman koşuyor (Python312, birikim 8, kosinüs): d0 0.1327 = a11; adım hızı ~12 sn (a11 ~3.4 sn) — GPU'yu başka oturumun ComfyUI'si (pid 26196) paylaşıyor, VRAM 11.9/12.3 GB; adım 25'te ara kayıt, sonuç sonraki tur
+- DeskDive: Rust (rustc 20ddd017…, tokio, cargo; içinde Freefall MIT kodu); MCP kaydı yapılmadı (Ömer 19 Ara: PC ekranı ele geçirilmez; masaüstü işleri agent-desktop + Blender MCP'leriyle)
+- skill: anthropic-skills:rust-anything (DeskDive inceleme + 2.2)
+- PUSH YOK
