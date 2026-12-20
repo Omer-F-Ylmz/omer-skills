@@ -1906,3 +1906,5 @@
 - tur 744 (04:00 yerel, elektrik kesintisinden sonra Ömer 'devam'): kesintide kuyruk işleri ölmüştü, yeniden başlatıldı. Eklenti kodu değişmedi. Skill: zanaat. Opus 1 (5b goz12l KABUL 44/43, engelleyici ten tonu). MODEL h7_a11g1 + e2e25/e2e21. 2.1 uye_yumusat 240 iki modelde poz60 PASS · 3.3 ten sabit kumaş eşiği doğrulandı · 5c5 sivri uç çentiği geri getirdi.
 
 - tur 745 (04:29 yerel): EKLENTİ eea5510 (rig varsayılanı uye_yumusat 240; kırmızı-önce test, ruff, suite 775, teslim_by 6/6 PASS). Skill: verification-loop. Opus 1 (5b goz12m KABUL 46/44, ten engelleyicisi kalktı). MODEL h7_a11g1 + e2e25/e2e21. 2.1 iki model poz60 PASS varsayılanda · 5b yüz–gövde ton eşlendi · 5c5 aday .6/.75.
+
+- tur 746 (05:01 yerel): EKLENTİ 24ae39a (cel eşik .45 + ofset 0; kırmızı-önce, ruff, suite 775, teslim_by 6/6). Skill: verification-loop. Opus 1 (3.3 KABUL 47/46). MODEL h7_a11g1 + e2e25. 2.1 kol saç uzaması kenar gerilmesi değil · 5b goz12n çene altı gölge · 5c5 yan görünüş ince/sivri.
