@@ -2009,3 +2009,9 @@
 - DeskDive: Rust (rustc 20ddd017…, tokio, cargo; içinde Freefall MIT kodu); MCP kaydı yapılmadı (Ömer 19 Ara: PC ekranı ele geçirilmez; masaüstü işleri agent-desktop + Blender MCP'leriyle)
 - skill: anthropic-skills:rust-anything (DeskDive inceleme + 2.2)
 - PUSH YOK
+
+## tur779b (Opus 5.5)
+- 5c4: tur779b (Opus 5.5) altin779 (Lab ton 30-75) yalnız 2725 texel seçti, etki yok → silindi; histogram: altın Lab ton 60-90 (783554 texel); altin779b (kroma>=12, ton 60-100, L>=50 → medyan 224/200/160'a K=0.35; L<50 tasarım çizgileri korundu) altın yerel sapma 0/180/90 2.92/1.74/3.05→1.97/1.11/1.96, Göz 7.4793→7.5035, kapı düşmedi; görsel: lotus düz bej, çizgiler sağlam, bozulma yok → aday, Opus sonraki tur
+- İş4: tur779b (Opus 5.5) E3 duman 5 CUBLAS_STATUS_INTERNAL_ERROR ile çöktü (VRAM 11.9/12.3 GB); GPU 2.3 GB'a inince duman 6 başlatıldı: d0 0.1327, adım ~12 sn, VRAM yine 11.8 GB (a11 tepe 6.2 GB) — fazla bellek kaynağı sonraki tur ölçülecek (torch.cuda.max_memory_allocated)
+- skill: anthropic-skills:zanaat (aday kapısı: hedef ölçü + diğer ölçüler + görünüş)
+- PUSH YOK
