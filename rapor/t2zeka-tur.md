@@ -1926,3 +1926,5 @@
 - tur 754 (08:27 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl754 (yakınsamıyor → yöntem değişikliği), don_kopru754 (RET). Skill: zanaat. Opus 1 (5b goz12s 51 zayıf KABUL). Temizlik: pid 19564.
 
 - tur 755 (08:51 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl755 (AO bake yöntemi, aday), yuz_leke755 (goz12t aday), kopru Opus. Skill: zanaat. Opus 1 (5c5 44 zayıf KABUL). Temizlik: yok.
+
+- tur 756 (09:17 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl756 (RET; 755 zayıf KABUL 38/33), yuz_bant756 (RET). Skill: zanaat. Opus 1 (3.3). 5c5 kesit tonu denemesi Workbench FLAT render nedeniyle ENGEL. Temizlik: pid 16612.
