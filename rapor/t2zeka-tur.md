@@ -1930,3 +1930,5 @@
 - tur 756 (09:17 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl756 (RET; 755 zayıf KABUL 38/33), yuz_bant756 (RET). Skill: zanaat. Opus 1 (3.3). 5c5 kesit tonu denemesi Workbench FLAT render nedeniyle ENGEL. Temizlik: pid 16612.
 
 - tur 757 (09:42 yerel): eklenti kodu değişmedi; iş betikleri etek_duz_bl757 (kısmi), yuz_bant757 (goz12v KABUL 52), tak_bl.py TAK_GLB çıkışı + don_kopru757. Skill: zanaat. Opus 1 (5b). Temizlik: yok.
+
+- tur 758 (10:09 yerel): eklenti kodu değişmedi; iş betikleri cel/tak_cel758 (takma cel render + zincirde yuz_normal hatası bulundu), cel/etek_duz_bl758 + etek_olc758 (kısmi), gem/yuz_gec758 (goz12w KABUL 53). Skill: anime-karakter-yontem. Opus 1 (5b). Temizlik: embed_daemon.js (PID 32708) durduruldu.
