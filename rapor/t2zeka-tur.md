@@ -2037,3 +2037,14 @@
 - skill: anthropic-skills:debugging-and-error-recovery (etek zinciri kapı düşüşü kök neden adımı)
 - Opus bu tur kullanılmadı (aday yok)
 - PUSH YOK
+
+## tur783 (Opus 5.5)
+- temizlik: embed_daemon/threejs artığı yok
+- 3.3: tur783 (Opus 5.5) ikiye bölme (cel\h7bol783.py, h7 albedo kapısı): 750 düşen[hepsi,sinif_bolge] · 755/761b/762/764 düşen[] · 765/765b/766/767/769/770/771b düşen[delta_e,hepsi,sinif_bolge] → ilk düşüş 764→765; kök neden: etek765 yırtmaç içi teal astarı beyaza boyadı (on_k0 ΔE 21.6→48.8, ön teal_iou 0.452→0.408, sinif_bolge en_buyuk 0.0077→0.0219; 771b on_k0 53.07); etek783 = 771b + 764'te teal/koyu teal-gri olup 771b'de L>85 olan 148475 teksel 764 rengine: Göz 10.4352→9.7837, on_k0 22.139, teal_iou 0.4503, düşen [] (kapılar geçti); görsel 0°/45°: astar geri ama lekeli/parçalı → teslime bağlanmadı; not: h7 teslim Göz 8.7508 tüm zincirden iyi; sıradaki: astarı düz teal blok + boyanmış alt gölge
+- 1.2: tur783 3.3 ile aynı: kök neden etek765 (teal astar silindi), etek783 kapıdan geçti, lekeli astar yüzünden teslim değişmedi
+- 1.3: tur783 (Opus 5.5) arka camgöbeği motif kontrolü (gem\motif783.py): teslim_onceki_tur781 → teslim camgöbeği px 135°/180°/225° 19140/16661/19303 → 19098/16612/19270 (−0.3%); görsel 180°: arka orta camgöbeği panel ve desen yerinde → yunli781 motifi silmedi, soru kapandı
+- 4.2: tur783 E3 tam koşu: adım 235 (22:40); hız ~12 → ~35 sn/adım düştü — RAM boş 1.9/31.7 GB, swap 14.5 GB (diğer ComfyUI pid 26196 7.9 GB, dokunulmadı); h7bol783 ilk denemesi ArrayMemoryError verdi, tek tek koşunca geçti
+- skill: anthropic-skills:anime-karakter-yontem (düz teal blok + boyanmış alt gölge adımı)
+- deskdive-izle: CC'de bağlı, bu sohbette araç listesine girmedi; hiz\gozle.py ile desktop_observe çalıştı
+- Opus bu tur kullanılmadı (etek783 lekeli, aday değil)
+- eklenti kodu değişmedi; PUSH YOK
