@@ -1902,3 +1902,5 @@
 - tur 742 (02:12 yerel, Ömer 'devam'): eklenti kodu denendi ve GERİ ALINDI (etek_kol_ayir ölçümü kötüleştirdi; eklenti git temiz, suite/teslim_by gerekmedi). Skill: verification-loop. Opus 0. MODEL e2e25 + goz12k. Ömer StarRail'de, GPU işleri kapıda. 2.1 karışımın kaynağı yumuşatma · 5b çapak 71 px konumlandı.
 
 - tur 743 (02:36 yerel): eklenti kodu değişmedi; iş betikleri yuz_harman742 (goz12l), rig743 (ayar taraması). Skill: anime-karakter-yontem. Opus 0. MODEL h7_a11g1 + e2e25/e2e21. Ömer ZZZ'de → GPU işleri kapıda. 2.1 uye_yumusat 20 e2e25 kol60 4→1 · 5b göz çapağı 71→13 px.
+
+- tur 744 (04:00 yerel, elektrik kesintisinden sonra Ömer 'devam'): kesintide kuyruk işleri ölmüştü, yeniden başlatıldı. Eklenti kodu değişmedi. Skill: zanaat. Opus 1 (5b goz12l KABUL 44/43, engelleyici ten tonu). MODEL h7_a11g1 + e2e25/e2e21. 2.1 uye_yumusat 240 iki modelde poz60 PASS · 3.3 ten sabit kumaş eşiği doğrulandı · 5c5 sivri uç çentiği geri getirdi.
