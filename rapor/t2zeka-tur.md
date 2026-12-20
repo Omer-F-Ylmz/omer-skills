@@ -2059,3 +2059,14 @@
 - 1.3 (tur784 devamı): tur784 (Opus 5.5) göğüs sol gökkuşağı şeridi: yunli784 = ön görüş izdüşümü, çizimde beyaz (L>78, kroma<12) olan yerde kromalı (>18) model pikselinin teksellerine çizim beyazı 224/216/212 (kutu x440-490 y235-400 /1024) → kutu kromalı px 3596→2237, Göz 8.214→8.1747, düşen kapılar aynı [hepsi, koyu_cizgi] (teslimde de düşük, önceden var); yunli784b (yüz bazlı UV üçgeni boyama, 78 yüz) 2607 px, Göz 8.1777 → elendi; görsel: şeridin sağ yarısı temizlendi, sol yarı (x440-460) çizimde turuncu pelerin sınırına denk geliyor, dokunulmadı; yunli784 aday, Opus sonraki turlara
 - skill: anthropic-skills:verification-loop (tur kapanışı doğrulama)
 - temizlik: embed_daemon/threejs artığı 0
+
+## tur785 (Opus 5.5)
+- temizlik: artık 0
+- 3.3: tur785 (Opus 5.5) teslim kararı Opus (cel\op785.json, 0.79 $): h7 teslim 37 vs etek784c 38 'KABUL' ama Opus kare çözünürlüğünü düşük buldu (figür ~60 px) ve Göz 8.7508→9.2332 kötüleşiyor → teslim DEĞİŞMEDİ (karşıt kanıt; kapı + Göz + Opus üçü birlikte güçlü değil); önce Opus kusurları: 270° bacak arkası astar bandı (~%15 genişlik) yok, 0° sağ turkuaz arka panel diz hizasında parçalanıyor (alt %40 kesintisiz tek ton olmalı), etek kenarı saçaklı, 90° beyaz ~%8 soluk; sonraki karşılaştırma tam boy kırpımla
+- 1.2: tur785 3.3 ile aynı: h7 teslim değişmedi (Opus 37/38 farkı belirsiz, Göz kötü)
+- 1.3: tur785 (Opus 5.5) Yunli kapı kök nedeni: teslimde düşen koyu_cizgi (eşik 0.005) on/sag/sol/arka 0.0138/0.0194/0.0174/0.0577 (tur733 yedeğinden beri var, yunli781 ile hafif azaldı); arka görüşte 5807/99886 px — model L<25 çizim L>=35: koyu lacivert uzun saç kuyrukları sırtın üstüne düşüyor, çizimde saç iki yana açık ve sırtta turuncu/beyaz (gem\yunli785_koyu.png) → kök neden geometri (saç kuyruğu yerleşimi), doku değil; sıradaki: saç kuyruğunu iki yana açan konum düzeltmesi (fit/kafes kipi saç bölgesi) — hepsi kapısı da bundan
+- 5c4: tur785 (Opus 5.5) tüy dış konturu dokuya izdüşümü: tuy785 (kenar<=6 px, 203609 teksel, kontur 40/38/34) Göz 7.5035→8.6553 düşen[hepsi,koyu_cizgi] RET; tuy785b (kenar<=2.5 px, 29311 teksel) 7.6318 düşen[hepsi,koyu_cizgi] RET; sonuç (tur778 ile tutarlı): çizim konturu model siluetinin 1-2 px dışında kalıyor, dokuya boyanan koyu kenar koyu_cizgi kapısına takılıyor → kontur dokuda değil cel render'da ters kabuk outline (anime-karakter-yontem bölüm 6) ile verilmeli; sıradaki: cel\teslim_by.py outline ayarı bassusu için kalınlık/renk, glb'ler silindi
+- 4.2: tur785 E3: 23:34 adım 335 (~30 sn/adım, aynı anda CPU işleri), süreç canlı
+- skill: anthropic-skills:anime-karakter-yontem (bölüm 6 ters kabuk outline kararı)
+- Opus: 1 (3.3 h7 teslim vs etek784c, 0.79 $)
+- eklenti kodu değişmedi; PUSH YOK
