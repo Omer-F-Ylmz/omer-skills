@@ -14,7 +14,7 @@ import arac_kart as ak  # noqa: E402
 KOK = Path(__file__).resolve().parents[1]
 CEKIRDEK = ["rea", "replica-skill", "design-extractor", "arac-ara", "ertele_katalog", "claude-mem", "obsidian", "mcp-filesystem", "mcp-git", "cc-kopru"]
 # CLAUDE.md kuralı: UI'ya dokunan iş → frontend-craft önce, çatışmada sırası frontend-craft > impeccable > ui-ux-pro-max > taste
-UI = re.compile(r"(?i)(ui|ux|site|sayfa|landing|frontend|arayüz|arayuz|tasar[ıi]m|css|react|web)")
+UI = re.compile(r"(?i)\b(ui|ux|css|react)\b|\b(site|sayfa|landing|frontend|aray[uü]z|tasar[ıi]m)|\bweb uygulama")
 UI_KUME = ["frontend-craft", "impeccable", "ui-ux-pro-max", "taste"]
 # tur → (kart olarak dönen öncü sayısı, aday ad listesi uzunluğu)
 KOTA = {"skill": (6, 45), "ajan": (3, 15), "mcp": (4, 12), "plugin": (3, 10), "cli": (3, 8), "arac": (2, 10)}

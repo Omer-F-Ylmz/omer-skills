@@ -1,41 +1,32 @@
 ---
 name: departman-backend-dotnet
-description: ".NET/backend müdürü: ASP.NET Core API, EF, MSBuild, NuGet sırası. C#, .csproj, Web API ya da derleme sorununda oku."
+description: ".NET/backend müdürü: ASP.NET Core API, EF, MSBuild, NuGet. C#, .csproj, Web API ya da derleme sorununda oku."
 ---
+# .NET backend: ne zaman hangi araç
 
-# Departman: backend-dotnet — iş sırası
+Uç nokta, CRUD, doğrulama, test gibi rutin işi doğrudan yaz; bunun için başka skill açma. Aşağıdaki skill'i yalnız sol sütundaki durum varsa, bir kez aç.
 
-Katalog: `docs/departmanlar/backend-dotnet.md`.
-Araç kataloğu: bu klasördeki `katalog.md` (araç · ne zaman · sıradaki adım) — adımdaki araç yoksa ya da emin değilsen Read; oturuma yüklenmez.
-Zor iş (≥2 alan, alan dışı ya da aracın adını bilmiyorsan): `<katalog>` eki geldiyse yalnız ondan seç, ek sorgu yok; gelmediyse TEK kez Skill `yetenek-getir` (iş başına ayrı sorgu yok). Rutin tek alanlı işte katalog yok.
+| Durum | Aç |
+|---|---|
+| API ya da sürüm davranışından emin değilsin (.NET 9+ yenilikleri) | `mslearn` |
+| Dışa açık, sonra değişemeyecek API sözleşmesi | `api-and-interface-design`, `dotnet-webapi` |
+| EF modeli, migration, yavaş sorgu | `departman-veri-db` |
+| Razor/Blazor/MVC ekranını hazır iskeletten üretme | `create-datadriven-aspnetcore` |
+| Büyük dosya yükleme · Blazor Server → Web App | `minimal-api-file-upload` · `convert-blazor-server-to-webapp` |
+| İz, metrik, OTLP | `configuring-opentelemetry-dotnet` |
+| Konsoldan anlaşılmayan derleme hatası | `binlog-generation` → `binlog-failure-analysis` |
+| Yavaş derleme | `build-perf-baseline` → `build-perf-diagnostics` |
+| `.csproj` / `.props` düzenlemesi · paket sürümlerini merkeze alma | `msbuild-antipatterns` · `convert-to-cpm` |
+| WPF XAML | `wpf-rule-mvvm-constraints` |
 
-## Adımlar
-1. **Doküman** — API/sürüm sorusu önce `mslearn` (CLI önce: `dotnet`, `gh`).
-2. **Tasarım** — uç nokta ve sözleşme: `api-and-interface-design`, ardından `dotnet-webapi`.
-3. **Yapım** — minimal API/controller `dotnet-webapi`; CRUD iskeleti `create-datadriven-aspnetcore`; veri erişimi → `departman-veri-db`.
-4. **Gözlemlenebilirlik** — `configuring-opentelemetry-dotnet`.
-5. **Derleme** — hata `binlog-generation` → `binlog-failure-analysis`; yavaşlık `build-perf-baseline` → `build-perf-diagnostics`; paket sürümleri `convert-to-cpm`.
-6. **Test** — `departman-test-qa` (`run-tests`, `rtk dotnet test`).
+Skill aracı bir adı bulamazsa yolu `references/dizin.md`'de. Alan dışı işte `katalog.md` ya da tek kez `yetenek-getir`.
 
-## Kapılar
-- `dotnet test/restore/format` her zaman `rtk dotnet …` ile; `--nologo` yok (DOTNET_NOLOGO).
-- Proje dosyası değişikliğinde `msbuild-antipatterns` kontrolü.
+## Bu makinede
+- `test`, `restore`, `format` `rtk dotnet …` ile koşar; `rtk` yoksa düz `dotnet`. `--nologo` ekleme.
+- İskelet tek komut dizisi: `dotnet new sln`, `dotnet new web -o X`, `dotnet new xunit -o X.Tests`, `dotnet sln add X X.Tests`, `dotnet add X.Tests reference X`.
+- Framework paketini hedef sürüme sabitle, yoksa daha yeni ana sürüm gelir ve geri yükleme düşer: `dotnet add X.Tests package Microsoft.AspNetCore.Mvc.Testing --version "10.0.*"`.
+- Boş ya da yalnız boşluk olan başlık değeri uç noktaya boş (null) gelir: "boş `Idempotency-Key` → 400" gibi bir test yazma, anahtar yok say.
+- Çalışan uygulama DLL'i kilitler: testten ya da derlemeden önce durdur, `dotnet run`'ı ön planda bırakma.
 
-## Çakışma
-- Derleme sorunu: binlog skill'leri > genel hata ayıklama.
-
-<!-- profil-disi:bas -->
-## Profil dışı üyeler (yalnız CC)
-Proje profili bu üyeleri listeden çıkarır. Skill aracıyla çağrılamıyorsa `<ad>` yerine üye adını koyup SKILL.md'yi Read ile aç; references dosyalarını SKILL.md'nin klasörüne göre, görev gerektirdiğinde oku. claude.ai/Desktop'ta bu Windows yolları geçersiz; bölümü yok say.
-- dotnet-aspnetcore (4): configuring-opentelemetry-dotnet, convert-blazor-server-to-webapp, dotnet-webapi, minimal-api-file-upload · `C:/Users/pc/.claude/plugins/cache/dotnet-agent-skills/dotnet-aspnetcore/0.1.1/skills/<ad>/SKILL.md`
-- dotnet-nuget (1): convert-to-cpm · `C:/Users/pc/.claude/plugins/cache/dotnet-agent-skills/dotnet-nuget/0.1.1/skills/<ad>/SKILL.md`
-- wpf-rule-mvvm-constraints (1): wpf-rule-mvvm-constraints · `C:/Users/pc/.claude/skills/<ad>/SKILL.md`
-<!-- profil-disi:son -->
-
-
-Slash katalog (iş türü → /komut·skill): `yetenek-getir/reference/slash-katalog.md` — Read; oturuma yüklenmez.
-
-<!-- dizin:bas -->
-## Dizin: adımdaki araç işe uymuyorsa `references/dizin.md` dosyasını oku, listeden adla çağır.
-<!-- dizin:son -->
-Yeni aileler (SKILL-YUKLE-1, 24): `references/yukle-1-aileler.md` — Read.
+## Bitti sayılması için
+Testler yeşil; hata yanıtları tek biçim (`application/problem+json`, bozuk gövde ve olmayan rota dahil); toplam, stok, bakiye gibi sınırlar eşzamanlı istekle denenmiş.

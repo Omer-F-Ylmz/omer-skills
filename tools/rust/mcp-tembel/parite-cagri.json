@@ -1,0 +1,12 @@
+{
+ "mcp-json-yaml-toml": ["data_query", {"file_path": "C:/Projeler/omer-skills/tools/rust/mcp-tembel/parite-cagri.json", "expression": ".zip"}],
+ "zip": ["echo", {"message": "Merhaba ğüşıöç"}],
+ "image-resize": null,
+ "shadertoy": null,
+ "threejs": null,
+ "forma": null,
+ "coop-anything": ["list_docs", {}],
+ "code-mode": ["list_tools", {}],
+ "chrome-devtools": null,
+ "threejs-devtools-mcp": null
+}

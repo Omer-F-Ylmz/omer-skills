@@ -4,6 +4,7 @@ Tür tespiti zorunlu_arac.GORSEL ile aynı sözlük; tanımlar ~/.claude.json + 
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -29,6 +30,7 @@ KEEP = {  # MCP-AÇ-2: yalnız bu araçlar açık kalır; listede olmayan MCP'le
                 "render_thumbnail_to_path", "render_viewport_to_path", "get_screenshot_of_area_as_image", "jump_to_view3d_object_by_name"],  # *_for_cli ikizleri, blendfile_summary_*, jump_to_tab_*, manual arama süzülür
     "21st": ["search", "search_logo", "search_picker", "get_component", "get_inspiration", "get_theme", "get_generation", "get_generation_job"],
 }
+IS_SEC = Path(__file__).resolve().parents[1] / ".kos/is-sec-target/release/is-sec.exe"
 DOGRUDAN = ["figma", "canva", "claude-design"]  # OAuth'u CC tutar (kapıdan 401); katalog: tools/mcp_kapi.py katalog
 ARACLAR = Path(__file__).resolve().parents[1] / ".kos" / "kopru" / "mcp-araclar.json"  # tools/mcp_ac2_olc.py araclar ile yenilenir
 KAYNAK = [Path.home() / ".claude.json", *sorted((Path.home() / ".claude/plugins/cache/ecc/ecc").glob("*/.mcp.json")),
@@ -60,6 +62,18 @@ def tanimlar():
     return t
 
 
+def kart_mcp(metin):
+    """is_sec.sec_mcp'nin Rust ikizi (tools/rust/is-sec, eşitlik: parite.py); exe yoksa ya da hata verirse Python."""
+    try:
+        r = subprocess.run([str(IS_SEC), metin, "--yalniz-mcp", "4"], capture_output=True, timeout=10, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        if r.returncode == 0:
+            return r.stdout.decode("utf-8").split()
+    except (OSError, ValueError, subprocess.SubprocessError):
+        pass
+    import is_sec
+    return is_sec.sec_mcp(metin)
+
+
 def sec(metin):
     ad = list(TEMEL)
     for desen, mcp in TUR:
@@ -67,8 +81,7 @@ def sec(metin):
             ad += [m for m in mcp if m not in ad]
     if os.environ.get("CC_ISSEC") != "0":  # IHTIYAC-AC-1: kart tabanlı seçici (tools/is_sec.py) regex türlerine eklenir; hata → yalnız regex
         try:
-            import is_sec
-            ad += [m for m in is_sec.sec_mcp(metin) if m not in ad]
+            ad += [m for m in kart_mcp(metin) if m not in ad]
         except Exception:
             pass
     return ad
